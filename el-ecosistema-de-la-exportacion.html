@@ -1,0 +1,1812 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Ecosistema de la Exportación</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333333;
+            background-color: #f4f7f6;
+            margin: 0;
+            padding: 20px;
+            font-size: 16px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #1a365d;
+            font-size: 28px;
+            border-bottom: 2px solid #2b6cb0;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            color: #2b6cb0;
+            font-size: 24px;
+            margin-top: 40px;
+            margin-bottom: 15px;
+        }
+
+        h3 {
+            color: #2c5282;
+            font-size: 20px;
+            margin-top: 25px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            margin-bottom: 15px;
+            font-size: 16px;
+        }
+
+        .instructor-info {
+            background-color: #ebf8fa;
+            border-left: 4px solid #319795;
+            padding: 15px;
+            margin-bottom: 25px;
+        }
+
+        .instructor-info strong {
+            color: #234e52;
+        }
+
+        .toc {
+            background-color: #f7fafc;
+            border: 1px solid #e2e8f0;
+            padding: 20px;
+            margin-bottom: 30px;
+            border-radius: 6px;
+        }
+
+        .toc h4 {
+            margin-top: 0;
+            color: #2d3748;
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+
+        /* Estilo de listas obligatorio */
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        ul li {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20"><path fill="%2300796b" d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>') no-repeat left 3px / 20px 20px;
+            padding-left: 30px;
+            margin-bottom: 10px;
+            line-height: 1.8;
+        }
+
+        /* Glosario en tiempo real */
+        .termino-tecnico {
+            color: #319795;
+            font-style: italic;
+            font-weight: 600;
+            background-color: #E6FFFA;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 15px;
+        }
+
+        /* Navegación interna obligatoria */
+        .nav-right {
+            text-align: right;
+            margin-top: 30px;
+            margin-bottom: 40px;
+            padding-top: 15px;
+            border-top: 1px dashed #cbd5e0;
+        }
+
+        .back-to-top {
+            color: #3182ce;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        /* Cajas de auditoría base */
+        .audit-box {
+            background-color: #f0f4f8;
+            border-left: 4px solid #4a5568;
+            padding: 20px;
+            margin-bottom: 25px;
+        }
+
+        .audit-challenge {
+            color: #2a4365;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        .cta-entrega {
+            background-color: #e6fffa;
+            border: 2px solid #319795;
+            padding: 25px;
+            text-align: center;
+            border-radius: 8px;
+            margin-top: 40px;
+        }
+
+        .cta-entrega h3 {
+            color: #234e52;
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+
+        /* --- ESTILOS PARA AUDITORÍA OCULTA (DETAILS) --- */
+        .auditoria-details {
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+
+        .auditoria-summary {
+            background-color: #2B6CB0;
+            color: #FFFFFF;
+            padding: 12px 18px;
+            font-weight: bold;
+            border-radius: 4px;
+            cursor: pointer;
+            outline: none;
+            list-style: none;
+        }
+
+        .auditoria-summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .auditoria-respuesta.azul {
+            background-color: #EBF8FF;
+            border-left: 5px solid #3182CE;
+            color: #2D3748;
+            padding: 15px;
+            margin-top: 5px;
+            border-radius: 0 4px 4px 0;
+        }
+
+        /* --- ESTILOS DE CORREO ELECTRÓNICO SIMULADO --- */
+        .email-container {
+            border: 1px solid #CBD5E0;
+            background-color: #FFFFFF;
+            border-radius: 6px;
+            margin: 20px 0;
+        }
+
+        .email-header {
+            background-color: #EDF2F7;
+            padding: 15px;
+            border-bottom: 1px solid #CBD5E0;
+            font-size: 14px;
+        }
+
+        .email-body {
+            padding: 20px;
+        }
+
+        /* --- ESTILOS PARA TABLAS DE DATOS --- */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        th,
+        td {
+            border: 1px solid #CBD5E0;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #2B6CB0;
+            color: #FFFFFF;
+        }
+
+        td {
+            background-color: #FFFFFF;
+        }
+
+        /* --- BLOQUES DE CITAS Y DESTACADOS --- */
+        blockquote {
+            background-color: #FEFCBF;
+            border-left: 5px solid #D69E2E;
+            margin: 20px 0;
+            padding: 15px 20px;
+            font-style: italic;
+            color: #744210;
+        }
+
+        /* --- SIMULADOR DE CHAT LOGÍSTICO --- */
+        .chat-wrapper {
+            background-color: #E2E8F0;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 25px auto;
+            max-width: 450px;
+            font-family: Arial, sans-serif;
+            border: 1px solid #CBD5E0;
+        }
+
+        .chat-header {
+            text-align: center;
+            color: #718096;
+            font-size: 12px;
+            margin-bottom: 20px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .chat-bubble {
+            padding: 12px 16px;
+            border-radius: 12px;
+            margin-bottom: 12px;
+            font-size: 14px;
+            line-height: 1.5;
+            width: 75%;
+        }
+
+        .chat-left {
+            background-color: #FFFFFF;
+            color: #2D3748;
+            border-bottom-left-radius: 2px;
+            float: left;
+            border: 1px solid #E2E8F0;
+        }
+
+        .chat-right {
+            background-color: #DCF8C6;
+            color: #22543D;
+            border-bottom-right-radius: 2px;
+            float: right;
+            border: 1px solid #C6F6D5;
+        }
+
+        .chat-clear {
+            clear: both;
+        }
+
+        /* --- FACSÍMIL DE DOCUMENTO (ERP/Impreso) --- */
+        .doc-facsimile {
+            background-color: #FDFDF7;
+            border: 1px solid #D1D5DB;
+            padding: 25px;
+            margin: 25px 0;
+            font-family: 'Courier New', Courier, monospace;
+            box-shadow: 4px 4px 0px #CBD5E0;
+        }
+
+        .doc-facsimile-header {
+            border-bottom: 2px dashed #9CA3AF;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+            text-align: center;
+            font-weight: bold;
+            color: #111827;
+            font-size: 18px;
+            letter-spacing: 1px;
+        }
+
+        .doc-facsimile-row {
+            margin-bottom: 8px;
+            font-size: 15px;
+            color: #374151;
+        }
+
+        .doc-highlight {
+            background-color: #FEFCBF;
+            padding: 2px 5px;
+            font-weight: bold;
+            border: 1px solid #D69E2E;
+        }
+
+        /* --- TARJETAS DE SECUENCIA (PASO A PASO) --- */
+        .step-card {
+            background-color: #FFFFFF;
+            border-left: 6px solid #319795;
+            border-top: 1px solid #E2E8F0;
+            border-right: 1px solid #E2E8F0;
+            border-bottom: 1px solid #E2E8F0;
+            padding: 15px 20px;
+            margin-bottom: 12px;
+            border-radius: 0 6px 6px 0;
+        }
+
+        .step-header {
+            margin-bottom: 8px;
+        }
+
+        .step-number {
+            display: inline-block;
+            background-color: #319795;
+            color: #FFFFFF;
+            font-weight: bold;
+            width: 26px;
+            height: 26px;
+            text-align: center;
+            line-height: 26px;
+            border-radius: 50%;
+            margin-right: 10px;
+            font-size: 14px;
+        }
+
+        .step-title {
+            font-weight: bold;
+            color: #234E52;
+            font-size: 16px;
+        }
+
+        .step-body {
+            padding-left: 36px;
+            font-size: 15px;
+            color: #4A5568;
+        }
+
+        /* --- ALERTA DE RIESGO OPERATIVO --- */
+        .risk-alert {
+            background-color: #FFF5F5;
+            border: 2px solid #FC8181;
+            border-radius: 6px;
+            padding: 20px;
+            margin: 25px 0;
+        }
+
+        .risk-header {
+            color: #C53030;
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            border-bottom: 1px solid #FEB2B2;
+            padding-bottom: 8px;
+        }
+
+        .risk-icon {
+            font-size: 20px;
+            margin-right: 8px;
+        }
+
+        .risk-body {
+            color: #742A2A;
+            font-size: 15px;
+            margin-bottom: 0;
+        }
+
+        /* --- COMPONENTES DECISION CARDS (Requeridos en tu código base) --- */
+        .decision-card-red {
+            background-color: #FFF5F5;
+            border: 1px solid #FEB2B2;
+            border-left: 5px solid #E53E3E;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 4px;
+        }
+
+        .decision-card-green {
+            background-color: #F0FFF4;
+            border: 1px solid #9AE6B4;
+            border-left: 5px solid #38A169;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 4px;
+        }
+
+        /* --- MAPA VISUAL DEL FLUJO FCA --- */
+        .flujo-fca-wrapper {
+            background-color: #FFFFFF;
+            border: 1px solid #CBD5E0;
+            border-radius: 8px;
+            padding: 25px;
+            margin: 30px 0;
+            text-align: center;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        }
+
+        .flujo-fca-step {
+            background-color: #EDF2F7;
+            color: #2D3748;
+            padding: 12px 20px;
+            border-radius: 6px;
+            display: inline-block;
+            min-width: 250px;
+            border: 1px solid #E2E8F0;
+            font-size: 15px;
+        }
+
+        .flujo-fca-step.highlight {
+            background-color: #EBF8FF;
+            border-color: #63B3ED;
+            color: #2B6CB0;
+            box-shadow: 0 0 0 2px #BEE3F8;
+        }
+
+        .flujo-fca-arrow {
+            color: #A0AEC0;
+            font-size: 24px;
+            margin: 8px 0;
+            font-weight: bold;
+        }
+
+        .flujo-fca-divider {
+            background-color: #2D3748;
+            color: #FFFFFF;
+            font-size: 12px;
+            font-weight: bold;
+            padding: 8px 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+            letter-spacing: 0.5px;
+        }
+
+        /* --- TARJETAS DE ERRORES TÍPICOS --- */
+        .error-cards-container {
+            margin: 25px 0;
+        }
+
+        .error-card {
+            background-color: #FFFFFF;
+            border: 1px solid #E2E8F0;
+            border-radius: 6px;
+            margin-bottom: 15px;
+            overflow: hidden;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+        }
+
+        .error-title {
+            background-color: #FFF5F5;
+            color: #C53030;
+            padding: 12px 18px;
+            font-weight: bold;
+            border-bottom: 1px solid #FED7D7;
+            font-size: 15px;
+        }
+
+        .error-correction {
+            background-color: #F0FFF4;
+            color: #276749;
+            padding: 15px 18px;
+            font-size: 15px;
+        }
+
+        /* --- CAJA DE ENFOQUE CENTRAL (CORE FOCUS) --- */
+        .core-focus-box {
+            background-color: #E2E8F0;
+            border-left: 5px solid #4A5568;
+            color: #2D3748;
+            padding: 18px 22px;
+            margin: 20px 0;
+            font-size: 16px;
+            border-radius: 0 4px 4px 0;
+            font-style: italic;
+        }
+
+        /* --- CAJA DE SÍNTESIS FINAL --- */
+        .synthesis-box {
+            background-color: #F7FAFC;
+            border: 1px solid #E2E8F0;
+            padding: 20px;
+            border-radius: 6px;
+            margin: 20px 0;
+        }
+
+        .synthesis-box p {
+            margin-bottom: 8px;
+            color: #4A5568;
+            font-size: 15px;
+            border-bottom: 1px dashed #CBD5E0;
+            padding-bottom: 8px;
+        }
+
+        .synthesis-box p:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .synthesis-box strong {
+            color: #2B6CB0;
+            display: inline-block;
+            width: 160px;
+            /* Alinea los roles visualmente como una tabla sin ser tabla */
+        }
+
+        /* --- CAJAS DE CAPAS DOCUMENTALES --- */
+        .layer-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin: 25px 0;
+        }
+
+        .layer-box {
+            flex: 1 1 30%;
+            min-width: 220px;
+            padding: 18px;
+            border-radius: 6px;
+            font-size: 14px;
+            line-height: 1.5;
+            border-left: 5px solid;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        }
+
+        .layer-box strong {
+            font-size: 16px;
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        .layer-box.comercial {
+            background-color: #EBF8FF;
+            border-color: #3182CE;
+            color: #2A4365;
+        }
+
+        .layer-box.operativa {
+            background-color: #F0FFF4;
+            border-color: #38A169;
+            color: #22543D;
+        }
+
+        .layer-box.aduanera {
+            background-color: #FAF5FF;
+            border-color: #805AD5;
+            color: #44337A;
+        }
+
+        /* --- COMPONENTES DE ACTIVIDADES PRÁCTICAS --- */
+        .activity-card {
+            background-color: #ffffff;
+            border: 1px solid #CBD5E0;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            overflow: hidden;
+        }
+
+        .activity-header {
+            background-color: #2B6CB0;
+            color: #ffffff;
+            padding: 16px 20px;
+            font-weight: bold;
+            font-size: 18px;
+            letter-spacing: 0.5px;
+        }
+
+        .activity-body {
+            padding: 25px;
+        }
+
+        .competence-box {
+            background-color: #EBF8FF;
+            border-left: 4px solid #3182CE;
+            padding: 12px 18px;
+            margin-bottom: 20px;
+            color: #2A4365;
+            font-size: 15px;
+            font-style: italic;
+            border-radius: 0 4px 4px 0;
+        }
+
+        .activity-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            margin-bottom: 20px;
+        }
+
+        .activity-table th,
+        .activity-table td {
+            border: 1px solid #E2E8F0;
+            padding: 12px;
+            font-size: 14px;
+            text-align: left;
+        }
+
+        .activity-table th {
+            background-color: #EDF2F7;
+            color: #4A5568;
+            font-weight: bold;
+        }
+
+        /* --- BADGES DE ESTADO (RESPONSABILIDAD) --- */
+        .status-badge {
+            display: inline-block;
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: bold;
+            margin-right: 6px;
+            color: #ffffff;
+            text-align: center;
+            min-width: 20px;
+        }
+
+        .badge-green {
+            background-color: #38A169;
+        }
+
+        .badge-yellow {
+            background-color: #D69E2E;
+            color: #ffffff;
+        }
+
+        .badge-red {
+            background-color: #E53E3E;
+        }
+
+        .video-container {
+            text-align: center;
+            background-color: #fff;
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            max-width: 500px;
+            margin: 0 auto;
+            margin-top: 20px;
+            margin-bottom: 30px;
+            font-weight: bold;
+            font-size: 0.8rem;
+        }
+
+        .video-title {
+            font-size: 1.1em;
+            margin: 10px;
+            color: gray;
+            text-align: center;
+            text-transform: uppercase;
+        }
+
+        .video-thumbnail {
+            width: 100%;
+            border-radius: 8px;
+            transition: transform 0.3s ease;
+            cursor: pointer;
+        }
+
+        .video-thumbnail:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <a name="indice" id="indice"></a>
+        <h1>El Ecosistema de la Exportación</h1>
+
+        <div class="instructor-info">
+            <p><strong>Instructor:</strong> Licenciado David Fernando Huamán Román</p>
+            <p><strong>Curso:</strong> Distribución Física Internacional</p>
+            <p><strong>Sesión:</strong> Mapa Integral de la Exportación</p>
+        </div>
+
+        <p>Bienvenidos, estrategas. Su objetivo en este programa no es memorizar conceptos aislados, sino desarrollar
+            una visión sistémica. En la práctica real de los negocios internacionales, el error más grave que ustedes
+            pueden cometer no es equivocarse en un cálculo aritmético, sino perder la perspectiva del panorama completo.
+            Una exportación constituye un ecosistema riguroso donde las dimensiones comerciales, logísticas y aduaneras
+            deben operar con una sincronía absoluta. Si un eslabón falla, la cadena entera se paraliza.</p>
+
+        <p>Para anclar los fundamentos teóricos en la realidad operativa, y garantizar que este material sea
+            completamente autocontenido, utilizaremos un caso de estudio transversal que ustedes gestionarán a lo largo
+            del curso: La exportación de 35,000 T-shirts (camisetas) de algodón, bajo el término <span
+                class="termino-tecnico">FCA</span> Callao, en modalidad <span class="termino-tecnico">FCL</span> (dry
+            container), sin intervención de <span class="termino-tecnico">SENASA</span> y sin emisión de certificado de
+            origen.</p>
+
+        <blockquote>
+            <strong>Nota para el estratega:</strong> Hemos elegido 35,000 prendas porque es el volumen matemáticamente
+            óptimo para maximizar la capacidad volumétrica de un contenedor estándar de 40 pies. Asimismo, al ser
+            prendas de algodón ya procesadas, no requieren inspección de <span class="termino-tecnico">SENASA</span>
+            —Servicio Nacional de Sanidad Agraria—, y al no existir un tratado de libre comercio aplicable en este
+            escenario hipotético, omitiremos el certificado de origen. Ustedes se enfocarán puramente en la mecánica
+            operativa.
+        </blockquote>
+
+        <div class="toc">
+            <h4>ÍNDICE DE CONTENIDOS</h4>
+            <ul>
+                <li><a href="#modulo1" target="_self">1. Desmontando el Incoterm: ¿Qué significa exactamente FCA
+                        Callao?</a></li>
+                <li><a href="#modulo2" target="_self">2. Taxonomía de los Actores: El Teatro de Operaciones</a></li>
+                <li><a href="#modulo3" target="_self">3. Trazabilidad Documental: La Secuencia Genética de la
+                        Exportación</a></li>
+                <li><a href="#modulo4" target="_self">4. Auditoría Estratégica ("A pensar")</a></li>
+                <li><a href="#modulo5" target="_self">5. Actividades Prácticas para el Estudiante</a></li>
+                <li><a href="#cierre" target="_self">Próximos Pasos</a></li>
+            </ul>
+        </div>
+
+        <!-- Módulo 1 -->
+        <div>
+            <a name="modulo1" id="modulo1"></a>
+            <h2>1. Desmontando el Incoterm: ¿Qué significa exactamente FCA Callao?</h2>
+
+            <p>Antes de mover una sola caja, ustedes deben dominar las reglas del juego. Los <span
+                    class="termino-tecnico">Incoterms</span> (International Commercial Terms - Términos de Comercio
+                Internacional) son normas que definen tres cosas fundamentales: dónde se entrega la carga, quién paga
+                qué, y el punto preciso donde ocurre la transferencia del riesgo contractual de las manos del exportador
+                a las del importador.</p>
+
+            <p>En nuestro caso, operaremos bajo <span class="termino-tecnico">FCA</span> (Free Carrier - Franco
+                Transportista) con punto de entrega en el Callao.</p>
+
+            <p>Para que no queden vacíos de conocimiento, desglosaremos las obligaciones de ustedes (los exportadores)
+                bajo este término:</p>
+
+            <ul>
+                <li><strong>El lugar de entrega:</strong> Ustedes no entregan la mercancía en su fábrica en Lima (eso
+                    sería <span class="termino-tecnico">EXW</span> - Ex Works), ni la entregan a bordo del buque (eso
+                    sería <span class="termino-tecnico">FOB</span> - Free on Board). Ustedes tienen la obligación de
+                    entregar el contenedor en las instalaciones del transportista designado por el cliente (en la
+                    práctica, el terminal portuario o depósito temporal en el Callao).</li>
+                <li><strong>El despacho aduanero:</strong> En <span class="termino-tecnico">FCA</span>, ustedes (los
+                    vendedores) asumen el costo y la responsabilidad de realizar el despacho aduanero de exportación. Es
+                    decir, la carga debe llegar al terminal ya declarada y autorizada por la SUNAT para salir del país.
+                </li>
+                <li><strong>La transferencia de riesgo:</strong> El riesgo se transfiere cuando la mercancía es
+                    entregada al transportista designado por el comprador en el lugar FCA acordado. En nuestro caso
+                    académico, asumimos como punto FCA el terminal del Callao, donde ocurre el Gate-in <em>(el registro
+                        oficial y electrónico que confirma el ingreso físico del contenedor a las instalaciones del
+                        puerto)</em> y la recepción formal de la carga <em>(el momento exacto en que el operador
+                        logístico asume la custodia documentada y física de la mercancía)</em>. El transporte marítimo
+                    principal lo paga y lo arriesga el comprador.</li>
+            </ul>
+
+            <div class="nota-estratega">
+                <strong>Nota Estratégica sobre el volumen:</strong> Aunque trabajemos con las 35,000
+                <strong>T-shirts</strong> en un
+                contenedor completo (<span class="termino-tecnico">FCL</span>), el término FCA sigue siendo el más
+                válido y seguro. El Incoterm no depende del tamaño del embarque, sino del punto geográfico y operativo
+                donde las partes acuerdan transferir la entrega y el riesgo.
+            </div>
+
+            <h3>El Mapa Visual del Flujo FCA</h3>
+            <p>Para visualizar cómo se mueve la responsabilidad operativa en la vida real, analicemos la siguiente
+                cadena logística, ubicando exactamente dónde ocurren los tres hitos que suelen generar mayor confusión:
+            </p>
+
+            <div class="flujo-fca-wrapper">
+                <div class="flujo-fca-step"><strong>Exportador</strong></div>
+                <div class="flujo-fca-arrow">↓</div>
+                <div class="flujo-fca-step">Produce y embala las prendas</div>
+                <div class="flujo-fca-arrow">↓</div>
+                <div class="flujo-fca-step" style="border-left: 5px solid #D69E2E; background-color: #FEFCBF;">
+                    <strong>1. Booking</strong><br>
+                    <span style="font-size: 13px; color: #744210;">Reserva comercial de espacio con la naviera</span>
+                </div>
+                <div class="flujo-fca-arrow">↓</div>
+                <div class="flujo-fca-step" style="border-left: 5px solid #3182CE; background-color: #EBF8FF;">
+                    <strong>2. Despacho Aduanero</strong><br>
+                    <span style="font-size: 13px; color: #2A4365;">Autorización legal de salida (SUNAT)</span>
+                </div>
+                <div class="flujo-fca-arrow">↓</div>
+                <div class="flujo-fca-step">Emite GRE + Coordina transporte interno</div>
+                <div class="flujo-fca-arrow">↓</div>
+                <div class="flujo-fca-step highlight"><strong>Terminal Callao (Punto de Entrega FCA)</strong></div>
+
+                <div class="flujo-fca-divider">
+                    <span>HASTA AQUÍ RESPONDE EL VENDEDOR </span>
+                    <span style="color: #CBD5E0; margin: 0 10px;">|</span>
+                    <span> DESDE AQUÍ RESPONDE EL COMPRADOR</span>
+                </div>
+
+                <div class="flujo-fca-arrow">↓</div>
+                <div class="flujo-fca-step" style="border-left: 5px solid #38A169; background-color: #F0FFF4;">
+                    <strong>3. Gate-in</strong><br>
+                    <span style="font-size: 13px; color: #22543D;">Recepción física y operativa del contenedor</span>
+                </div>
+                <div class="flujo-fca-arrow">↓</div>
+                <div class="flujo-fca-step">Naviera / Transporte marítimo internacional</div>
+                <div class="flujo-fca-arrow">↓</div>
+                <div class="flujo-fca-step"><strong>Importador</strong></div>
+            </div>
+
+            <div class="decision-card-red">
+                <h4 style="margin-top:0; color:#C53030;">⚠️ NO CONFUNDIR</h4>
+                <p style="margin-bottom: 10px;">Como se evidencia en el flujo superior, es vital separar estrictamente
+                    estos tres
+                    conceptos operacionales que suelen mezclarse. Asumir que uno reemplaza al otro paraliza la
+                    operación:</p>
+                <ul style="margin-bottom: 0;">
+                    <li><strong style="color:#2B6CB0;">Despacho aduanero:</strong> Autorización <em>legal</em> emitida
+                        por la SUNAT para
+                        exportar.</li>
+                    <li><strong style="color:#D69E2E;">Booking:</strong> Reserva <em>comercial</em> de espacio marítimo
+                        con la naviera.</li>
+                    <li><strong style="color:#38A169;">Gate-in:</strong> Recepción <em>física</em> y operativa del
+                        contenedor en el terminal.
+                    </li>
+                </ul>
+            </div>
+
+            <div class="video-container">
+                <div class="video-title">🚛📦 Incoterm FCA: Riesgos, costes y obligaciones 🚨</div>
+                <a href="https://youtu.be/fVv_uC4CPic" target="_blank">
+                    <img class="video-thumbnail" src="https://img.youtube.com/vi/fVv_uC4CPic/hqdefault.jpg"
+                        alt="Miniatura del Video">
+                </a>
+            </div>
+
+
+            <h3>FCA vs FOB: ¿Por qué usamos FCA en este caso?</h3>
+            <table>
+                <tr>
+                    <th width="20%">Tema</th>
+                    <th width="40%">FCA Callao</th>
+                    <th width="40%">FOB Callao</th>
+                </tr>
+                <tr>
+                    <td><strong>Punto de entrega</strong></td>
+                    <td>Terminal / lugar acordado antes del embarque.</td>
+                    <td>A bordo del buque.</td>
+                </tr>
+                <tr>
+                    <td><strong>Riesgo pasa al comprador</strong></td>
+                    <td>Cuando recibe el transportista designado.</td>
+                    <td>Cuando la carga está sobre el buque.</td>
+                </tr>
+                <tr>
+                    <td><strong>Despacho exportación</strong></td>
+                    <td>Vendedor.</td>
+                    <td>Vendedor.</td>
+                </tr>
+                <tr>
+                    <td><strong>Control del embarque</strong></td>
+                    <td>Mayor participación del comprador.</td>
+                    <td>Mayor responsabilidad del vendedor hasta el embarque.</td>
+                </tr>
+                <tr>
+                    <td><strong>Uso recomendado</strong></td>
+                    <td>Contenedor, carga general, multimodal.</td>
+                    <td>Carga marítima tradicional no contenerizada.</td>
+                </tr>
+            </table>
+
+            <div class="video-container">
+                <div class="video-title">TRANSPORTE MARÍTIMO. ERROR CON EL FOB Y ACIERTO CON FCA</div>
+                <a href="https://youtu.be/yKuAXOWUGUU?t=108" target="_blank">
+                    <img class="video-thumbnail" src="https://img.youtube.com/vi/yKuAXOWUGUU/hqdefault.jpg"
+                        alt="Miniatura del Video">
+                </a>
+            </div>
+
+
+            <div class="decision-card-green">
+                <p style="margin: 0;"><strong>Conclusión del caso:</strong> Para una exportación FCL de T-shirts, FCA es
+                    más adecuado porque el vendedor entrega la carga al operador logístico en el puerto y evita asumir
+                    riesgos durante operaciones portuarias posteriores (como el izaje o estiba en el buque).</p>
+            </div>
+
+            <h3>Errores típicos de un exportador nuevo</h3>
+            <div class="error-cards-container">
+                <div class="error-card">
+                    <div class="error-title">❌ Error 1: "Como tengo Factura y Packing List, ya puedo enviar el camión al
+                        puerto".</div>
+                    <div class="error-correction"><strong>✅ Corrección:</strong> La carga necesita documentación fiscal
+                        de traslado interno. Sin la Guía de Remisión Electrónica (<span
+                            class="termino-tecnico">GRE</span>), la carga será inmovilizada por SUNAT en el camino.
+                    </div>
+                </div>
+                <div class="error-card">
+                    <div class="error-title">❌ Error 2: "El agente de aduanas se encargará de conseguir el barco".</div>
+                    <div class="error-correction"><strong>✅ Corrección:</strong> Aduanas ≠ Transporte marítimo. El
+                        agente tramita permisos legales; el Freight Forwarder o la naviera coordinan el espacio físico.
+                    </div>
+                </div>
+                <div class="error-card">
+                    <div class="error-title">❌ Error 3: "Vendí en FCA, eso significa que el comprador hace todo".</div>
+                    <div class="error-correction"><strong>✅ Corrección:</strong> El vendedor sigue teniendo obligaciones
+                        críticas: producir, embalar, pagar el transporte local, emitir documentos y aprobar la aduana de
+                        exportación.</div>
+                </div>
+            </div>
+
+            <div class="audit-box">
+                <h3>Auditoría Estratégica ("A pensar")</h3>
+                <p class="audit-challenge">El Desafío: Si durante la negociación inicial, el comprador internacional
+                    insiste firmemente en utilizar el término FOB en lugar de FCA, ¿qué riesgos y responsabilidades
+                    adicionales tendría que asumir inmediatamente el exportador peruano?</p>
+
+                <details class="auditoria-details">
+                    <summary class="auditoria-summary">Revelar Análisis del Estratega</summary>
+                    <div class="auditoria-respuesta azul">
+                        <strong>🟢 Análisis Técnico:</strong>
+                        <p>Al aceptar FOB para carga en contenedor, el exportador asume riesgos críticos e innecesarios:
+                        </p>
+                        <ul style="margin-top: 10px;">
+                            <li><strong>Riesgo de daño extendido:</strong> Si el contenedor se cae o se daña mientras la
+                                grúa del terminal lo iza hacia el barco, la pérdida la asume el exportador peruano.</li>
+                            <li><strong>Coordinación portuaria:</strong> Mayor dependencia de las operaciones del
+                                terminal y responsabilidad sobre el contenedor hasta que "cruce la borda del buque".
+                            </li>
+                            <li><strong>Costos ocultos:</strong> Posibilidad de asumir costos adicionales por
+                                manipulación en terminal (THC) o demoras si el buque retrasa su atraque y el contenedor
+                                debe esperar más días en el puerto.</li>
+                        </ul>
+                    </div>
+                </details>
+            </div>
+
+            <p
+                style="background-color: #E6FFFA; padding: 15px; border-left: 4px solid #319795; margin-top: 30px; border-radius: 4px;">
+                <strong>El puente hacia la siguiente etapa:</strong> El Incoterm no es una casilla que se llena al azar
+                después de vender; se negocia desde la etapa comercial más temprana porque determina exactamente sus
+                costos, responsabilidades y los documentos que necesitarán. Esto nos lleva directamente a nuestra
+                siguiente fase operativa.
+            </p>
+
+        </div>
+
+        <div class="nav-right">
+            <a href="#indice" target="_self" class="back-to-top">⬆ Volver al índice</a>
+        </div>
+
+        <!-- Módulo 2 -->
+        <div>
+            <a name="modulo2" id="modulo2"></a>
+            <h2>2. Taxonomía de los Actores: El Teatro de Operaciones</h2>
+
+            <p>En una exportación no existe un solo responsable. Existen actores distintos, con funciones distintas, y
+                confundir sus roles genera errores costosos. <strong>Una exportación funciona solo si los actores
+                    cumplen roles distintos sin invadirse.</strong></p>
+
+            <div class="core-focus-box">
+                Este módulo no debería enseñar solo "quiénes participan", sino que ustedes entiendan la matriz
+                operativa: <strong>quién decide, quién ejecuta, quién controla y quién responde</strong>. Si construyen
+                su visión con este enfoque, dejarán de ver actores sueltos y empezarán a dominar un sistema integral.
+            </div>
+
+            <h3>2.1. Los tres frentes de la operación</h3>
+            <p>Ustedes deben coordinar tres frentes simultáneos, cada uno con responsabilidades jurídicas indelegables.
+                Para que la operación fluya, el estratega debe tener claridad meridiana sobre qué ocurre en cada
+                dimensión:</p>
+
+            <ul>
+                <li><strong>Dimensión Comercial (Quién vende y compra):</strong> Constituida por el Exportador (ustedes)
+                    y el Importador. Aquí se determinan las condiciones de la transacción, el valor monetario, las
+                    especificaciones del producto y el Incoterm.</li>
+                <li><strong>Dimensión Aduanera (Quién legaliza y fiscaliza):</strong> Comprendida por su Agente de
+                    Aduanas y la SUNAT. Ellos no mueven cajas ni reservan barcos; ellos ejercen el control de legalidad,
+                    clasifican la mercancía y autorizan el flujo transfronterizo.</li>
+                <li><strong>Dimensión Logística (Quién moviliza y coordina físicamente):</strong> Integra al
+                    Transportista terrestre interno, al Terminal Portuario, a la Naviera y al <span
+                        class="termino-tecnico">Freight Forwarder</span>. Son los responsables del traslado, resguardo y
+                    embarque de los bienes.</li>
+            </ul>
+
+            <div class="video-container">
+                <div class="video-title">Diferencias entre navieras y freight forwarders</div>
+                <a href="https://youtu.be/uhmj8KfTdFw" target="_blank">
+                    <img class="video-thumbnail" src="https://img.youtube.com/vi/uhmj8KfTdFw/hqdefault.jpg"
+                        alt="Miniatura del Video">
+                </a>
+            </div>
+
+
+            <h3>2.2. Mapa de Actores y Delimitación de Funciones</h3>
+            <p>La siguiente tabla es su herramienta de auditoría rápida para no mezclar funciones en la práctica real:
+            </p>
+
+            <table>
+                <tr>
+                    <th width="15%">Actor</th>
+                    <th width="30%">Rol principal</th>
+                    <th width="35%">Qué NO hace</th>
+                    <th width="20%">Documento clave</th>
+                </tr>
+                <tr>
+                    <td><strong>Exportador</strong></td>
+                    <td>Vende, produce, prepara y entrega.</td>
+                    <td>No sustituye al forwarder ni al agente de aduanas.</td>
+                    <td>Factura, Packing List, GRE</td>
+                </tr>
+                <tr>
+                    <td><strong>Importador</strong></td>
+                    <td>Compra y define requerimientos.</td>
+                    <td>No despacha la exportación peruana (en FCA).</td>
+                    <td>PO, Instrucciones comerciales</td>
+                </tr>
+                <tr>
+                    <td><strong>Agente de Aduanas</strong></td>
+                    <td>Tramita la legalización de la salida.</td>
+                    <td>No reserva espacio naviero ni mueve la carga.</td>
+                    <td>DAM</td>
+                </tr>
+                <tr>
+                    <td><strong>SUNAT</strong></td>
+                    <td>Controla la legalidad y fiscaliza.</td>
+                    <td>No manipula, ni estiba, ni embarca la carga.</td>
+                    <td>Levante Aduanero</td>
+                </tr>
+                <tr>
+                    <td><strong>Forwarder</strong></td>
+                    <td>Coordina la logística internacional.</td>
+                    <td>No reemplaza la responsabilidad legal del exportador.</td>
+                    <td>Booking, SI Shipping Instructions</td>
+                </tr>
+                <tr>
+                    <td><strong>Transportista Interno</strong></td>
+                    <td>Traslada la carga al puerto.</td>
+                    <td>No declara aduanas ni emite permisos.</td>
+                    <td>Sustento de traslado</td>
+                </tr>
+                <tr>
+                    <td><strong>Terminal</strong></td>
+                    <td>Recibe, almacena y procesa la carga.</td>
+                    <td>No vende, no compra, no inspecciona por SUNAT.</td>
+                    <td>Gate-in</td>
+                </tr>
+                <tr>
+                    <td><strong>Naviera</strong></td>
+                    <td>Transporta la carga por vía marítima.</td>
+                    <td>No hace despacho aduanero.</td>
+                    <td>B/L</td>
+                </tr>
+            </table>
+
+            <h3>2.3. Flujo físico de la carga</h3>
+            <p>Esta interacción de actores se traduce en el siguiente movimiento físico, estructurado por etapas
+                secuenciales:</p>
+
+            <div class="step-card">
+                <div class="step-header">
+                    <span class="step-number">1</span>
+                    <span class="step-title">Planta Lima (Origen)</span>
+                </div>
+                <div class="step-body">
+                    Producción, embalaje, consolidación física de la mercancía en el contenedor y emisión de la Guía de
+                    Remisión Electrónica (GRE).
+                </div>
+            </div>
+
+            <div class="step-card">
+                <div class="step-header">
+                    <span class="step-number">2</span>
+                    <span class="step-title">Ruta Av. Faucett (Tránsito Interno)</span>
+                </div>
+                <div class="step-body">
+                    Traslado terrestre hacia el terminal bajo estricto control documental y operativo. Riesgo asumido
+                    por el exportador.
+                </div>
+            </div>
+
+            <div class="step-card">
+                <div class="step-header">
+                    <span class="step-number">3</span>
+                    <span class="step-title">Terminal Callao (Recepción y Embarque)</span>
+                </div>
+                <div class="step-body">
+                    Recepción, validación para ingreso (<span class="termino-tecnico">Gate-in</span>) y espera de
+                    embarque. Termina la responsabilidad del exportador y comienza la gestión operativa del comprador y
+                    de los operadores designados por él.
+                </div>
+            </div>
+
+            <h3>2.4. El papel crítico del Freight Forwarder</h3>
+            <p><strong>Análisis Crítico:</strong> ¿Por qué necesitamos un <span class="termino-tecnico">Freight
+                    Forwarder</span> si llenaremos un contenedor exclusivo (<span class="termino-tecnico">FCL</span>)?
+            </p>
+
+            <p>En el ámbito académico, se asume erróneamente que un Forwarder es solo un intermediario de tarifas. En la
+                realidad corporativa, el Forwarder es su <strong>coordinador operativo integral</strong>. Actúa como el
+                articulador principal entre ustedes (el exportador), la naviera, el terminal y el transporte interno. Es
+                el actor que evita que la operación se rompa por falta de sincronía.</p>
+
+            <p>Separen siempre la "función" de la "responsabilidad". El Forwarder ejecuta la función de coordinar y
+                gestionar el espacio en el buque (<span class="termino-tecnico">Booking</span>), pero ustedes (los
+                exportadores) siguen siendo los responsables finales ante el cliente de que la operación sea un éxito.
+            </p>
+
+            <blockquote>
+                <strong>La Regla de Oro:</strong> El agente de aduanas resuelve la salida <em>legal</em> de la
+                mercancía; el forwarder resuelve la salida <em>operativa internacional</em>.
+            </blockquote>
+
+            <div class="error-cards-container">
+                <div class="error-card">
+                    <div class="error-title">❌ Error Típico: "Ya numeré la DAM, el embarque está asegurado".</div>
+                    <div class="error-correction"><strong>✅ Corrección:</strong> Creer que con la DAM numerada ya está
+                        todo resuelto es un error letal. La exportación legal (permiso del Estado) no sustituye la
+                        coordinación logística (reserva física de espacio). Ambas deben converger en la puerta del
+                        terminal.</div>
+                </div>
+            </div>
+
+            <h3>2.5. Caso de Falla Operativa: La desconexión documental</h3>
+            <p>Para visualizar cómo una falla en la delimitación de estas responsabilidades detona una crisis en tiempo
+                real, observemos la siguiente secuencia de comunicaciones:</p>
+
+            <div class="chat-wrapper">
+                <div class="chat-header">Jueves, 14:30 - Chat con Forwarder</div>
+                <div class="chat-bubble chat-left">
+                    <strong>Agente Forwarder:</strong><br>
+                    Equipo, la naviera acaba de adelantar el cut-off físico. El contenedor debe estar con Gate-in en el
+                    terminal mañana antes de las 18:00 hrs. ¿Llegan?
+                </div>
+                <div class="chat-bubble chat-right">
+                    <strong>Tú (Exportador):</strong><br>
+                    La DAM ya está numerada y la mercancía está subiendo al camión. Emitimos la GRE en 10 minutos y sale
+                    para el Callao. Llegamos.
+                </div>
+                <div class="chat-clear"></div>
+            </div>
+
+            <p>A pesar del aparente control en el chat, horas más tarde, una asunción errónea sobre los roles de los
+                actores genera el siguiente correo urgente:</p>
+
+            <div class="email-container">
+                <div class="email-header">
+                    <strong>De:</strong> Operaciones Logísticas<br>
+                    <strong>Para:</strong> Gerencia de Exportaciones<br>
+                    <strong>Asunto:</strong> URGENTE - Contenedor rechazado en terminal
+                </div>
+                <div class="email-body">
+                    Estimado equipo,<br><br>
+                    Les informo que el terminal del Callao ha rechazado el ingreso de nuestro contenedor FCL con las
+                    prendas textiles. La agencia de aduanas nos confirma que la mercancía cuenta con la autorización
+                    aduanera (DAM) correspondiente; sin embargo, el terminal indica que carecemos de una reserva
+                    confirmada en la nave (<span class="termino-tecnico">Booking</span>).
+                    <br><br>
+                    Asumimos erróneamente que la agencia de aduanas se encargaría también de asegurar el espacio físico
+                    en el buque portacontenedores. ¿Cómo procedemos?
+                </div>
+            </div>
+
+            <h3>2.6. Síntesis Estructural</h3>
+            <p>Para anclar lo aprendido, interioricen esta síntesis de la cadena de valor:</p>
+            <div class="synthesis-box">
+                <p><strong>Exportador:</strong> Produce y responde por la entrega pactada.</p>
+                <p><strong>Agente de Aduanas:</strong> Legaliza la exportación ante el Estado.</p>
+                <p><strong>Forwarder:</strong> Coordina la salida internacional y reserva el espacio.</p>
+                <p><strong>Terminal:</strong> Recibe físicamente y custodia transitoriamente.</p>
+                <p><strong>Naviera:</strong> Transporta por el océano.</p>
+                <p><strong>Importador:</strong> Recibe en destino y asume su tramo de responsabilidad según el Incoterm.
+                </p>
+            </div>
+
+            <div class="decision-card-green">
+                <strong>Lección Académica:</strong> Su trabajo como estrategas es delimitar responsabilidades. La
+                autorización aduanera para exportar, la reserva de espacio en la nave, el traslado terrestre y la
+                recepción en terminal son eslabones distintos de una misma cadena. Confundir al agente de aduanas con el
+                forwarder, o asumir que la numeración de la DAM resuelve mágicamente el embarque, genera rupturas
+                críticas en la operación. La logística internacional no se improvisa.
+            </div>
+
+            <div class="nav-right">
+                <a href="#indice" target="_self" class="back-to-top">⬆ Volver al índice</a>
+            </div>
+        </div>
+
+
+        <!-- Módulo 3 -->
+        <div>
+            <a name="modulo3" id="modulo3"></a>
+            <h2>3. Trazabilidad Documental: La Secuencia Genética de la Exportación</h2>
+
+            <h3>3.1. Principio de herencia de datos</h3>
+            <p>Ustedes deben interiorizar el principio de <strong>consistencia documental</strong>. En comercio
+                exterior, los documentos no nacen de forma aislada: cada uno hereda datos del anterior y debe mantener
+                concordancia exacta en cantidad, descripción, pesos, valores, partes intervinientes e Incoterm. Una sola
+                discrepancia puede detener la operación en cualquier etapa.</p>
+
+            <h3>3.2. Secuencia documental por capas</h3>
+            <p>Para no confundirse, deben entender que no todos los documentos nacen por la misma razón. El ecosistema
+                documental se divide en tres grandes capas de gestión:</p>
+
+            <div class="layer-container">
+                <div class="layer-box comercial">
+                    <strong>Capa Comercial</strong><br>
+                    Quotation, PO, Sales Confirmation, Commercial Invoice, Packing List.
+                </div>
+                <div class="layer-box operativa">
+                    <strong>Capa Operativa / Logística</strong><br>
+                    Booking Request/Confirmation, Shipping Instructions (SI), GRE, Gate-in.
+                </div>
+                <div class="layer-box aduanera">
+                    <strong>Capa Aduanera y de Transporte</strong><br>
+                    DAM, Bill of Lading (B/L).
+                </div>
+            </div>
+
+            <h3>3.3. Tabla Maestra de Documentos</h3>
+            <p>A continuación, analizaremos la progresión cronológica estricta que ustedes gestionarán. Observen
+                cuidadosamente la columna "Tipo" (para no confundir un documento con un hito) y el "Dato crítico" que
+                deberán auditar con rigor.</p>
+
+            <table>
+                <tr>
+                    <th width="5%">Paso</th>
+                    <th width="20%">Elemento</th>
+                    <th width="15%">Tipo</th>
+                    <th width="35%">Propósito Estratégico y Operativo</th>
+                    <th width="25%">Dato crítico que debe coincidir</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td><strong>Quotation</strong></td>
+                    <td>Documento</td>
+                    <td>El inicio de la dimensión comercial. Oferta inicial del vendedor.</td>
+                    <td>Precio, cantidades ofertadas.</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td><strong>Purchase Order (PO)</strong></td>
+                    <td>Documento</td>
+                    <td>Orden del cliente que fija y asegura el acuerdo comercial.</td>
+                    <td>Cantidad, Incoterm, Buyer/Seller.</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td><strong>Sales Confirmation</strong></td>
+                    <td>Documento</td>
+                    <td>Ratifica legalmente el acuerdo. <br><em>*Nota: En algunos procesos se usa como documento
+                            interno; en otros, el acuerdo queda consolidado directamente con la PO.</em></td>
+                    <td>Condiciones de pago, plazos.</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td><strong>Commercial Invoice & Packing List</strong></td>
+                    <td>Documento</td>
+                    <td>Traducción fiscal y volumétrica. La factura acredita la venta; el Packing List detalla las
+                        cajas.</td>
+                    <td><strong>Invoice:</strong> Descripción, valor, moneda.<br><strong>Packing:</strong> Pesos,
+                        medidas, bultos.</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td><strong>Booking (Request/Confirmation)</strong></td>
+                    <td>Gestión / Doc.</td>
+                    <td>Reserva comercial de espacio marítimo con la naviera.</td>
+                    <td>Naviera, nave, <span class="termino-tecnico">cut-off</span>.</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td><strong>Shipping Instructions (SI)</strong></td>
+                    <td>Gestión</td>
+                    <td>Instrucciones para emitir el contrato de transporte definitivo.</td>
+                    <td>Consignatario, tipo de B/L, puerto.</td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td><strong>Declaración Aduanera (DAM)</strong></td>
+                    <td>Documento</td>
+                    <td>Declaración electrónica presentada ante SUNAT para sustentar el régimen de exportación
+                        definitiva y habilitar la salida legal de la mercancía.</td>
+                    <td>Régimen, partida, exportador.</td>
+                </tr>
+                <tr>
+                    <td>8</td>
+                    <td><strong>GRE Remitente</strong></td>
+                    <td>Documento</td>
+                    <td>Autorización digital obligatoria de tránsito interno.</td>
+                    <td>Remitente, destino, placa, carga.</td>
+                </tr>
+                <tr>
+                    <td>9</td>
+                    <td><strong>Gate-in</strong></td>
+                    <td>Hito Operativo</td>
+                    <td>Recepción física y operativa del contenedor en el terminal.</td>
+                    <td>N° contenedor, fecha, precintos.</td>
+                </tr>
+                <tr>
+                    <td>10</td>
+                    <td><strong>Bill of Lading (B/L)</strong></td>
+                    <td>Documento</td>
+                    <td>Documento de transporte emitido por la naviera y, según su modalidad, puede cumplir funciones de
+                        constancia de embarque y documento negociable para retiro de la mercancía.</td>
+                    <td>Shipper, Consignee, descripción exacta.</td>
+                </tr>
+            </table>
+
+            <h3>3.4. Caso de Estudio: El origen de la genética de datos</h3>
+            <p>Para visualizar la tangibilidad de estos documentos, observemos un extracto real de la <strong>Purchase
+                    Order</strong> de nuestro caso de estudio. Desde aquí, la información debe clonarse sin variaciones.
+            </p>
+
+            <div class="doc-facsimile">
+                <div class="doc-facsimile-header">EXTRACTO DE PURCHASE ORDER #88492</div>
+                <div class="doc-facsimile-row"><strong>BUYER:</strong> Global Retailers LLC (USA)</div>
+                <div class="doc-facsimile-row"><strong>SELLER:</strong> Textil Exportadora S.A.C. (PERU)</div>
+                <div class="doc-facsimile-row">------------------------------------------------</div>
+                <div class="doc-facsimile-row"><strong>ITEM:</strong> 100% Cotton T-Shirts</div>
+                <div class="doc-facsimile-row"><strong>QTY:</strong> 35,000 PCS</div>
+                <div class="doc-facsimile-row"><strong>INCOTERM:</strong> <span class="doc-highlight">FCA CALLAO PORT,
+                        INCOTERMS 2020</span></div>
+                <div class="doc-facsimile-row"><strong>TOTAL VALUE:</strong> USD 175,000.00</div>
+            </div>
+
+            <h3>3.5. Regla de Consistencia y Errores Frecuentes</h3>
+            <p><strong>Regla de oro:</strong> Aunque cambie el formato (de una PO en PDF a una DAM electrónica), la
+                información esencial no puede alterar su contenido.</p>
+
+            <div class="error-cards-container">
+                <div class="error-card">
+                    <div class="error-title">❌ Confundir la Factura con el Packing List</div>
+                    <div class="error-correction"><strong>✅ Consecuencia:</strong> Enviar solo la factura al
+                        transportista o al terminal ignorando el Packing List causa inmovilizaciones, ya que los
+                        operadores necesitan verificar pesos y dimensiones operativas, no el valor monetario.</div>
+                </div>
+                <div class="error-card">
+                    <div class="error-title">❌ Cambiar la cantidad o el Incoterm entre la PO y la Factura</div>
+                    <div class="error-correction"><strong>✅ Consecuencia:</strong> Poner un Incoterm distinto en la
+                        Invoice al acordado originalmente bloquea auditorías financieras y cartas de crédito en el banco
+                        del importador.</div>
+                </div>
+                <div class="error-card">
+                    <div class="error-title">❌ Enviar Shipping Instructions (SI) con datos distintos a la reserva</div>
+                    <div class="error-correction"><strong>✅ Consecuencia:</strong> Provoca la emisión de un borrador de
+                        B/L erróneo, generando reprocesos, pérdida de tiempo y penalizaciones monetarias (<em>amendment
+                            fees</em>) por parte de la naviera.</div>
+                </div>
+                <div class="error-card">
+                    <div class="error-title">❌ Pensar que el Gate-in sustituye al B/L</div>
+                    <div class="error-correction"><strong>✅ Consecuencia:</strong> El Gate-in es un evento que prueba
+                        que la caja entró al puerto, pero no prueba el zarpe. Sin el B/L (contrato formal), ustedes no
+                        tienen título sobre el flete.</div>
+                </div>
+            </div>
+
+            <div class="decision-card-green">
+                <p style="margin: 0;">Cada documento no solo se emite: <strong>se valida contra el anterior</strong>. La
+                    exportación no se sostiene por documentos separados, sino por una cadena documental coherente. Quien
+                    domina esta secuencia no solo llena formatos: controla la operación.</p>
+            </div>
+
+            <div class="nav-right">
+                <a href="#indice" target="_self" class="back-to-top">⬆ Volver al índice</a>
+            </div>
+        </div>
+
+        <!-- Módulo 4 -->
+        <div>
+            <a name="modulo4" id="modulo4"></a>
+            <h2>4. Auditoría Estratégica: Detectando puntos de ruptura</h2>
+
+            <p>Una exportación rara vez falla por desconocimiento de un documento aislado; falla porque alguien
+                interpretó incorrectamente una responsabilidad, un punto de control o una dependencia entre actores. Los
+                siguientes casos simulan puntos críticos donde una decisión incorrecta puede generar pérdida económica,
+                retrasos o conflictos contractuales.</p>
+
+            <div class="audit-box">
+                <h3>Auditoría 1: El Límite de la Responsabilidad</h3>
+
+                <p><span class="audit-label">Escenario:</span> Bajo las reglas de nuestro acuerdo (<span
+                        class="termino-tecnico">FCA</span> Callao), su camión llega al terminal portuario en el Callao.
+                    El contenedor es admitido, registrado (<span class="termino-tecnico">Gate-in</span>) y queda
+                    posicionado en el patio de contenedores a la espera del buque. Dos días después, mientras la grúa
+                    pórtico del terminal levanta el contenedor para subirlo al barco principal, los anclajes ceden. El
+                    contenedor cae desde 15 metros de altura y las 35,000 prendas se destruyen.</p>
+
+                <p><span class="audit-label">Decisión estratégica:</span> ¿En qué momento dejó el exportador peruano de
+                    asumir el riesgo y qué evidencia documental demuestra de forma irrefutable ese cambio de estatus?
+                </p>
+
+                <p><span class="audit-label">Riesgo oculto:</span> Confundir la entrega física en el terminal con el
+                    embarque marítimo a bordo del buque.</p>
+
+                <details class="auditoria-details">
+                    <summary class="auditoria-summary">Revelar Resolución del Estratega</summary>
+                    <div class="auditoria-respuesta azul">
+                        <strong>🟢 Resolución Técnica:</strong>
+                        <p>El riesgo de pérdida física ya corresponde al <strong>comprador extranjero</strong> conforme
+                            al punto <span class="termino-tecnico">FCA</span> acordado. Sin embargo, en la práctica real
+                            podrían existir análisis contractuales adicionales dependiendo de las pólizas de seguros,
+                            contratos con operadores logísticos y responsabilidades del propio terminal por negligencia.
+                        </p>
+
+                        <p><strong>Evidencias que debe revisar el auditor:</strong></p>
+                        <ul>
+                            <li>Confirmación expresa del término FCA en la <em>Purchase Order</em>.</li>
+                            <li>Registro <span class="termino-tecnico">Gate-in</span> del terminal portuario (fecha y
+                                hora exacta).</li>
+                            <li>Registro de recepción conforme del contenedor por parte del operador.</li>
+                            <li><span class="termino-tecnico">DAM</span> aprobada y con levante.</li>
+                        </ul>
+
+                        <div class="decision-card-green" style="margin-top: 15px; padding: 15px;">
+                            <strong>Lección Operativa:</strong> FCA protege al vendedor hasta el punto de entrega
+                            pactado (el terminal), no hasta que el buque zarpa. Su responsabilidad terminó dos días
+                            antes de la caída.
+                        </div>
+                    </div>
+                </details>
+            </div>
+
+            <div class="audit-box">
+                <h3>Auditoría 2: El Eslabón Perdido del Tránsito</h3>
+
+                <p><span class="audit-label">Escenario:</span> Ustedes han consolidado el contenedor <span
+                        class="termino-tecnico">FCL</span> en su fábrica en Lima. Tienen en mano la <span
+                        class="termino-tecnico">Commercial Invoice</span> perfectamente redactada y el <span
+                        class="termino-tecnico">Packing List</span> exacto. El camión tracto inicia su ruta por la Av.
+                    Faucett hacia el puerto. Una falla documental a pocos kilómetros del terminal puede comprometer una
+                    operación preparada durante semanas: en un operativo móvil, oficiales de la SUNAT detienen la
+                    unidad. El conductor presenta la Factura Comercial en PDF desde su celular, argumentando que esta
+                    demuestra que la carga es legal y ha sido vendida. La autoridad ordena la inmovilización inmediata
+                    de la mercancía.</p>
+
+                <p><span class="audit-label">Decisión estratégica:</span> ¿Qué principio normativo y documental omitió
+                    la empresa, causando esta contingencia logística?</p>
+
+                <p><span class="audit-label">Riesgo oculto:</span> Utilizar documentos de naturaleza <em>comercial</em>
+                    para justificar procesos de tránsito <em>terrestre y fiscal</em>.</p>
+
+                <details class="auditoria-details">
+                    <summary class="auditoria-summary">Revelar Resolución del Estratega</summary>
+                    <div class="auditoria-respuesta azul">
+                        <strong>🟢 Resolución Técnica:</strong>
+                        <p>Omitieron la emisión de la <span class="termino-tecnico">GRE</span> (Guía de Remisión
+                            Electrónica). La GRE es el documento exigido para sustentar el traslado de bienes dentro del
+                            territorio nacional según las obligaciones tributarias y de control aplicables en el Perú.
+                            Creer que la factura reemplaza a la GRE es un error básico.</p>
+
+                        <table style="margin-top: 15px; font-size: 14px;">
+                            <tr>
+                                <th width="35%">Documento</th>
+                                <th width="65%">Responde exclusivamente a la pregunta:</th>
+                            </tr>
+                            <tr>
+                                <td><strong>Commercial Invoice</strong></td>
+                                <td>¿Qué se vendió comercialmente y cuánto vale?</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Packing List</strong></td>
+                                <td>¿Cómo está físicamente organizada y embalada la carga?</td>
+                            </tr>
+                            <tr>
+                                <td><strong>GRE (Guía de Remisión)</strong></td>
+                                <td>¿Por qué esta mercancía está circulando por esta carretera en este momento?</td>
+                            </tr>
+                        </table>
+
+                        <div class="risk-alert" style="margin-top: 15px;">
+                            <div class="risk-header">
+                                <span class="risk-icon">⚠️</span> RIESGO DE SANCIÓN ADUANERA Y LOGÍSTICA
+                            </div>
+                            <div class="risk-body">
+                                <strong>Infracción Crítica:</strong> Trasladar bienes sin el sustento de la GRE incurre
+                                en inmovilización fiscal de la unidad. Operativamente, esta demora garantiza la pérdida
+                                de la ventana de tiempo (<span class="termino-tecnico">cut-off</span>) en el terminal,
+                                obligándolos a pagar penalidades a la naviera por "falso flete" y reprogramar todo el
+                                embarque.
+                            </div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+
+            <div class="audit-box">
+                <h3>Auditoría 3: El contenedor listo, pero sin barco</h3>
+
+                <p><span class="audit-label">Escenario:</span> El equipo de exportaciones ha sido sumamente eficiente.
+                    La mercancía está lista y embalada, la Factura Comercial y el Packing List están impecables, y el
+                    Agente de Aduanas les confirma que la <span class="termino-tecnico">DAM</span> ya fue numerada y
+                    cuenta con canal verde. Sin embargo, el <span class="termino-tecnico">Freight Forwarder</span> les
+                    informa de urgencia que, por saturación de la línea naviera, nunca se llegó a confirmar el Booking
+                    para esta semana.</p>
+
+                <p><span class="audit-label">Decisión estratégica:</span> Teniendo la autorización legal del Estado
+                    peruano (DAM) para exportar y el camión listo, ¿puede el contenedor ingresar a los patios del
+                    terminal portuario para esperar al siguiente buque?</p>
+
+                <p><span class="audit-label">Riesgo oculto:</span> Confundir la autorización fiscal (Aduanas) con la
+                    disponibilidad logística (Naviera/Terminal).</p>
+
+                <details class="auditoria-details">
+                    <summary class="auditoria-summary">Revelar Resolución del Estratega</summary>
+                    <div class="auditoria-respuesta azul">
+                        <strong>🟢 Resolución Técnica:</strong>
+                        <p><strong>No. Rotundamente no.</strong> El terminal portuario denegará el acceso al camión en
+                            la puerta. Los terminales operan mediante sistemas de citas interconectados con las
+                            navieras; no aceptan ninguna unidad de carga en sus patios de exportación si esta no está
+                            vinculada digitalmente a una reserva de espacio (<span class="termino-tecnico">Booking
+                                Confirmation</span>) válida y asociada a una nave programada para zarpar inminentemente.
+                        </p>
+
+                        <div class="decision-card-green" style="margin-top: 15px; padding: 15px;">
+                            <strong>Lección Operativa:</strong> La autorización fiscal no equivale a disponibilidad
+                            logística. Tener permiso legal para salir del país no obliga a un recinto portuario privado
+                            a almacenar su contenedor indefinidamente.
+                        </div>
+                    </div>
+                </details>
+            </div>
+
+            <h3>Mapa de Fallas Críticas</h3>
+            <p>Utilicen esta matriz final como herramienta de diagnóstico rápido para prevenir escenarios catastróficos
+                en sus operaciones reales:</p>
+
+            <table>
+                <tr>
+                    <th width="30%">Error Operativo / Documental</th>
+                    <th width="25%">Actor Involucrado</th>
+                    <th width="45%">Consecuencia Directa</th>
+                </tr>
+                <tr>
+                    <td><strong>Traslado sin GRE válida</strong></td>
+                    <td>Exportador / Transportista</td>
+                    <td>Inmovilización fiscal en ruta y pérdida del <em>cut-off</em>.</td>
+                </tr>
+                <tr>
+                    <td><strong>Llegada al puerto sin Booking</strong></td>
+                    <td>Forwarder / Exportador</td>
+                    <td>Rechazo inmediato en el <em>Gate-in</em> del terminal. Costos de falso flete.</td>
+                </tr>
+                <tr>
+                    <td><strong>Discrepancia entre PO e Invoice</strong></td>
+                    <td>Dimensión Comercial</td>
+                    <td>Observaciones documentarias en el banco del cliente; retención de pagos (Cartas de Crédito).
+                    </td>
+                </tr>
+                <tr>
+                    <td><strong>Confusión de responsabilidad FCA/FOB</strong></td>
+                    <td>Dimensión Comercial</td>
+                    <td>Riesgo económico no cubierto. El exportador asume erróneamente pérdidas ocurridas durante el
+                        izaje del contenedor.</td>
+                </tr>
+            </table>
+
+            <div class="nav-right">
+                <a href="#indice" target="_self" class="back-to-top">⬆ Volver al índice</a>
+            </div>
+        </div>
+
+        <!-- Módulo 5 -->
+        <div>
+            <a name="modulo5" id="modulo5"></a>
+            <h2>5. Actividades Prácticas para el Estudiante: Laboratorio Operativo</h2>
+
+            <p>Para consolidar las competencias de esta primera sesión, dejaremos la teoría atrás. La evaluación de este
+                módulo no medirá si ustedes memorizaron conceptos, sino si pueden actuar bajo la presión real como:
+                <strong>exportadores, coordinadores logísticos y auditores documentales.</strong>
+            </p>
+
+            <p>Ejecutarán las siguientes cinco misiones estratégicas:</p>
+
+            <!-- ACTIVIDAD 1 -->
+            <div class="activity-card">
+                <div class="activity-header">Actividad 1 — Diseño del Mapa Operativo de Exportación</div>
+                <div class="activity-body">
+                    <div class="competence-box">
+                        <strong>Competencia:</strong> Mapear responsabilidades, flujos documentales y dependencias
+                        críticas en una operación FCA.
+                    </div>
+                    <p><strong>Entregable:</strong> Un diagrama de flujo <span class="termino-tecnico">Swimlane</span>
+                        (diagrama de carriles cruzados) del proceso completo de nuestro caso de exportación de T-shirts
+                        por el Callao.</p>
+
+
+
+                    <p><strong>Instrucciones:</strong> El diagrama debe contener los siguientes carriles obligatorios:
+                        Exportador, Importador, Agente de Aduanas, Freight Forwarder, Transportista terrestre, Terminal
+                        Portuario y Naviera. Luego, ubicarán el flujo de documentos y eventos:</p>
+
+                    <table class="activity-table">
+                        <tr>
+                            <th>Etapa Operativa</th>
+                            <th>Documento / Evento a mapear</th>
+                        </tr>
+                        <tr>
+                            <td>Negociación</td>
+                            <td>Quotation / PO</td>
+                        </tr>
+                        <tr>
+                            <td>Confirmación</td>
+                            <td>Sales Confirmation</td>
+                        </tr>
+                        <tr>
+                            <td>Preparación</td>
+                            <td>Invoice / Packing List</td>
+                        </tr>
+                        <tr>
+                            <td>Coordinación logística</td>
+                            <td>Booking</td>
+                        </tr>
+                        <tr>
+                            <td>Instrucciones navieras</td>
+                            <td>Shipping Instructions (SI)</td>
+                        </tr>
+                        <tr>
+                            <td>Autorización de exportación</td>
+                            <td>DAM</td>
+                        </tr>
+                        <tr>
+                            <td>Transporte interno</td>
+                            <td>GRE</td>
+                        </tr>
+                        <tr>
+                            <td>Entrega FCA</td>
+                            <td>Gate-in</td>
+                        </tr>
+                        <tr>
+                            <td>Transporte internacional</td>
+                            <td>B/L</td>
+                        </tr>
+                    </table>
+
+                    <p><strong>Capa de Responsabilidad:</strong> Para cada paso del diagrama, el estudiante deberá
+                        marcar el nivel de intervención usando esta nomenclatura visual:</p>
+                    <ul>
+                        <li><span class="status-badge badge-green">🟢</span> <strong>Responsable directo:</strong>
+                            Ejecuta y responde.</li>
+                        <li><span class="status-badge badge-yellow">🟡</span> <strong>Participa:</strong> Recibe
+                            información o apoya.</li>
+                        <li><span class="status-badge badge-red">🔴</span> <strong>No interviene:</strong> Fuera de su
+                            jurisdicción.</li>
+                    </ul>
+                    <p><em>Ejemplo en el Booking: Forwarder 🟢 | Exportador 🟡 | Agente de Aduanas 🔴</em></p>
+                </div>
+            </div>
+
+            <!-- ACTIVIDAD 2 -->
+            <div class="activity-card">
+                <div class="activity-header">Actividad 2 — Diseño Estratégico de Embalaje y Cubicaje</div>
+                <div class="activity-body">
+                    <div class="competence-box">
+                        <strong>Competencia:</strong> Tomar decisiones matemáticas y operativas sobre el embalaje para
+                        maximizar la utilización de la capacidad (FCL).
+                    </div>
+                    <p><strong>Caso:</strong> Exportaremos 35,000 T-shirts bajo FCA Callao en un contenedor de 40' High
+                        Cube (Capacidad operativa teórica: 76 CBM).</p>
+
+
+
+                    <p><strong>Entregable:</strong> Una propuesta de cubicaje fundamentada que detalle:</p>
+                    <ol>
+                        <li><strong>Configuración del empaque:</strong> ¿Cuántas unidades por bolsa? ¿Cuántas bolsas por
+                            caja? ¿Total de prendas por caja maestra?</li>
+                        <li><strong>Dimensiones propuestas:</strong> Largo, ancho y alto exacto de su caja maestra (en
+                            centímetros).</li>
+                        <li><strong>Cálculo operativo:</strong>
+                            <ul>
+                                <li>Número de cajas totales (35,000 / prendas por caja).</li>
+                                <li>Volumen unitario de la caja (Largo × ancho × alto).</li>
+                                <li>Volumen total a declarar (Volumen caja × número de cajas totales).</li>
+                                <li>Ratio de utilización (Volumen total utilizado vs. 76 CBM del contenedor).</li>
+                            </ul>
+                        </li>
+                        <li><strong>Decisión Estratégica:</strong> ¿Su configuración maximiza el contenedor minimizando
+                            los espacios vacíos? ¿Qué impacto tendría en los costos logísticos si el cliente exigiera
+                            empacar solo 10 prendas por caja?</li>
+                    </ol>
+                </div>
+            </div>
+
+            <!-- ACTIVIDAD 3 -->
+            <div class="activity-card">
+                <div class="activity-header">Actividad 3 — Auditoría de Consistencia Documental</div>
+                <div class="activity-body">
+                    <div class="competence-box">
+                        <strong>Competencia:</strong> Detectar errores e inconsistencias (rupturas de "herencia de
+                        datos") antes de que la carga salga al puerto.
+                    </div>
+                    <p><strong>Caso:</strong> Como auditores de exportación, acaban de recibir el <em>file</em> físico
+                        de la operación. Mañana se debe cargar el contenedor. Analicen los datos clave extraídos de los
+                        4 documentos principales:</p>
+
+                    <table class="activity-table" style="background-color: #FEFCBF; border: 1px solid #D69E2E;">
+                        <tr>
+                            <td width="30%"><strong>Purchase Order (PO):</strong></td>
+                            <td width="70%">35,000 T-shirts / Incoterm: FCA Callao</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Commercial Invoice:</strong></td>
+                            <td>35,000 PCS / USD 175,000.00</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Packing List:</strong></td>
+                            <td><span style="color:#C53030; font-weight:bold;">34,500 PCS</span> / 690 Cajas Maestras
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>GRE Remitente:</strong></td>
+                            <td>35,000 PCS / Traslado a Terminal Callao</td>
+                        </tr>
+                    </table>
+
+                    <p><strong>Entregable: Informe de Hallazgos Urgente que responda:</strong></p>
+                    <ol>
+                        <li>¿Cuál es la inconsistencia detectada?</li>
+                        <li>¿Qué otro documento de la cadena (que aún no se ha emitido) se verá inevitablemente afectado
+                            si este error no se corrige?</li>
+                        <li>¿Cuál será la consecuencia operativa y legal exacta en la aduana de exportación si el camión
+                            llega con esta documentación al puerto?</li>
+                    </ol>
+                </div>
+            </div>
+
+            <!-- ACTIVIDAD 4 -->
+            <div class="activity-card">
+                <div class="activity-header">Actividad 4 — Simulación de Contingencia Logística (Roleplay)</div>
+                <div class="activity-body">
+                    <div class="competence-box">
+                        <strong>Competencia:</strong> Coordinar actores, tomar decisiones bajo presión y mitigar riesgos
+                        en tiempo real.
+                    </div>
+                    <p><strong>Dinámica:</strong> El aula se dividirá en 4 grupos, asumiendo roles específicos que no
+                        pueden cruzar competencias institucionales:</p>
+                    <ul>
+                        <li><strong>Grupo 1:</strong> El Exportador (Dueños de la carga).</li>
+                        <li><strong>Grupo 2:</strong> Freight Forwarder (Agentes de carga internacional).</li>
+                        <li><strong>Grupo 3:</strong> Agente de Aduanas (Representantes legales ante SUNAT).</li>
+                        <li><strong>Grupo 4:</strong> Terminal Portuario (Operadores de la infraestructura).</li>
+                    </ul>
+
+                    <div class="risk-alert" style="margin-top: 15px; margin-bottom: 15px;">
+                        <div class="risk-header"><span class="risk-icon">🚨</span> SITUACIÓN DE CRISIS</div>
+                        <div class="risk-body"><strong>"La naviera acaba de informar que el buque adelantó su llegada.
+                                El <em>cut-off</em> físico (ingreso máximo del contenedor al puerto) se ha adelantado 24
+                                horas y vence hoy a las 17:00."</strong></div>
+                    </div>
+
+                    <p><strong>Entregable por grupo (Plan de Acción de Emergencia):</strong> Tienen 15 minutos para
+                        debatir y exponer:</p>
+                    <ol>
+                        <li>¿Qué información o documento exacto necesita recibir de los demás grupos de inmediato?</li>
+                        <li>¿Qué acción operativa y documentaria debe ejecutar su grupo en las próximas 3 horas?</li>
+                        <li>¿A qué actor deben comunicarle su resultado para no romper la cadena?</li>
+                    </ol>
+                </div>
+            </div>
+
+            <!-- ACTIVIDAD 5 -->
+            <div class="activity-card">
+                <div class="activity-header">Actividad 5 — Sustentación Ejecutiva (Pitch de Directorio)</div>
+                <div class="activity-body">
+                    <div class="competence-box">
+                        <strong>Competencia:</strong> Comunicación estratégica, defensa de decisiones operativas y
+                        visión de negocio integral.
+                    </div>
+                    <p><strong>Caso:</strong> Han completado la auditoría, el cubicaje y el plan de contingencia. Ahora
+                        deben presentar los resultados al Directorio de la empresa textil (representado por el
+                        Instructor).</p>
+
+                    <p><strong>Entregable:</strong> Un representante del equipo tendrá <strong>3 minutos
+                            exactos</strong> para sustentar oralmente:</p>
+                    <ul>
+                        <li>Por qué el uso de FCA Callao mitigó el riesgo financiero frente a un FOB.</li>
+                        <li>Cómo la configuración de cubicaje elegida representará un ahorro en falso flete.</li>
+                        <li>Cuál fue la vulnerabilidad más grande descubierta durante el mapeo de procesos (Swimlane) y
+                            cómo proponen solucionarla para futuros despachos.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="nav-right">
+                <a href="#indice" target="_self" class="back-to-top">⬆ Volver al índice</a>
+            </div>
+        </div>
+
+
+        <!-- Cierre -->
+        <a name="cierre" id="cierre"></a>
+        <div class="cta-entrega">
+            <h3>Próximos Pasos</h3>
+            <p>La siguiente sesión se verá la <strong>Negociación Comercial</strong>. En dicha sesión, analizaremos la
+                génesis
+                del contrato de compraventa internacional, aplicando técnicas de escrutinio para garantizar que la <span
+                    class="termino-tecnico">Quotation</span> y la <span class="termino-tecnico">Purchase Order</span>
+                nazcan perfectamente alineadas y sin vacíos contractuales.</p>
+        </div>
+
+        <div class="nav-right">
+            <a href="#indice" target="_self" class="back-to-top">⬆ Volver al índice</a>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
