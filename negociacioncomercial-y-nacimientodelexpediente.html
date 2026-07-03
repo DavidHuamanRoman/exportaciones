@@ -2758,6 +2758,185 @@
             text-transform: uppercase;
         }
 
+        /* --- ESTILOS HIPERREALISTAS PARA SALES CONFIRMATION --- */
+        .sc-paper {
+            background-color: #FDFDF9;
+            border: 2px solid #2C5282;
+            box-shadow: 4px 6px 15px rgba(0, 0, 0, 0.1);
+            padding: 40px;
+            margin: 30px auto;
+            font-family: Arial, sans-serif;
+            color: #2D3748;
+            max-width: 750px;
+            position: relative;
+        }
+
+        .sc-top-bar {
+            background-color: #2C5282;
+            color: #FFFFFF;
+            padding: 10px 20px;
+            font-weight: bold;
+            font-size: 14px;
+            text-align: right;
+            margin: -40px -40px 30px -40px;
+            letter-spacing: 2px;
+        }
+
+        .sc-title {
+            font-size: 22px;
+            font-weight: bold;
+            color: #1A365D;
+            text-align: center;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .sc-subtitle {
+            text-align: center;
+            font-size: 12px;
+            color: #718096;
+            margin-bottom: 30px;
+        }
+
+        .sc-parties {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 25px;
+        }
+
+        .sc-party-box {
+            width: 46%;
+            border: 1px solid #CBD5E0;
+            padding: 15px;
+            background-color: #FFFFFF;
+        }
+
+        .sc-party-title {
+            font-size: 11px;
+            font-weight: bold;
+            color: #FFFFFF;
+            background-color: #4A5568;
+            padding: 4px 8px;
+            display: inline-block;
+            margin-top: -26px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .sc-text {
+            font-size: 13px;
+            line-height: 1.5;
+            color: #2D3748;
+        }
+
+        .sc-clause {
+            background-color: #EBF8FF;
+            border-left: 4px solid #3182CE;
+            padding: 10px 15px;
+            font-size: 12px;
+            color: #2B6CB0;
+            font-weight: bold;
+            margin-bottom: 20px;
+            font-style: italic;
+        }
+
+        .sc-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+            font-size: 13px;
+        }
+
+        .sc-th {
+            background-color: #EDF2F7;
+            color: #2D3748;
+            padding: 10px;
+            text-align: left;
+            font-weight: bold;
+            border: 1px solid #CBD5E0;
+            text-transform: uppercase;
+            font-size: 11px;
+        }
+
+        .sc-td {
+            padding: 12px 10px;
+            border: 1px solid #CBD5E0;
+            background-color: #FFFFFF;
+            color: #1A365D;
+        }
+
+        .sc-highlight {
+            background-color: #FEFCBF;
+            font-weight: bold;
+            color: #975A16;
+            padding: 2px 5px;
+            border: 1px dashed #D69E2E;
+        }
+
+        .sc-totals-container {
+            display: flex;
+            justify-content: flex-end;
+            margin-bottom: 30px;
+        }
+
+        .sc-total-box {
+            background-color: #2C5282;
+            color: #FFFFFF;
+            padding: 10px 15px;
+            font-weight: bold;
+            font-size: 15px;
+            width: 250px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .sc-signatures {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 60px;
+            position: relative;
+        }
+
+        .sc-sign-block {
+            width: 42%;
+            text-align: center;
+        }
+
+        .sc-sign-line {
+            border-top: 2px solid #2D3748;
+            padding-top: 10px;
+            font-size: 12px;
+            font-weight: bold;
+            color: #1A365D;
+            text-transform: uppercase;
+        }
+
+        .sc-sign-role {
+            font-size: 11px;
+            color: #718096;
+            margin-top: 4px;
+            font-weight: normal;
+        }
+
+        .sc-stamp-agreed {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            margin-left: -90px;
+            border: 4px double #C53030;
+            color: #C53030;
+            padding: 10px 15px;
+            font-size: 18px;
+            font-weight: bold;
+            font-family: 'Times New Roman', Times, serif;
+            transform: rotate(-15deg);
+            border-radius: 8px;
+            letter-spacing: 2px;
+            z-index: 10;
+            background-color: rgba(255, 255, 255, 0.8);
+        }
+
         /* --- RESPONSIVIDAD (MOBILE FIRST) --- */
         @media (max-width: 768px) {
             .container {
@@ -3665,14 +3844,96 @@
                 gobernarán la transacción. La Sales Confirmation cumple tres funciones vitales:</p>
 
             <ol>
-                <li>Ratifica que el vendedor ha auditado la PO del cliente y acepta cumplirla.</li>
-                <li>Sirve como filtro final para corregir cualquier discrepancia de la PO antes de fabricar.
-                </li>
-                <li>Se erige como el contrato de compraventa internacional de facto para operaciones
+                <li class="li-check">Ratifica que el vendedor ha auditado la PO del cliente y acepta cumplirla.</li>
+                <li class="li-check">Sirve como filtro final para corregir cualquier discrepancia de la PO antes de
+                    fabricar.</li>
+                <li class="li-check">Se erige como el contrato de compraventa internacional de facto para operaciones
                     estandarizadas.
                 </li>
             </ol>
 
+            <div class="sc-paper">
+                <div class="sc-top-bar">ORIGINAL COPY - FOLIO 03</div>
+
+                <div class="sc-title">SALES CONFIRMATION</div>
+                <div class="sc-subtitle">Ref. PO-992-MP | Date: Oct 08, 2026</div>
+
+                <div class="sc-clause">
+                    "This document supersedes any previous agreements or Purchase Orders. By countersigning this
+                    confirmation, both parties legally bind themselves strictly to the terms stated below."
+                </div>
+
+                <div class="sc-parties">
+                    <div class="sc-party-box">
+                        <div class="sc-party-title">SELLER</div>
+                        <div class="sc-text">
+                            <strong>Textil Exportadora S.A.</strong><br>
+                            Av. Industrial 450, Lima, Perú<br>
+                            RUC: 20555666777
+                        </div>
+                    </div>
+                    <div class="sc-party-box">
+                        <div class="sc-party-title">BUYER</div>
+                        <div class="sc-text">
+                            <strong>Mode Paris Ltd.</strong><br>
+                            15 Rue de la Paix<br>
+                            75002 Paris, France
+                        </div>
+                    </div>
+                </div>
+
+                <table class="sc-table">
+                    <tr>
+                        <th class="sc-th">Description of Goods</th>
+                        <th class="sc-th" style="text-align: right;">Quantity</th>
+                        <th class="sc-th" style="text-align: right;">U. Price</th>
+                        <th class="sc-th" style="text-align: right;">Amount (USD)</th>
+                    </tr>
+                    <tr>
+                        <td class="sc-td">100% Cotton Premium T-Shirts (White)</td>
+                        <td class="sc-td" style="text-align: right;">35,000 PCS</td>
+                        <td class="sc-td" style="text-align: right;">$5.00</td>
+                        <td class="sc-td" style="text-align: right;">$175,000.00</td>
+                    </tr>
+                    <tr>
+                        <td class="sc-td" style="font-weight: bold; background-color: #F7FAFC;">LOCKED INCOTERM:</td>
+                        <td class="sc-td" style="background-color: #F7FAFC;" colspan="3">
+                            <span class="sc-highlight">FCA DP World Callao, Incoterms 2020</span>
+                            <span style="font-size: 11px; color: #4A5568; margin-left: 10px;">(Corrected from PO FOB
+                                terms)</span>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="sc-td" style="font-weight: bold; background-color: #F7FAFC;">PAYMENT TERMS:</td>
+                        <td class="sc-td" style="background-color: #F7FAFC;">
+                            30% Advance T/T, 70% against B/L copy
+                        </td>
+                        <td class="sc-td" style="font-weight: bold; background-color: #F7FAFC;">PACKAGING:</td>
+                        <td class="sc-td" style="background-color: #F7FAFC;">
+                            50 pcs/Carton
+                        </td>
+                    </tr>
+                </table>
+
+                <div class="sc-totals-container">
+                    <div class="sc-total-box">
+                        <span>TOTAL VALUE:</span>
+                        <span>USD 175,000.00</span>
+                    </div>
+                </div>
+
+                <div class="sc-signatures">
+                    <div class="sc-sign-block">
+                        <div class="sc-sign-line">Tu Nombre</div>
+                        <div class="sc-sign-role">Commercial Director - Textil Exportadora S.A.</div>
+                    </div>
+                    <div class="sc-stamp-agreed">LOCKED & EXECUTED</div>
+                    <div class="sc-sign-block">
+                        <div class="sc-sign-line">Accepted by Buyer</div>
+                        <div class="sc-sign-role">Authorized Purchasing Manager - Mode Paris</div>
+                    </div>
+                </div>
+            </div>
             <div class="decision-card-blue">
                 <p style="margin: 0;"><strong>Regla Estructural del Expediente:</strong> A partir del momento en
                     que
