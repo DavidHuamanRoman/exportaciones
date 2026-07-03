@@ -1,0 +1,4132 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sesión 2: Negociación Comercial y el Nacimiento del Expediente</title>
+    <style>
+        /* --- ESTILOS BASE Y TIPOGRAFÍA --- */
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333333;
+            background-color: #f4f7f6;
+            margin: 0;
+            padding: 20px;
+            font-size: 16px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #1a365d;
+            font-size: 28px;
+            border-bottom: 2px solid #2b6cb0;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            color: #2b6cb0;
+            font-size: 24px;
+            margin-top: 40px;
+            margin-bottom: 15px;
+            border-bottom: 1px solid #e2e8f0;
+            padding-bottom: 8px;
+        }
+
+        h3 {
+            color: #2c5282;
+            font-size: 20px;
+            margin-top: 25px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            margin-bottom: 15px;
+            font-size: 16px;
+        }
+
+        ul {
+            list-style-type: none;
+            padding: 0;
+            margin-bottom: 15px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        th,
+        td {
+            border: 1px solid #CBD5E0;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #2B6CB0;
+            color: #FFFFFF;
+        }
+
+        td {
+            background-color: #FFFFFF;
+        }
+
+        details {
+            background-color: #f7fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 6px;
+            padding: 15px;
+            margin-top: 15px;
+            transition: all 0.3s ease;
+        }
+
+        details[open] {
+            border-left: 4px solid #2b6cb0;
+            background-color: #ebf8ff;
+        }
+
+        summary {
+            font-weight: bold;
+            color: #2b6cb0;
+            cursor: pointer;
+            outline: none;
+            padding: 5px 0;
+            font-size: 16px;
+            display: flex;
+            align-items: center;
+        }
+
+        summary:hover {
+            color: #1a365d;
+        }
+
+        .details-content {
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px dashed #cbd5e0;
+            color: #2d3748;
+        }
+
+        /* --- COMPONENTES GLOBALES Y ALERTAS --- */
+        .instructor-info {
+            background-color: #ebf8fa;
+            border-left: 4px solid #2b6cb0;
+            padding: 15px;
+            margin-bottom: 25px;
+        }
+
+        .instructor-info strong {
+            color: #1a365d;
+        }
+
+        .termino-tecnico {
+            color: #2b6cb0;
+            font-style: italic;
+            font-weight: 600;
+            background-color: #ebf8ff;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 15px;
+        }
+
+        .methodology-alert {
+            background-color: #FFFAF0;
+            border: 2px solid #DD6B20;
+            border-radius: 6px;
+            padding: 20px;
+            margin: 25px 0;
+        }
+
+        .methodology-alert h3 {
+            color: #9C4221;
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+
+        .trampa-operativa {
+            background-color: #fffaf0;
+            border: 1px solid #ed8936;
+            border-left: 5px solid #dd6b20;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+
+        .trampa-operativa h4 {
+            color: #9C4221;
+            margin-top: 0;
+            margin-bottom: 10px;
+            font-size: 18px;
+            display: flex;
+            align-items: center;
+        }
+
+        .audit-box {
+            background-color: #f0f4f8;
+            border-left: 4px solid #4a5568;
+            padding: 20px;
+            margin-bottom: 25px;
+        }
+
+        .audit-challenge {
+            color: #2a4365;
+            font-weight: bold;
+            margin-top: 15px;
+            font-size: 18px;
+        }
+
+        .decision-card-red {
+            background-color: #FFF5F5;
+            border: 1px solid #FEB2B2;
+            border-left: 5px solid #E53E3E;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 4px;
+        }
+
+        .decision-card-blue {
+            background-color: #EBF8FF;
+            border: 1px solid #90CDF4;
+            border-left: 5px solid #3182CE;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 4px;
+        }
+
+        .activity-card {
+            background-color: #ffffff;
+            border: 1px solid #CBD5E0;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            overflow: hidden;
+        }
+
+        .activity-header {
+            background-color: #2B6CB0;
+            color: #ffffff;
+            padding: 16px 20px;
+            font-weight: bold;
+            font-size: 18px;
+            letter-spacing: 0.5px;
+        }
+
+        .activity-body {
+            padding: 25px;
+        }
+
+        .competence-box {
+            background-color: #EBF8FF;
+            border-left: 4px solid #3182CE;
+            padding: 12px 18px;
+            margin-bottom: 20px;
+            color: #2A4365;
+            font-size: 15px;
+            font-style: italic;
+            border-radius: 0 4px 4px 0;
+        }
+
+        .badge-blue {
+            display: inline-block;
+            background-color: #3182CE;
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: bold;
+            margin-right: 6px;
+            color: green;
+            text-align: center;
+            min-width: 20px;
+        }
+
+        /* --- GLOSARIO Y TABLA DE CONTENIDOS --- */
+        .toc {
+            background-color: #f7fafc;
+            border: 1px solid #e2e8f0;
+            padding: 20px;
+            margin-bottom: 30px;
+            border-radius: 6px;
+        }
+
+        .toc h4 {
+            margin-top: 0;
+            color: #2d3748;
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+
+        .glosario-modulo {
+            background-color: #edf2f7;
+            border: 1px solid #e2e8f0;
+            border-left: 4px solid #4a5568;
+            padding: 15px;
+            margin-top: 20px;
+            margin-bottom: 30px;
+            border-radius: 0 4px 4px 0;
+        }
+
+        .glosario-modulo h4 {
+            margin-top: 0;
+            color: #2d3748;
+            margin-bottom: 10px;
+            font-size: 16px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .glosario-modulo ul {
+            margin-bottom: 0;
+        }
+
+        .glosario-modulo li {
+            background: none;
+            padding-left: 0;
+            line-height: 1.6;
+            font-size: 14px;
+            border-bottom: 1px dashed #cbd5e0;
+            padding-bottom: 8px;
+            margin-bottom: 8px;
+        }
+
+        .glosario-modulo li:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+            margin-bottom: 0;
+        }
+
+        /* --- DIAGRAMAS Y ESTRUCTURAS VISUALES --- */
+
+        /* DOMINÓ */
+        .domino-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: #f7fafc;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #e2e8f0;
+            margin-top: 20px;
+            margin-bottom: 25px;
+            flex-wrap: wrap;
+        }
+
+        .domino-primary {
+            background-color: #2b6cb0;
+            color: #ffffff;
+            padding: 15px;
+            border-radius: 6px;
+            font-weight: bold;
+            text-align: center;
+            box-shadow: 4px 4px 0px #1a365d;
+            flex: 1;
+            min-width: 160px;
+            margin: 5px;
+        }
+
+        .domino-secondary {
+            background-color: #ffffff;
+            color: #4a5568;
+            padding: 15px;
+            border-radius: 6px;
+            border: 1px solid #cbd5e0;
+            text-align: center;
+            font-weight: bold;
+            flex: 1;
+            min-width: 80px;
+            margin: 5px;
+        }
+
+        /* MOCKUP CARPETA / DOSSIER */
+        .folder-wrapper {
+            margin-top: 25px;
+            margin-bottom: 25px;
+            text-align: left;
+        }
+
+        .folder-tab {
+            background-color: #2b6cb0;
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: bold;
+            padding: 8px 16px;
+            display: inline-block;
+            border-radius: 8px 8px 0 0;
+            border: 1px solid #2b6cb0;
+            border-bottom: none;
+            letter-spacing: 1px;
+        }
+
+        .folder-body {
+            background-color: #ffffff;
+            border: 2px solid #2b6cb0;
+            border-radius: 0 8px 8px 8px;
+            padding: 20px;
+            box-shadow: 4px 4px 0px #bee3f8;
+        }
+
+        .folder-item,
+        .folder-item-last {
+            background-color: #ebf8ff;
+            border-left: 4px solid #3182ce;
+            padding: 12px 15px;
+            font-weight: bold;
+            color: #2c5282;
+            font-size: 15px;
+            border-radius: 0 4px 4px 0;
+        }
+
+        .folder-item {
+            margin-bottom: 10px;
+        }
+
+        .folder-item-last {
+            margin-bottom: 0px;
+        }
+
+        /* DIAGRAMA ADN */
+        .dna-container {
+            background-color: #f0f4f8;
+            border-left: 4px solid #4a5568;
+            border-radius: 0 8px 8px 0;
+            padding: 20px;
+            margin-bottom: 30px;
+        }
+
+        .dna-title {
+            font-weight: bold;
+            color: #2a4365;
+            margin-bottom: 15px;
+            font-size: 16px;
+            text-transform: uppercase;
+        }
+
+        .dna-flow {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .dna-data-box {
+            background-color: #fffaf0;
+            border: 2px dashed #dd6b20;
+            padding: 12px;
+            text-align: center;
+            color: #9C4221;
+            border-radius: 6px;
+            font-size: 14px;
+            min-width: 110px;
+            margin: 5px 0;
+        }
+
+        .dna-line {
+            height: 4px;
+            background-color: #cbd5e0;
+            flex: 1;
+            min-width: 20px;
+            margin: 0 10px;
+        }
+
+        .dna-doc {
+            background-color: #ffffff;
+            border: 1px solid #cbd5e0;
+            padding: 10px;
+            text-align: center;
+            border-radius: 4px;
+            font-size: 13px;
+            color: #2D3748;
+            min-width: 100px;
+            margin: 5px 0;
+        }
+
+        .dna-doc strong {
+            display: block;
+            background-color: #ebf8ff;
+            padding: 5px;
+            margin-top: 8px;
+            border-radius: 2px;
+            color: #2b6cb0;
+            border: 1px solid #90cdf4;
+        }
+
+        /* GRÁFICO FINANCIERO */
+        .chart-wrapper {
+            background-color: #f7fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 6px;
+            padding: 20px;
+            margin: 15px 0;
+        }
+
+        .chart-title {
+            font-weight: bold;
+            color: #2a4365;
+            margin-bottom: 25px;
+            text-align: center;
+            font-size: 16px;
+        }
+
+        .chart-area {
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+            height: 120px;
+            border-bottom: 2px solid #a0aec0;
+            border-left: 2px solid #a0aec0;
+            padding: 0 10px;
+        }
+
+        .chart-bar {
+            width: 8%;
+            border-radius: 4px 4px 0 0;
+        }
+
+        .bar-low {
+            background-color: #3182ce;
+        }
+
+        .bar-high,
+        .chart-target {
+            background-color: #c53030;
+        }
+
+        .chart-target {
+            position: relative;
+        }
+
+        .chart-tooltip {
+            position: absolute;
+            top: -45px;
+            left: -40px;
+            width: 150px;
+            background-color: #2d3748;
+            color: #ffffff;
+            font-size: 12px;
+            padding: 6px;
+            border-radius: 4px;
+            text-align: center;
+            line-height: 1.3;
+            z-index: 10;
+        }
+
+        .chart-labels {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 10px;
+            font-size: 12px;
+            color: #4A5568;
+            padding: 0 5px;
+            font-weight: bold;
+        }
+
+        /* FACSÍMIL RADIOGRAFIADO Y DOCUMENTOS */
+        .radiography-container,
+        .doc-facsimile {
+            background-color: #ffffff;
+            border: 1px solid #cbd5e0;
+            border-radius: 6px;
+            margin: 25px 0;
+            font-family: 'Courier New', Courier, monospace;
+        }
+
+        .radiography-container {
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            overflow: hidden;
+        }
+
+        .doc-facsimile {
+            background-color: #FDFDF7;
+            padding: 25px;
+            box-shadow: 4px 4px 0px #CBD5E0;
+        }
+
+        .radiography-header,
+        .doc-facsimile-header {
+            text-align: center;
+            font-weight: bold;
+            letter-spacing: 1px;
+            font-size: 18px;
+        }
+
+        .radiography-header {
+            background-color: #2d3748;
+            color: #ffffff;
+            padding: 15px;
+        }
+
+        .doc-facsimile-header {
+            border-bottom: 2px dashed #9CA3AF;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+            color: #111827;
+        }
+
+        .radiography-body {
+            padding: 20px;
+        }
+
+        .radiography-row,
+        .doc-facsimile-row {
+            margin-bottom: 8px;
+            font-size: 15px;
+        }
+
+        .radiography-row {
+            padding: 12px 15px;
+            color: #4a5568;
+            display: flex;
+            align-items: center;
+        }
+
+        .doc-facsimile-row {
+            color: #374151;
+        }
+
+        .radiography-label {
+            width: 160px;
+            font-weight: bold;
+            color: #2d3748;
+        }
+
+        .hotspot-row,
+        .doc-highlight {
+            background-color: #FEFCBF;
+            border: 1px dashed #D69E2E;
+        }
+
+        .hotspot-row {
+            border-radius: 4px;
+        }
+
+        .doc-highlight {
+            padding: 2px 5px;
+            font-weight: bold;
+        }
+
+        .doc-error {
+            background-color: #FED7D7;
+            padding: 2px 5px;
+            font-weight: bold;
+            border: 1px solid #E53E3E;
+            color: #9B2C2C;
+        }
+
+        .hotspot-badge {
+            background-color: #dd6b20;
+            color: #ffffff;
+            width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 14px;
+            margin-right: 15px;
+            font-family: Arial, sans-serif;
+            flex-shrink: 0;
+        }
+
+        /* DIAGRAMA DE CUBICAJE Y CONTENEDOR */
+        .cubicaje-wrapper,
+        .risk-split-screen,
+        .volume-split-screen {
+            display: flex;
+            gap: 20px;
+            margin: 25px 0;
+            flex-wrap: wrap;
+        }
+
+        .cubicaje-box,
+        .risk-side,
+        .volume-side {
+            flex: 1;
+            min-width: 250px;
+            background-color: #ffffff;
+            padding: 15px;
+            border-radius: 6px;
+            border: 1px solid #cbd5e0;
+            text-align: center;
+        }
+
+        .risk-side {
+            background-color: #f7fafc;
+        }
+
+        .cubicaje-title,
+        .risk-header {
+            font-weight: bold;
+            font-size: 15px;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .risk-header {
+            padding-bottom: 10px;
+            border-bottom: 1px solid #cbd5e0;
+        }
+
+        .success-text {
+            color: #2b6cb0;
+        }
+
+        .danger-text {
+            color: #c53030;
+        }
+
+        .cubicaje-container-graphic,
+        .fcl-transparent {
+            border: 3px solid #4a5568;
+            background-color: #f7fafc;
+            display: flex;
+        }
+
+        .cubicaje-container-graphic {
+            padding: 6px;
+            min-height: 120px;
+            flex-direction: column;
+            justify-content: flex-end;
+        }
+
+        .fcl-transparent {
+            height: 120px;
+            border-radius: 4px;
+            margin: 15px auto;
+            width: 90%;
+            align-items: flex-end;
+            padding: 4px;
+        }
+
+        .border-safe {
+            border-color: #3182ce;
+        }
+
+        .border-danger,
+        .border-red {
+            border-color: #e53e3e;
+        }
+
+        .cubicaje-row {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 6px;
+        }
+
+        .carton-good,
+        .carton-bad {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 23%;
+            height: 32px;
+            font-weight: bold;
+            font-size: 13px;
+        }
+
+        .carton-good {
+            background-color: #ebf8ff;
+            border: 1px solid #3182ce;
+            color: #2b6cb0;
+        }
+
+        .carton-bad {
+            background-color: #ffffff;
+            border: 1px solid #e53e3e;
+            padding: 3px;
+        }
+
+        .carton-air {
+            background-color: #fed7d7;
+            color: #9B2C2C;
+            font-size: 12px;
+            font-weight: bold;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .cubicaje-desc {
+            font-size: 13px;
+            text-align: center;
+            margin-top: 12px;
+            color: #2D3748;
+        }
+
+        .cubicaje-overflow,
+        .overflow-zone {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            margin-top: 15px;
+            padding-top: 12px;
+            border-top: 1px dashed #cbd5e0;
+            justify-content: center;
+        }
+
+        .overflow-zone {
+            flex-direction: column;
+            border-top: 2px dashed #fc8181;
+        }
+
+        .tetris-perfect-safe {
+            width: 100%;
+            height: 100%;
+            background-color: #ebf8ff;
+            border: 1px solid #3182ce;
+            color: #2b6cb0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .tetris-full {
+            width: 100%;
+            height: 100%;
+            background-color: #fed7d7;
+            border: 1px solid #e53e3e;
+            color: #9b2c2c;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .status-badge {
+            display: inline-block;
+            padding: 8px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        .badge-safe {
+            background-color: #2B6CB0;
+            /* Fondo azul oscuro corporativo */
+            color: green;
+            /* Texto forzosamente blanco */
+            border: none;
+            display: inline-block;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+            margin-top: 10px;
+            box-shadow: 0 2px 4px rgba(43, 108, 176, 0.3);
+        }
+
+        .overflow-boxes {
+            font-size: 13px;
+            color: #4a5568;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .freight-penalty {
+            background-color: #c53030;
+            color: #ffffff;
+            padding: 6px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        /* ZOOM DOCUMENTAL (CABALLO DE TROYA) */
+        .trojan-container {
+            background-color: #ffffff;
+            border: 1px solid #cbd5e0;
+            border-radius: 6px;
+            margin: 25px 0;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            font-family: 'Courier New', Courier, monospace;
+        }
+
+        .trojan-header {
+            background-color: #4a5568;
+            color: #ffffff;
+            padding: 12px 20px;
+            font-weight: bold;
+            font-size: 16px;
+            border-radius: 6px 6px 0 0;
+        }
+
+        .trojan-body {
+            padding: 20px;
+        }
+
+        .trojan-row {
+            padding: 10px 15px;
+            margin-bottom: 8px;
+            font-size: 15px;
+            border-radius: 4px;
+        }
+
+        .trojan-match {
+            background-color: rgba(49, 130, 206, 0.1);
+            color: #2B6CB0;
+            border: 1px solid #3182CE;
+        }
+
+        .trojan-alert {
+            background-color: #fed7d7;
+            color: #9b2c2c;
+            border-left: 4px solid #c53030;
+        }
+
+        .trojan-zoom-box {
+            margin-top: 25px;
+            border: 2px dashed #e53e3e;
+            padding: 15px;
+            background-color: #fff5f5;
+            border-radius: 6px;
+            position: relative;
+        }
+
+        .trojan-zoom-title {
+            background-color: #e53e3e;
+            color: #ffffff;
+            display: inline-block;
+            padding: 5px 12px;
+            font-weight: bold;
+            font-size: 14px;
+            border-radius: 4px;
+            margin-top: -30px;
+            margin-bottom: 15px;
+            font-family: Arial, sans-serif;
+        }
+
+        /* DIAGRAMA DE BIFURCACIÓN */
+        .bifurcation-wrapper {
+            margin-top: 25px;
+            background-color: #f7fafc;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #e2e8f0;
+        }
+
+        .bifurcation-start {
+            background-color: #2d3748;
+            color: #ffffff;
+            text-align: center;
+            padding: 15px;
+            border-radius: 6px;
+            margin-bottom: 20px;
+            font-size: 15px;
+        }
+
+        .bifurcation-branches {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .path-box {
+            flex: 1;
+            min-width: 250px;
+            background-color: #ffffff;
+            border-radius: 6px;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .path-red {
+            border: 2px solid #feb2b2;
+        }
+
+        .path-blue {
+            border: 2px solid #90cdf4;
+        }
+
+        .path-title {
+            font-weight: bold;
+            font-size: 15px;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .title-red {
+            color: #c53030;
+        }
+
+        .title-blue {
+            color: #2b6cb0;
+        }
+
+        .path-step {
+            background-color: #edf2f7;
+            padding: 10px;
+            border-radius: 4px;
+            font-size: 14px;
+            color: #4a5568;
+        }
+
+        .path-result {
+            padding: 12px;
+            border-radius: 4px;
+            font-size: 14px;
+            margin-top: 15px;
+        }
+
+        .result-red {
+            background-color: #fff5f5;
+            color: #c53030;
+            border: 1px solid #feb2b2;
+        }
+
+        .result-blue {
+            background-color: #ebf8ff;
+            color: #2b6cb0;
+            border: 1px solid #90cdf4;
+        }
+
+        /* SEMÁFORO DE TRAZABILIDAD Y PUENTES */
+        .traceability-wrapper {
+            background-color: #fdfdf7;
+            border: 1px solid #cbd5e0;
+            padding: 25px;
+            margin: 30px 0;
+            border-radius: 6px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        }
+
+        .traceability-header-row {
+            display: flex;
+            margin-bottom: 15px;
+            font-weight: bold;
+            font-size: 14px;
+            color: #4a5568;
+            text-align: center;
+        }
+
+        .trace-col-title {
+            width: 35%;
+            background-color: #edf2f7;
+            padding: 10px;
+            border-radius: 4px;
+        }
+
+        .trace-col-center {
+            width: 30%;
+        }
+
+        .traceability-data-row {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .trace-box {
+            width: 35%;
+            background-color: #ffffff;
+            border: 1px solid #cbd5e0;
+            padding: 12px;
+            text-align: center;
+            border-radius: 4px;
+            font-family: 'Courier New', Courier, monospace;
+            font-weight: bold;
+            font-size: 15px;
+            color: #2d3748;
+        }
+
+        .box-alert {
+            background-color: #fed7d7;
+            border-color: #e53e3e;
+            color: #9b2c2c;
+        }
+
+        .trace-conn,
+        .bridge-span {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+        }
+
+        .trace-conn {
+            width: 30%;
+        }
+
+        .bridge-span {
+            flex: 1;
+            min-width: 150px;
+        }
+
+        .conn-line {
+            height: 4px;
+            width: 100%;
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 1;
+        }
+
+        .conn-safe {
+            background-color: #3182ce;
+        }
+
+        .conn-red {
+            background: repeating-linear-gradient(45deg, #e53e3e, #e53e3e 10px, #ffffff 10px, #ffffff 20px);
+        }
+
+        .conn-icon {
+            background-color: #ffffff;
+            padding: 4px 8px;
+            border-radius: 12px;
+            font-size: 12px;
+            z-index: 2;
+            border: 1px solid #cbd5e0;
+            color: #2b6cb0;
+            font-weight: bold;
+        }
+
+        .bridge-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin: 25px 0;
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 6px;
+            border: 1px solid #cbd5e0;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .bridge-node {
+            width: 130px;
+            text-align: center;
+            padding: 15px 10px;
+            border-radius: 6px;
+            font-weight: bold;
+            font-size: 13px;
+        }
+
+        .node-doc {
+            background-color: #ebf8ff;
+            border: 2px solid #3182ce;
+            color: #2b6cb0;
+        }
+
+        .node-truck {
+            background-color: #fffaf0;
+            border: 2px solid #dd6b20;
+            color: #9C4221;
+        }
+
+        .bridge-road {
+            width: 100%;
+            height: 12px;
+            background-color: #4a5568;
+            margin-bottom: 10px;
+            border-top: 2px dashed #a0aec0;
+            border-bottom: 2px dashed #a0aec0;
+        }
+
+        .bridge-warning {
+            background-color: #fed7d7;
+            color: #9B2C2C;
+            font-size: 11px;
+            font-weight: bold;
+            padding: 5px 10px;
+            border-radius: 4px;
+            border: 1px solid #fc8181;
+            white-space: nowrap;
+        }
+
+        /* LA DOBLE LLAVE */
+        .double-key-wrapper {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: #f0f4f8;
+            border: 1px solid #cbd5e0;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 25px 0;
+            text-align: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .key-side {
+            flex: 1;
+            min-width: 140px;
+            background-color: #ffffff;
+            padding: 15px 10px;
+            border-radius: 6px;
+            border: 1px solid #e2e8f0;
+            color: #4a5568;
+        }
+
+        .safe-center {
+            flex: 1;
+            min-width: 160px;
+            background-color: #2b6cb0;
+            color: #ffffff;
+            padding: 20px 10px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            border: 2px solid #1a365d;
+            z-index: 2;
+        }
+
+        /* EL EMBUDO */
+        .funnel-wrapper {
+            background-color: #f7fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 25px;
+            margin: 30px 0;
+            text-align: center;
+        }
+
+        .funnel-title {
+            font-weight: bold;
+            color: #2d3748;
+            margin-bottom: 20px;
+            letter-spacing: 0.5px;
+        }
+
+        .funnel-top-row,
+        .funnel-bottom-row {
+            display: flex;
+            justify-content: center;
+        }
+
+        .funnel-top-row {
+            gap: 20px;
+        }
+
+        .funnel-bottom-row {
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .funnel-data-raw {
+            background-color: #fffaf0;
+            border: 1px dashed #dd6b20;
+            color: #9C4221;
+            padding: 10px 20px;
+            border-radius: 4px;
+            font-size: 14px;
+            width: 120px;
+        }
+
+        .funnel-lock-mechanism {
+            background-color: #4a5568;
+            color: #ffffff;
+            padding: 15px;
+            border-radius: 6px;
+            display: inline-block;
+            width: 80%;
+            max-width: 400px;
+            box-shadow: 0 4px 0px #2d3748;
+        }
+
+        .funnel-ice-block {
+            background-color: #ebf8ff;
+            border: 2px solid #3182ce;
+            color: #2b6cb0;
+            padding: 15px;
+            font-weight: bold;
+            border-radius: 4px;
+            display: inline-block;
+            width: 70%;
+            max-width: 350px;
+            margin-bottom: 20px;
+        }
+
+        .funnel-doc-copy {
+            background-color: #ffffff;
+            border: 1px solid #cbd5e0;
+            border-top: 3px solid #3182ce;
+            padding: 10px;
+            border-radius: 4px;
+            font-size: 13px;
+            color: #4a5568;
+            width: 90px;
+        }
+
+        /* PUNTO DE NO RETORNO (LÍNEA DE TIEMPO) */
+        .timeline-wrapper {
+            margin-top: 25px;
+            background-color: #ffffff;
+            border: 1px solid #cbd5e0;
+            border-radius: 6px;
+            padding: 20px;
+        }
+
+        .timeline-title {
+            text-align: center;
+            font-weight: bold;
+            color: #c53030;
+            margin-bottom: 20px;
+            font-size: 15px;
+        }
+
+        .timeline-track {
+            display: flex;
+            align-items: stretch;
+            height: 100px;
+            margin-bottom: 20px;
+        }
+
+        .time-phase {
+            flex: 1;
+            padding: 15px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .phase-yellow {
+            background-color: #fefcbf;
+            border: 1px solid #d69e2e;
+            border-right: none;
+            border-radius: 6px 0 0 6px;
+            color: #975a16;
+        }
+
+        .phase-safe {
+            background-color: #ebf8fa;
+            border: 1px solid #63b3ed;
+            border-left: none;
+            border-radius: 0 6px 6px 0;
+            color: #2c5282;
+        }
+
+        .time-wall {
+            width: 40px;
+            background-color: #e53e3e;
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 0 10px rgba(229, 62, 62, 0.5);
+            z-index: 2;
+        }
+
+        .timeline-alert {
+            background-color: #fff5f5;
+            padding: 12px;
+            border-left: 4px solid #e53e3e;
+            font-size: 13px;
+            color: #9b2c2c;
+        }
+
+        /* ESCÁNER DEL AUDITOR */
+        .scanner-instruction-wrapper {
+            background-color: #2d3748;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .scanner-title {
+            color: #ffffff;
+            font-weight: bold;
+            text-align: center;
+            font-size: 16px;
+            margin-bottom: 5px;
+        }
+
+        .scanner-subtitle {
+            color: #E2E8F0;
+            text-align: center;
+            font-size: 13px;
+            margin-bottom: 20px;
+            font-style: italic;
+        }
+
+        .scanner-simulation {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: #1a202c;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .scanner-col {
+            flex: 1;
+            min-width: 140px;
+        }
+
+        .scan-header {
+            color: #E2E8F0;
+            font-size: 12px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .scan-row {
+            padding: 8px 10px;
+            margin-bottom: 5px;
+            border-radius: 4px;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 13px;
+            font-weight: bold;
+            color: #E2E8F0;
+        }
+
+        .match-row {
+            background-color: rgba(72, 187, 120, 0.15);
+            color: #9AE6B4;
+            /* Verde brillante de alto contraste */
+            border: 1px solid #2f855a;
+        }
+
+        .alert-row {
+            background-color: rgba(229, 62, 62, 0.2);
+            color: #FEB2B2;
+            border: 1px dashed #e53e3e;
+            box-shadow: 0 0 8px rgba(229, 62, 62, 0.4);
+        }
+
+        .scanner-laser-zone {
+            width: 40px;
+            height: 100px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-end;
+            padding-bottom: 15px;
+        }
+
+        .laser-beam {
+            width: 100%;
+            height: 2px;
+            background-color: #fc8181;
+            box-shadow: 0 0 10px #e53e3e, 0 0 20px #e53e3e;
+        }
+
+        .laser-node {
+            width: 8px;
+            height: 8px;
+            background-color: #ffffff;
+            border-radius: 50%;
+            margin-top: -5px;
+            box-shadow: 0 0 8px #fc8181;
+        }
+
+        /* PANTALLA RIESGO FÍSICO (FCA vs FOB) */
+        .risk-graphic {
+            height: 180px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            align-items: center;
+            position: relative;
+            background-color: #ebf8ff;
+            border-radius: 4px;
+            overflow: hidden;
+            border: 1px solid #bee3f8;
+        }
+
+        /* ESCÁNER DE ALINEACIÓN (MÓDULO 5) */
+        .alignment-scanner {
+            background-color: #f7fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 30px 20px 45px 20px;
+            text-align: center;
+            margin: 25px 0;
+            overflow: hidden;
+        }
+
+        .folio-stack {
+            position: relative;
+            width: 100%;
+            max-width: 320px;
+            height: 180px;
+            margin: 0 auto;
+        }
+
+        .folio-layer {
+            position: absolute;
+            width: 220px;
+            height: 70px;
+            background-color: #ffffff;
+            border: 1px solid #cbd5e0;
+            box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.1);
+            padding: 12px;
+            font-size: 13px;
+            font-weight: bold;
+            color: #4a5568;
+            text-align: left;
+            border-radius: 2px;
+        }
+
+        .layer-1 {
+            top: 0px;
+            left: 0px;
+            z-index: 1;
+        }
+
+        .layer-2 {
+            top: 35px;
+            left: 25px;
+            z-index: 2;
+        }
+
+        .layer-3 {
+            top: 70px;
+            left: 50px;
+            z-index: 3;
+        }
+
+        .laser-vertical {
+            position: absolute;
+            left: 170px;
+            top: -15px;
+            width: 4px;
+            height: 170px;
+            background-color: #3182CE;
+            z-index: 4;
+            box-shadow: 0 0 10px #4299E1;
+        }
+
+        .laser-data-tag {
+            position: absolute;
+            left: 185px;
+            top: 60px;
+            background-color: #2B6CB0;
+            color: #ffffff;
+            padding: 5px 10px;
+            font-size: 12px;
+            font-weight: bold;
+            border-radius: 4px;
+            z-index: 5;
+            white-space: nowrap;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+            font-family: 'Courier New', Courier, monospace;
+        }
+
+        /* NACIMIENTO DEL DOSSIER */
+        .dossier-showcase {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 30px;
+            background-color: #f0f4f8;
+            border: 1px solid #cbd5e0;
+            padding: 25px;
+            border-radius: 6px;
+            gap: 20px;
+        }
+
+        .dossier-text-side {
+            flex: 1;
+            min-width: 220px;
+        }
+
+        .dossier-graphic-side {
+            flex: 1;
+            min-width: 250px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .dossier-cover {
+            background-color: #2b6cb0;
+            padding: 15px 20px 20px 35px;
+            border-radius: 4px 12px 12px 4px;
+            width: 100%;
+            max-width: 320px;
+            position: relative;
+            box-shadow: 4px 4px 0px #1a365d;
+        }
+
+        .dossier-clip {
+            position: absolute;
+            left: 10px;
+            top: 20px;
+            width: 12px;
+            height: 80%;
+            background-color: #a0aec0;
+            border-radius: 4px;
+            border: 1px solid #718096;
+            box-shadow: inset 1px 0 2px rgba(255, 255, 255, 0.5);
+        }
+
+        .dossier-page {
+            margin-bottom: 8px;
+            padding: 10px 15px;
+            font-size: 13px;
+            font-weight: bold;
+            border-radius: 2px;
+        }
+
+        .page-solid {
+            background-color: #ffffff;
+            color: #1A365D;
+            border-left: 4px solid #3182ce;
+            box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+        }
+
+        .page-faded {
+            background-color: rgba(255, 255, 255, 0.15);
+            color: #EBF8FF;
+            border: 1px dashed #63b3ed;
+            font-style: italic;
+        }
+
+        .dossier-divider {
+            color: #90cdf4;
+            font-size: 11px;
+            margin: 15px 0 10px 0;
+            text-align: center;
+            letter-spacing: 1px;
+            font-weight: bold;
+        }
+
+        /* --- DECLARACIÓN DE ÍCONOS SVG Y REGLAS OPTIMIZADAS --- */
+
+        .icon-user {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%231a365d"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>') no-repeat left 2px;
+            background-size: 18px 18px;
+            padding-left: 26px;
+        }
+
+        .icon-book {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%231a365d"><path d="M18 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 4h5v8l-2.5-1.5L6 12V4z"/></svg>') no-repeat left 2px;
+            background-size: 18px 18px;
+            padding-left: 26px;
+        }
+
+        .icon-bookmark {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%231a365d"><path d="M17 3H7c-1.1 0-1.99.9-1.99 2L5 21l7-3 7 3V5c0-1.1-.9-2-2-2z"/></svg>') no-repeat left 2px;
+            background-size: 18px 18px;
+            padding-left: 26px;
+        }
+
+        .icon-warning {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23c05621"><path d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z"/></svg>') no-repeat left center;
+            background-size: 24px 24px;
+            padding-left: 32px;
+        }
+
+        .icon-file {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23dd6b20"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>') no-repeat center center;
+            background-size: 18px 18px;
+            display: inline-block;
+            width: 24px;
+            height: 24px;
+            margin-right: 8px;
+        }
+
+        .domino-arrow,
+        .icon-arrow-down {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23a0aec0"><path d="M20 12l-1.41-1.41L13 16.17V4h-2v12.17l-5.58-5.59L4 12l8 8 8-8z"/></svg>') no-repeat center center;
+            background-size: 24px 24px;
+            width: 24px;
+            height: 24px;
+            color: transparent;
+        }
+
+        .domino-arrow {
+            margin: 0 5px;
+        }
+
+        .icon-arrow-down {
+            margin: 8px auto;
+        }
+
+        .toc-item {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20"><path fill="%232b6cb0" d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>') no-repeat left 3px;
+            background-size: 20px 20px;
+            padding-left: 30px;
+            margin-bottom: 10px;
+            line-height: 1.8;
+        }
+
+        .li-calendar {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%232b6cb0"><path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11z"/></svg>') no-repeat left 3px;
+            background-size: 20px 20px;
+            padding-left: 32px;
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+
+        .li-map {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%232b6cb0"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>') no-repeat left 3px;
+            background-size: 20px 20px;
+            padding-left: 32px;
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+
+        .li-money {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%232b6cb0"><path d="M12 1L3 5v2h18V5l-9-4zM5 9h2v7H5V9zm6 0h2v7h-2V9zm6 0h2v7h-2V9zm-14 9v2h18v-2H3z"/></svg>') no-repeat left 3px;
+            background-size: 20px 20px;
+            padding-left: 32px;
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+
+        .icon-chart {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%232a4365"><path d="M3.5 18.49l6-6.01 4 4L22 6.92l-1.41-1.41-7.09 7.97-4-4L2 16.99z"/></svg>') no-repeat left center;
+            background-size: 20px 20px;
+            padding-left: 28px;
+            display: inline-block;
+        }
+
+        .icon-search-doc {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23ffffff"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>') no-repeat left center;
+            background-size: 20px 20px;
+            padding-left: 28px;
+            display: inline-block;
+        }
+
+        .icon-search-white {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23ffffff"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>') no-repeat left center;
+            background-size: 18px 18px;
+            padding-left: 26px;
+            display: inline-block;
+        }
+
+        .icon-box-blue {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%232b6cb0"><path d="M21 16.5c0 .38-.21.71-.53.88l-7.9 4.44c-.16.12-.36.18-.57.18-.21 0-.41-.06-.57-.18l-7.9-4.44A.991.991 0 0 1 3 16.5v-9c0-.38.21-.71.53-.88l7.9-4.44c.16-.12.36-.18.57-.18.21 0 .41.06.57.18l7.9 4.44c.32.17.53.5.53.88v9zM12 4.15L6.04 7.5 12 10.85l5.96-3.35L12 4.15z"/></svg>') no-repeat left center;
+            background-size: 18px 18px;
+            padding-left: 24px;
+            display: inline-block;
+        }
+
+        .icon-box-red {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23c53030"><path d="M21 16.5c0 .38-.21.71-.53.88l-7.9 4.44c-.16.12-.36.18-.57.18-.21 0-.41-.06-.57-.18l-7.9-4.44A.991.991 0 0 1 3 16.5v-9c0-.38.21-.71.53-.88l7.9-4.44c.16-.12.36-.18.57-.18.21 0 .41.06.57.18l7.9 4.44c.32.17.53.5.53.88v9zM12 4.15L6.04 7.5 12 10.85l5.96-3.35L12 4.15z"/></svg>') no-repeat left center;
+            background-size: 18px 18px;
+            padding-left: 24px;
+            display: inline-block;
+        }
+
+        .icon-box-white {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23ffffff"><path d="M21 16.5c0 .38-.21.71-.53.88l-7.9 4.44c-.16.12-.36.18-.57.18-.21 0-.41-.06-.57-.18l-7.9-4.44A.991.991 0 0 1 3 16.5v-9c0-.38.21-.71.53-.88l7.9-4.44c.16-.12.36-.18.57-.18.21 0 .41.06.57.18l7.9 4.44c.32.17.53.5.53.88v9zM12 4.15L6.04 7.5 12 10.85l5.96-3.35L12 4.15z"/></svg>') no-repeat left center;
+            background-size: 16px 16px;
+            padding-left: 22px;
+        }
+
+        .icon-box-gray {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%234a5568"><path d="M21 16.5c0 .38-.21.71-.53.88l-7.9 4.44c-.16.12-.36.18-.57.18-.21 0-.41-.06-.57-.18l-7.9-4.44A.991.991 0 0 1 3 16.5v-9c0-.38.21-.71.53-.88l7.9-4.44c.16-.12.36-.18.57-.18.21 0 .41.06.57.18l7.9 4.44c.32.17.53.5.53.88v9zM12 4.15L6.04 7.5 12 10.85l5.96-3.35L12 4.15z"/></svg>') no-repeat left center;
+            background-size: 16px 16px;
+            padding-left: 20px;
+        }
+
+        .icon-dict {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%232d3748"><path d="M21 5c-1.11-.35-2.33-.5-3.5-.5-1.95 0-4.05.4-5.5 1.5-1.45-1.1-3.55-1.5-5.5-1.5S2.45 4.9 1 6v14.65c0 .25.25.5.5.5.1 0 .15-.05.25-.05C3.1 20.45 5.05 20 6.5 20c1.95 0 4.05.4 5.5 1.5 1.35-.85 3.8-1.5 5.5-1.5 1.65 0 3.35.3 4.75 1.05.1.05.15.05.25.05.25 0 .5-.25.5-.5V6c-.6-.45-1.25-.75-2-1zM21 18.5c-1.1-.35-2.3-.5-3.5-.5-1.7 0-4.15.65-5.5 1.5V8c1.35-.85 3.8-1.5 5.5-1.5 1.2 0 2.4.15 3.5.5v11.5z"/></svg>') no-repeat left center;
+            background-size: 20px 20px;
+            padding-left: 28px;
+        }
+
+        .icon-po {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23ffffff"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>') no-repeat left center;
+            background-size: 20px 20px;
+            padding-left: 28px;
+            display: inline-block;
+        }
+
+        .icon-zoom {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23ffffff"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>') no-repeat left center;
+            background-size: 16px 16px;
+            padding-left: 22px;
+            display: inline-block;
+        }
+
+        .icon-inbox {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23ffffff"><path d="M19 3H4.99c-1.11 0-1.98.89-1.98 2L3 19c0 1.1.88 2 1.99 2H19c1.1 0 2-.9 2-2V5c0-1.11-.9-2-2-2zm0 12h-4c0 1.66-1.35 3-3 3s-3-1.34-3-3H4.99V5H19v10z"/></svg>') no-repeat center top;
+            background-size: 24px 24px;
+            padding-top: 28px;
+            display: block;
+        }
+
+        .icon-path-error {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23c53030"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>') no-repeat left center;
+            background-size: 18px 18px;
+            padding-left: 24px;
+            display: inline-block;
+        }
+
+        .icon-path-success {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%232b6cb0"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>') no-repeat left center;
+            background-size: 20px 20px;
+            padding-left: 26px;
+            display: inline-block;
+        }
+
+        .icon-trace-match {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%232b6cb0"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>') no-repeat left center;
+            background-size: 16px 16px;
+            padding-left: 20px;
+            display: inline-block;
+        }
+
+        .icon-bolt {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23c53030"><path d="M11 21h-1l1-7H7.5c-.58 0-.57-.32-.38-.66C7.67 12.16 8.56 10.43 10 8.5c1.47-1.96 2.21-2.94 2.21-2.94C12.3 5.34 12.56 5 13 5h1l-1 7h3.5c.49 0 .56.33.47.51l-.07.15C16.95 12.76 14.28 17.54 11 21z"/></svg>') no-repeat left center;
+            background-size: 16px 16px;
+            padding-left: 20px;
+            display: inline-block;
+        }
+
+        .icon-key {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%234a5568"><path d="M12.65 10A5.99 5.99 0 0 0 7 6c-3.31 0-6 2.69-6 6s2.69 6 6 6a5.99 5.99 0 0 0 5.65-4H17v4h4v-4h2v-4H12.65zM7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"/></svg>') no-repeat center center;
+            background-size: 24px 24px;
+            width: 24px;
+            height: 24px;
+            margin: 0 auto 8px auto;
+            display: block;
+        }
+
+        .icon-lock-large {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23ffffff"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zM9 6c0-1.66 1.34-3 3-3s3 1.34 3 3v2H9V6zm9 14H6V10h12v10zm-6-3c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2z"/></svg>') no-repeat center center;
+            background-size: 28px 28px;
+            width: 28px;
+            height: 28px;
+            margin: 0 auto 5px auto;
+            display: block;
+        }
+
+        .icon-lock-blue {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%232b6cb0"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zM9 6c0-1.66 1.34-3 3-3s3 1.34 3 3v2H9V6zm9 14H6V10h12v10zm-6-3c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2z"/></svg>') no-repeat center center;
+            background-size: 28px 28px;
+            width: 28px;
+            height: 28px;
+            margin: 0 auto 5px auto;
+            display: block;
+        }
+
+        .icon-gear {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23ffffff"><path d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.06-.94l2.03-1.58c.18-.14.23-.41.12-.61l-1.92-3.32c-.12-.22-.37-.29-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54c-.04-.24-.24-.41-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.56-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.06.94l-2.03 1.58c-.18.14-.23.41-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .43-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.49-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z"/></svg>') no-repeat left center;
+            background-size: 20px 20px;
+            padding-left: 26px;
+            display: inline-block;
+        }
+
+        .icon-frozen {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%232b6cb0"><path d="M22 11h-4.17l3.24-3.24-1.41-1.42L15 11h-2V9l4.66-4.66-1.42-1.41L13 6.17V2h-2v4.17L7.76 2.93 6.34 4.34 11 9v2H9L4.34 6.34 2.93 7.76 6.17 11H2v2h4.17l-3.24 3.24 1.41 1.42L9 13h2v2l-4.66 4.66 1.42-1.41L11 17.83V22h2v-4.17l3.24 3.24 1.42-1.41L13 15v-2h2l4.66 4.66 1.42-1.41L17.83 13H22v-2z"/></svg>') no-repeat left center;
+            background-size: 20px 20px;
+            padding-left: 28px;
+            display: inline-block;
+        }
+
+        .icon-truck-crash {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23e53e3e"><path d="M20 8h-3V4H3c-1.1 0-2 .9-2 2v11h2c0 1.66 1.34 3 3 3s3-1.34 3-3h6c0 1.66 1.34 3 3 3s3-1.34 3-3h2v-5l-3-4zm-.5 1.5l1.96 2.5H17V9.5h2.5zM6 18c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm12 0c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1z"/></svg>') no-repeat center center;
+            background-color: #ffffff;
+            background-size: 24px 24px;
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            box-shadow: 0 0 5px rgba(229, 62, 62, 0.5);
+            border: 2px solid #e53e3e;
+            position: absolute;
+            right: -17px;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 3;
+        }
+
+        .icon-truck-orange {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23c05621"><path d="M20 8h-3V4H3c-1.1 0-2 .9-2 2v11h2c0 1.66 1.34 3 3 3s3-1.34 3-3h6c0 1.66 1.34 3 3 3s3-1.34 3-3h2v-5l-3-4zM6 18.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm13.5-9l1.96 2.5H17V9.5h2.5zm-1.5 9c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/></svg>') no-repeat center center;
+            background-size: 28px 28px;
+            width: 28px;
+            height: 28px;
+            margin: 0 auto 5px auto;
+            display: block;
+        }
+
+        .icon-lightbulb {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%232b6cb0"><path d="M9 21c0 .55.45 1 1 1h4c.55 0 1-.45 1-1v-1H9v1zm3-19C8.14 2 5 5.14 5 9c0 2.38 1.19 4.47 3 5.74V17c0 .55.45 1 1 1h6c.55 0 1-.45 1-1v-2.26c1.81-1.27 3-3.36 3-5.74 0-3.86-3.14-7-7-7zm2.85 11.1l-.85.6V16h-4v-2.3l-.85-.6C7.8 12.16 7 10.63 7 9c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.63-.8 3.16-2.15 4.1z"/></svg>') no-repeat left center;
+            background-size: 18px 18px;
+            padding-left: 24px;
+        }
+
+        .icon-alert-white {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23ffffff"><path d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z"/></svg>') no-repeat left center;
+            background-size: 16px 16px;
+            padding-left: 22px;
+        }
+
+        .icon-warning-red {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23e53e3e"><path d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z"/></svg>') no-repeat center center;
+            background-size: 18px 18px;
+            display: inline-block;
+            width: 24px;
+            height: 24px;
+            margin-right: 8px;
+        }
+
+        .icon-check-blue {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%232b6cb0"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>') no-repeat left center;
+            background-size: 16px 16px;
+            padding-left: 20px;
+        }
+
+        .icon-shield-blue {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%2338a169"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>') no-repeat center center;
+            background-size: 18px 18px;
+            display: inline-block;
+            width: 24px;
+            height: 24px;
+            margin-right: 8px;
+        }
+
+        .icon-mission {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23ffffff"><path d="M14.4 6L14 4H5v17h2v-7h5.6l.4 2h7V6z"/></svg>') no-repeat left center;
+            background-size: 20px 20px;
+            padding-left: 28px;
+            display: inline-block;
+        }
+
+        .icon-competence {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%232a4365"><path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72l5 2.73 5-2.73v3.72z"/></svg>') no-repeat left 2px;
+            background-size: 22px 22px;
+            padding-left: 32px;
+            display: inline-block;
+        }
+
+        .icon-doc-check {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%233182ce"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm-3 16l-4-4 1.41-1.41L11 15.17l5.59-5.59L18 11l-7 7zM13 9V3.5L18.5 9H13z"/></svg>') no-repeat center center;
+            background-size: 18px 18px;
+            display: inline-block;
+            width: 24px;
+            height: 24px;
+            margin-right: 8px;
+        }
+
+        .icon-doc-pending {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23ebf8ff"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm-2 16H8v-2h4v2zm0-4H8v-2h4v2zm0-4H8V8h4v2zm1-1.5V3.5L18.5 9H13z"/></svg>') no-repeat left 10px center;
+            background-size: 16px 16px;
+            padding-left: 32px;
+        }
+
+        .icon-synthesis {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23ffffff"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4L9 16.2z"/></svg>') no-repeat 6px center;
+            background-size: 14px 14px;
+            padding-left: 24px;
+            color: #111827
+        }
+
+        /* --- MÓDULO DE PAGOS Y MATRIZ DE RIESGO --- */
+        .payment-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin: 25px 0;
+        }
+
+        .payment-card {
+            background-color: #ffffff;
+            border: 1px solid #cbd5e0;
+            border-radius: 6px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            flex: 1;
+            min-width: 280px;
+            padding: 20px;
+            border-top: 5px solid #2b6cb0;
+        }
+
+        .border-green {
+            border-top-color: #38a169;
+        }
+
+        .border-blue {
+            border-top-color: #3182ce;
+        }
+
+        .border-orange {
+            border-top-color: #dd6b20;
+        }
+
+        .border-red {
+            border-top-color: #e53e3e;
+        }
+
+        .payment-title {
+            font-size: 16px;
+            font-weight: bold;
+            color: #1a365d;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #e2e8f0;
+            display: flex;
+            align-items: center;
+        }
+
+        .payment-subtitle {
+            font-weight: bold;
+            color: #4a5568;
+            font-size: 13px;
+            margin-top: 12px;
+            margin-bottom: 4px;
+            display: block;
+        }
+
+        .payment-text {
+            font-size: 14px;
+            color: #2d3748;
+            line-height: 1.5;
+            margin: 0;
+        }
+
+        .matrix-wrapper {
+            background-color: #f7fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 25px;
+            margin: 30px 0;
+            overflow-x: auto;
+        }
+
+        .matrix-title {
+            font-weight: bold;
+            color: #2d3748;
+            margin-top: 0;
+            margin-bottom: 15px;
+            text-align: center;
+            font-size: 18px;
+        }
+
+        .badge-risk {
+            display: inline-block;
+            padding: 6px 12px;
+            border-radius: 4px;
+            font-weight: bold;
+            font-size: 12px;
+            color: #ffffff;
+            text-align: center;
+            width: 70px;
+        }
+
+        .risk-null {
+            background-color: #38a169;
+        }
+
+        .risk-low {
+            background-color: #48bb78;
+        }
+
+        .risk-medium {
+            background-color: #dd6b20;
+        }
+
+        .risk-high {
+            background-color: #e53e3e;
+        }
+
+        .cashflow-pos {
+            color: #38a169;
+            font-weight: bold;
+        }
+
+        .cashflow-neu {
+            color: #4a5568;
+            font-weight: bold;
+        }
+
+        .cashflow-neg {
+            color: #e53e3e;
+            font-weight: bold;
+        }
+
+        /* --- CLASES PARA SINTAXIS Y LEGALIDAD --- */
+        .payment-syntax {
+            background-color: #ebf8fa;
+            border-left: 4px solid #2b6cb0;
+            padding: 10px 12px;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 13px;
+            font-weight: bold;
+            color: #1a365d;
+            margin: 10px 0;
+            letter-spacing: 0.5px;
+        }
+
+        .payment-legal {
+            background-color: #fdfdf7;
+            border: 1px dashed #d69e2e;
+            padding: 10px;
+            font-size: 13px;
+            color: #744210;
+            margin-bottom: 15px;
+            border-radius: 4px;
+        }
+
+        .payment-legal strong {
+            color: #975a16;
+            display: block;
+            margin-bottom: 4px;
+            text-transform: uppercase;
+            font-size: 11px;
+            letter-spacing: 1px;
+        }
+
+        .border-navy {
+            border-top-color: #1a365d;
+        }
+
+        /* 1. RESTAURACIÓN: Clases originales para Expediente, Carpetas y Gráficos */
+        .icon-shield-blue {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23ffffff"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>') no-repeat left center;
+            background-size: 14px 14px;
+            padding-left: 20px;
+            width: auto;
+            height: auto;
+            display: block;
+        }
+
+        .icon-file {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%233182ce"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>') no-repeat 12px center;
+            background-size: 18px 18px;
+            padding-left: 38px;
+            width: auto;
+            height: auto;
+            display: block;
+        }
+
+        .icon-doc-check {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%232d3748"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm-3 16l-4-4 1.41-1.41L11 15.17l5.59-5.59L18 11l-7 7zM13 9V3.5L18.5 9H13z"/></svg>') no-repeat left 10px center;
+            background-size: 16px 16px;
+            padding-left: 32px;
+            width: auto;
+            height: auto;
+            display: block;
+        }
+
+        .icon-warning-red {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23c53030"><path d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z"/></svg>') no-repeat left center;
+            background-size: 14px 14px;
+            padding-left: 20px;
+            display: inline-block;
+            width: auto;
+            height: auto;
+        }
+
+        /* 2. NUEVAS CLASES: Exclusivas para las tarjetas de pago y alertas aisladas */
+        .icon-card-shield {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%231a365d"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>') no-repeat center center;
+            background-size: 18px 18px;
+            display: inline-block;
+            width: 24px;
+            height: 24px;
+            margin-right: 8px;
+        }
+
+        .icon-card-doc {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%233182ce"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm-3 16l-4-4 1.41-1.41L11 15.17l5.59-5.59L18 11l-7 7zM13 9V3.5L18.5 9H13z"/></svg>') no-repeat center center;
+            background-size: 18px 18px;
+            display: inline-block;
+            width: 24px;
+            height: 24px;
+            margin-right: 8px;
+        }
+
+        .icon-card-file {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23dd6b20"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>') no-repeat center center;
+            background-size: 18px 18px;
+            display: inline-block;
+            width: 24px;
+            height: 24px;
+            margin-right: 8px;
+        }
+
+        .icon-card-warning {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23e53e3e"><path d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z"/></svg>') no-repeat center center;
+            background-size: 18px 18px;
+            display: inline-block;
+            width: 24px;
+            height: 24px;
+            margin-right: 8px;
+        }
+
+        /* --- NUEVAS CLASES: EL LIMBO DEL PUERTO (MÓDULO 2) --- */
+        .limbo-wrapper {
+            background-color: #ffffff;
+            border: 2px solid #2b6cb0;
+            border-radius: 8px;
+            padding: 30px 25px;
+            margin: 35px 0;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+        }
+
+        .limbo-title {
+            color: #1a365d;
+            font-size: 20px;
+            font-weight: bold;
+            margin-top: 0;
+            margin-bottom: 15px;
+            text-align: center;
+            text-transform: uppercase;
+            border-bottom: 2px dashed #cbd5e0;
+            padding-bottom: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .limbo-intro {
+            font-size: 15px;
+            color: #4a5568;
+            margin-bottom: 25px;
+            line-height: 1.6;
+            background-color: #f7fafc;
+            padding: 15px;
+            border-left: 4px solid #4a5568;
+            border-radius: 0 4px 4px 0;
+        }
+
+        .limbo-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .limbo-card {
+            flex: 1;
+            min-width: 260px;
+            border-radius: 6px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .limbo-fca {
+            border: 2px solid #3182ce;
+            background-color: #ebf8ff;
+        }
+
+        .limbo-fob {
+            border: 2px solid #e53e3e;
+            background-color: #fff5f5;
+        }
+
+        .limbo-card-header {
+            padding: 15px;
+            font-weight: bold;
+            text-align: center;
+            color: #ffffff;
+            font-size: 16px;
+            letter-spacing: 0.5px;
+        }
+
+        .fca-header {
+            background-color: #3182ce;
+        }
+
+        .fob-header {
+            background-color: #e53e3e;
+        }
+
+        .limbo-card-body {
+            padding: 20px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .limbo-timeline {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-top: 10px;
+            flex: 1;
+        }
+
+        .limbo-step {
+            width: 100%;
+            padding: 12px 10px;
+            text-align: center;
+            font-size: 14px;
+            font-weight: bold;
+            border-radius: 4px;
+            margin-bottom: 8px;
+            box-sizing: border-box;
+        }
+
+        .step-truck {
+            background-color: #edf2f7;
+            border: 1px solid #cbd5e0;
+            color: #2d3748;
+        }
+
+        .step-transfer-safe {
+            background-color: #38a169;
+            color: #ffffff;
+            box-shadow: 0 2px 4px rgba(56, 161, 105, 0.4);
+        }
+
+        .step-wait-safe {
+            background-color: #ffffff;
+            border: 2px dashed #48bb78;
+            color: #2f855a;
+            padding: 25px 10px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .step-wait-danger {
+            background-color: #fed7d7;
+            border: 2px dashed #c53030;
+            color: #9b2c2c;
+            padding: 25px 10px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .step-transfer-danger {
+            background-color: #c53030;
+            color: #ffffff;
+            box-shadow: 0 2px 4px rgba(197, 48, 48, 0.4);
+        }
+
+        .limbo-alert-text {
+            font-size: 12px;
+            margin-top: 10px;
+            font-weight: bold;
+            color: #c53030;
+            background-color: #ffffff;
+            padding: 5px;
+            border-radius: 2px;
+            border: 1px solid #fc8181;
+        }
+
+        /* --- ESTILOS HIPERREALISTAS PARA PROFORMA INVOICE --- */
+        .realistic-paper {
+            background-color: #ffffff;
+            border: 1px solid #cccccc;
+            box-shadow: 3px 5px 15px rgba(0, 0, 0, 0.1);
+            padding: 40px;
+            margin: 30px auto;
+            font-family: 'Times New Roman', Times, serif;
+            color: #222222;
+            max-width: 750px;
+            position: relative;
+            background-image: radial-gradient(#f9f9f9 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+
+        .inv-watermark {
+            position: absolute;
+            top: 35%;
+            left: 15%;
+            font-size: 70px;
+            color: rgba(229, 62, 62, 0.05);
+            transform: rotate(-30deg);
+            font-weight: bold;
+            pointer-events: none;
+            letter-spacing: 8px;
+            border: 5px solid rgba(229, 62, 62, 0.05);
+            padding: 15px 30px;
+            z-index: 0;
+        }
+
+        .inv-header-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            border-bottom: 2px solid #222222;
+            padding-bottom: 15px;
+            margin-bottom: 25px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .inv-brand {
+            font-size: 26px;
+            font-weight: bold;
+            text-transform: uppercase;
+            color: #1a365d;
+            letter-spacing: 1px;
+        }
+
+        .inv-brand-sub {
+            font-size: 12px;
+            color: #4a5568;
+            font-family: Arial, sans-serif;
+            margin-top: 5px;
+        }
+
+        .inv-doc-name {
+            font-size: 22px;
+            font-weight: bold;
+            color: #222222;
+            letter-spacing: 2px;
+            text-align: right;
+        }
+
+        .inv-doc-number {
+            font-size: 14px;
+            color: #c53030;
+            font-family: 'Courier New', Courier, monospace;
+            margin-top: 5px;
+        }
+
+        .inv-info-grid {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 30px;
+            font-size: 14px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .inv-col {
+            width: 48%;
+        }
+
+        .inv-row-data {
+            margin-bottom: 6px;
+            display: flex;
+            align-items: flex-start;
+        }
+
+        .inv-label {
+            font-weight: bold;
+            color: #4a5568;
+            width: 90px;
+            flex-shrink: 0;
+        }
+
+        .inv-value {
+            color: #111111;
+        }
+
+        .inv-highlight-box {
+            background-color: #FEFCBF;
+            border: 1px dashed #D69E2E;
+            padding: 4px 8px;
+            display: flex;
+            align-items: center;
+            border-radius: 2px;
+            margin-top: 4px;
+        }
+
+        .inv-hotspot {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 20px;
+            height: 20px;
+            background-color: #dd6b20;
+            color: #ffffff;
+            border-radius: 50%;
+            font-weight: bold;
+            font-size: 12px;
+            font-family: Arial, sans-serif;
+            margin-right: 10px;
+            flex-shrink: 0;
+        }
+
+        .inv-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 15px;
+            font-family: Arial, sans-serif;
+            font-size: 13px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .inv-th,
+        .inv-td {
+            border: 1px solid #a0aec0;
+            padding: 10px;
+            text-align: left;
+        }
+
+        .inv-th {
+            background-color: #edf2f7;
+            font-weight: bold;
+            color: #2d3748;
+            text-transform: uppercase;
+            font-size: 11px;
+        }
+
+        .inv-td-right {
+            text-align: right;
+        }
+
+        .inv-totals-row {
+            display: flex;
+            justify-content: flex-end;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            margin-bottom: 30px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .inv-total-box {
+            border: 1px solid #a0aec0;
+            border-top: none;
+            padding: 10px 15px;
+            background-color: #f7fafc;
+            display: flex;
+            width: 250px;
+            justify-content: space-between;
+        }
+
+        .inv-terms-box {
+            border: 1px solid #a0aec0;
+            padding: 20px;
+            font-size: 14px;
+            background-color: #fcfcfc;
+            position: relative;
+            z-index: 1;
+        }
+
+        .inv-terms-title {
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 12px;
+            color: #4a5568;
+            margin-bottom: 15px;
+            border-bottom: 1px solid #cbd5e0;
+            padding-bottom: 5px;
+        }
+
+        .inv-term-row {
+            margin-bottom: 12px;
+            display: flex;
+            align-items: flex-start;
+        }
+
+        .inv-stamp {
+            position: absolute;
+            bottom: 40px;
+            right: 40px;
+            border: 3px solid #2b6cb0;
+            color: #2b6cb0;
+            padding: 15px 20px;
+            font-size: 18px;
+            font-weight: bold;
+            font-family: Arial, sans-serif;
+            transform: rotate(-5deg);
+            text-align: center;
+            border-radius: 6px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            opacity: 0.85;
+            z-index: 2;
+        }
+
+        .inv-stamp-sub {
+            display: block;
+            font-size: 10px;
+            font-weight: normal;
+            margin-top: 5px;
+            border-top: 1px solid #2b6cb0;
+            padding-top: 5px;
+        }
+
+        /* --- ESTILOS HIPERREALISTAS PARA PURCHASE ORDER --- */
+        .po-paper {
+            background-color: #fcfcfc;
+            border: 1px solid #dcdcdc;
+            box-shadow: 2px 4px 12px rgba(0, 0, 0, 0.08);
+            padding: 40px;
+            margin: 30px auto;
+            font-family: Arial, Helvetica, sans-serif;
+            color: #333333;
+            max-width: 750px;
+            position: relative;
+        }
+
+        .po-header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            border-bottom: 4px solid #111111;
+            padding-bottom: 20px;
+            margin-bottom: 25px;
+        }
+
+        .po-brand {
+            font-size: 28px;
+            font-weight: bold;
+            letter-spacing: 4px;
+            color: #000000;
+            font-family: 'Georgia', serif;
+        }
+
+        .po-brand-sub {
+            font-size: 11px;
+            color: #666666;
+            margin-top: 6px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .po-title-block {
+            text-align: right;
+        }
+
+        .po-title-text {
+            font-size: 18px;
+            font-weight: bold;
+            color: #555555;
+            letter-spacing: 1px;
+        }
+
+        .po-number {
+            font-size: 18px;
+            color: #111111;
+            font-weight: bold;
+            margin-top: 5px;
+            background-color: #eeeeee;
+            padding: 6px 10px;
+            display: inline-block;
+            font-family: 'Courier New', Courier, monospace;
+        }
+
+        .po-grid {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 25px;
+        }
+
+        .po-box {
+            width: 46%;
+            border: 1px solid #dddddd;
+            padding: 15px;
+            background-color: #ffffff;
+        }
+
+        .po-box-title {
+            font-size: 11px;
+            font-weight: bold;
+            color: #888888;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            border-bottom: 1px solid #eeeeee;
+            padding-bottom: 4px;
+        }
+
+        .po-box-text {
+            font-size: 13px;
+            line-height: 1.5;
+            color: #111111;
+        }
+
+        .po-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+            font-size: 13px;
+        }
+
+        .po-th {
+            background-color: #111111;
+            color: #ffffff;
+            padding: 12px 10px;
+            text-align: left;
+            font-weight: bold;
+            font-size: 11px;
+            text-transform: uppercase;
+        }
+
+        .po-td {
+            border-bottom: 1px solid #eeeeee;
+            padding: 15px 10px;
+            color: #222222;
+        }
+
+        .po-align-right {
+            text-align: right;
+        }
+
+        .po-total-container {
+            display: flex;
+            justify-content: flex-end;
+            margin-bottom: 30px;
+        }
+
+        .po-total-box {
+            font-size: 16px;
+            font-weight: bold;
+            border-top: 2px solid #111111;
+            padding-top: 10px;
+            width: 250px;
+            display: flex;
+            justify-content: space-between;
+            color: #111111;
+        }
+
+        .po-terms-container {
+            border: 2px solid #dddddd;
+            padding: 20px;
+            background-color: #fafafa;
+        }
+
+        .po-terms-heading {
+            font-weight: bold;
+            font-size: 12px;
+            margin-bottom: 15px;
+            color: #111111;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .po-term-line {
+            font-size: 13px;
+            margin-bottom: 10px;
+            display: flex;
+        }
+
+        .po-term-label {
+            width: 140px;
+            font-weight: bold;
+            color: #555555;
+            flex-shrink: 0;
+        }
+
+        .po-audit-lupa {
+            background-color: #fff5f5;
+            border: 2px dashed #e53e3e;
+            padding: 15px;
+            margin-top: 15px;
+            position: relative;
+            box-shadow: 0 4px 6px rgba(229, 62, 62, 0.1);
+        }
+
+        .po-audit-title {
+            background-color: #e53e3e;
+            color: #ffffff;
+            font-weight: bold;
+            font-size: 12px;
+            padding: 5px 12px;
+            display: inline-block;
+            position: absolute;
+            top: -14px;
+            left: -2px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .po-audit-text {
+            font-size: 13px;
+            color: #c53030;
+            margin-top: 12px;
+            line-height: 1.6;
+        }
+
+        .po-audit-highlight {
+            background-color: #fed7d7;
+            padding: 2px 6px;
+            border: 1px solid #fc8181;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 14px;
+            font-weight: bold;
+            color: #9b2c2c;
+        }
+
+        .po-signature-area {
+            margin-top: 40px;
+            text-align: right;
+        }
+
+        .po-signature-line {
+            border-top: 1px solid #111111;
+            width: 220px;
+            display: inline-block;
+            padding-top: 8px;
+            font-size: 11px;
+            color: #555555;
+            text-align: center;
+            text-transform: uppercase;
+        }
+
+        /* --- RESPONSIVIDAD (MOBILE FIRST) --- */
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+            }
+
+            .domino-container,
+            .dna-flow,
+            .cubicaje-wrapper,
+            .risk-split-screen,
+            .volume-split-screen,
+            .bridge-container,
+            .scanner-simulation,
+            .dossier-showcase,
+            .bifurcation-branches,
+            .funnel-top-row {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .domino-arrow {
+                transform: rotate(90deg);
+                margin: 10px auto;
+            }
+
+            .dna-line {
+                width: 4px;
+                height: 20px;
+                margin: 10px auto;
+            }
+
+            .traceability-header-row {
+                display: none;
+            }
+
+            .traceability-data-row {
+                flex-direction: column;
+            }
+
+            .trace-box,
+            .trace-conn {
+                width: 100%;
+                margin-bottom: 10px;
+            }
+
+            .conn-line {
+                width: 4px;
+                height: 100%;
+                top: 0;
+                left: 50%;
+                transform: translateX(-50%);
+            }
+
+            .timeline-track {
+                flex-direction: column;
+                height: auto;
+            }
+
+            .time-phase {
+                border-radius: 6px;
+                border: 1px solid #d69e2e;
+                margin-bottom: 10px;
+            }
+
+            .phase-safe {
+                border: 1px solid #63b3ed;
+            }
+
+            .time-wall {
+                width: 100%;
+                height: 40px;
+                margin-bottom: 10px;
+            }
+
+            .time-wall span {
+                transform: none !important;
+            }
+
+            .truck-icon {
+                top: auto;
+                bottom: -20px;
+                right: 50%;
+                transform: translateX(50%);
+            }
+
+            .scanner-laser-zone {
+                height: 40px;
+                width: 100%;
+                flex-direction: row;
+                justify-content: center;
+                align-items: center;
+                padding: 10px 0;
+            }
+
+            .laser-beam {
+                width: 2px;
+                height: 100%;
+            }
+
+            .dossier-graphic-side {
+                margin-top: 20px;
+            }
+
+            .dossier-cover {
+                max-width: 100%;
+                padding-left: 25px;
+            }
+
+            .activity-table th,
+            .activity-table td {
+                display: block;
+                width: 100%;
+                text-align: left;
+            }
+
+            .activity-table th {
+                margin-top: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Negociación Comercial: Armando el Expediente de Exportación</h1>
+
+        <!-- Introducción -->
+        <div>
+            <div class="instructor-info">
+                <p class="icon-user"><strong>Instructor:</strong> Licenciado David Huamán Román</p>
+                <p class="icon-book"><strong>Curso:</strong> Documentación Contable y Financiera</p>
+                <p class="icon-bookmark"><strong>Unidad Didáctica:</strong> Sesión 2 - Negociación Comercial</p>
+            </div>
+
+            <p>En la sesión previa aprendimos como funcionan las operaciones de Comercio Exterior,
+                reconociendo el rol crítico de cada actor. Hoy respoderemos a la segunda
+                gran pregunta operativa: <strong>¿Cómo se concreta y formaliza un negocio internacional?</strong></p>
+
+            <p>Es necesario entender que la aduana, el buque y el puerto son solo las consecuencias físicas de una
+                decisión previa. Esa decisión ocurre en la etapa de negociación. Si la información documentaria nace con
+                errores aquí, la operación logística posterior fracasará matemáticamente.</p>
+
+            <div class="domino-container">
+                <div class="domino-primary">
+                    1. Negociación Comercial<br>
+                    <span style="font-weight: normal; font-size: 14px;">(Folios 01 - 03)</span>
+                </div>
+                <div class="domino-arrow"></div>
+                <div class="domino-secondary">2. Aduana</div>
+                <div class="domino-arrow"></div>
+                <div class="domino-secondary">3. Puerto</div>
+                <div class="domino-arrow"></div>
+                <div class="domino-secondary">4. Buque</div>
+            </div>
+
+            <div class="methodology-alert">
+                <h3 class="icon-warning">El Proyecto Integrador: Su Expediente de Exportación</h3>
+                <p>En el comercio exterior no evaluamos documentos aislados;
+                    evaluamos flujos de información. A partir de esta sesión, ustedes no resolverán casos
+                    sueltos. <strong>Comenzarán a armar su propio Expediente de Exportación estructurado.</strong></p>
+
+                <div class="folder-wrapper">
+                    <div class="folder-tab">EXPEDIENTE CORPORATIVO</div>
+                    <div class="folder-body">
+                        <div class="folder-item icon-file">Folio 01: Quotation (Oferta)</div>
+                        <div class="folder-item icon-file">Folio 02: Purchase Order (Orden)</div>
+                        <div class="folder-item-last icon-file">Folio 03: Sales Confirmation (Candado)</div>
+                    </div>
+                </div>
+
+                <p>Hoy establecerán el inicio de su operación. La coherencia de los datos que fijemos hoy es la que se
+                    arrastrará, folio a folio, hasta el cierre aduanero.</p>
+            </div>
+
+            <div class="dna-container">
+                <div class="dna-title">Trazabilidad de los Datos</div>
+                <div class="dna-flow">
+                    <div class="dna-data-box">
+                        <strong>DATO MAESTRO</strong><br>
+                        FCA Callao<br>35,000 PCS
+                    </div>
+                    <div class="dna-line"></div>
+                    <div class="dna-doc">
+                        Quotation<br>
+                        <strong>FCA Callao - 35k</strong>
+                    </div>
+                    <div class="dna-line"></div>
+                    <div class="dna-doc">
+                        Purchase Order<br>
+                        <strong>FCA Callao - 35k</strong>
+                    </div>
+                    <div class="dna-line"></div>
+                    <div class="dna-doc">
+                        Sales Conf.<br>
+                        <strong>FCA Callao - 35k</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="toc">
+                <h4>MÓDULOS DE DECISIÓN</h4>
+                <ul>
+                    <li class="toc-item">1. La Quotation: La oferta estratégica del vendedor.</li>
+                    <li class="toc-item">2. La Purchase Order (PO): La regla impuesta por el cliente.</li>
+                    <li class="toc-item">3. La Sales Confirmation: El candado contractual.</li>
+                    <li class="toc-item">4. Auditoría Estratégica: Detectando inconsistencias antes de la producción.
+                    </li>
+                    <li class="toc-item">5. Laboratorio Práctico (Construcción del Expediente).</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Módulo 1 -->
+        <div>
+            <h2>1. La Quotation (Cotización): El Origen de los Datos</h2>
+
+            <p>Todo negocio nace con una oferta. La <span class="termino-tecnico">Quotation</span> (Cotización o
+                Proforma Invoice, documento inicial donde el vendedor detalla precios y condiciones de venta) no es un
+                simple menú de precios; es una propuesta técnica, comercial y logística jurídicamente vinculante en el
+                tiempo. Constituye el "Folio 01" de su expediente y el punto de partida de toda la trazabilidad de
+                datos.</p>
+
+            <p>Para nuestro caso integrador (35,000 T-shirts de algodón), ustedes como exportadores deben garantizar que
+                la cotización contenga tres blindajes operativos fundamentales:</p>
+
+            <ul>
+                <li class="li-calendar">
+                    <strong>Validez de la oferta:</strong> Los fletes internacionales, los costos portuarios y la
+                    materia prima fluctúan. Una cotización carente de fecha de expiración expone financieramente a la
+                    empresa ante subidas repentinas de costos.
+
+                    <div class="chart-wrapper">
+                        <div class="chart-title"><span class="icon-chart">El Riesgo de la "Oferta Infinita" (Costos de
+                                Flete Marítimo)</span></div>
+                        <div class="chart-area">
+                            <div class="chart-bar bar-low" style="height: 25px;"></div>
+                            <div class="chart-bar bar-low" style="height: 25px;"></div>
+                            <div class="chart-bar bar-low" style="height: 25px;"></div>
+                            <div class="chart-bar bar-low" style="height: 25px;"></div>
+                            <div class="chart-bar bar-low" style="height: 25px;"></div>
+                            <div class="chart-bar bar-low" style="height: 25px;"></div>
+                            <div class="chart-bar bar-high" style="height: 85px;"></div>
+                            <div class="chart-bar bar-high" style="height: 95px;"></div>
+                            <div class="chart-bar bar-high chart-target" style="height: 100px;">
+                                <div class="chart-tooltip">Día 20: Cliente acepta.<br>Exportador asume pérdida total.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="chart-labels">
+                            <span>Día 1</span>
+                            <span>Día 14 (Estable)</span>
+                            <span style="color: #e53e3e; font-weight: bold;">Día 15 (Alza súbita)</span>
+                            <span>Día 30</span>
+                        </div>
+                    </div>
+                </li>
+                <li class="li-map"><strong>El Incoterm exacto:</strong> No basta con escribir "FCA". El término debe
+                    delimitar geografía y normativa. Debe decir: <span class="termino-tecnico">FCA [Dirección exacta del
+                        Terminal], Callao, Incoterms 2020</span> (Free Carrier / Franco Transportista, término donde el
+                    vendedor entrega la mercancía despachada para la exportación al transportista designado por el
+                    comprador).</li>
+                <li class="li-money"><strong>Condiciones de Pago:</strong> Debe estipular el flujo de caja. Ejemplo:
+                    <span class="termino-tecnico">T/T</span> (Telegraphic Transfer / Transferencia Bancaria) 30%
+                    adelantado y 70% contra copia del <span class="termino-tecnico">B/L</span> (Bill of Lading /
+                    Conocimiento de Embarque, título valor y contrato de transporte marítimo).
+                </li>
+            </ul>
+
+            <div class="realistic-paper">
+                <div class="inv-watermark">CONFIDENTIAL</div>
+
+                <div class="inv-header-row">
+                    <div>
+                        <div class="inv-brand">Textil Exportadora S.A.</div>
+                        <div class="inv-brand-sub">Av. Industrial 450, Lima, Perú | RUC: 20555666777</div>
+                    </div>
+                    <div>
+                        <div class="inv-doc-name">PROFORMA INVOICE</div>
+                        <div class="inv-doc-number">No. PI-2026-001</div>
+                    </div>
+                </div>
+
+                <div class="inv-info-grid">
+                    <div class="inv-col">
+                        <div class="inv-row-data">
+                            <div class="inv-label">Bill To:</div>
+                            <div class="inv-value"><strong>Mode Paris Ltd.</strong><br>15 Rue de la Paix<br>75002 Paris,
+                                France</div>
+                        </div>
+                    </div>
+                    <div class="inv-col">
+                        <div class="inv-row-data">
+                            <div class="inv-label">Date:</div>
+                            <div class="inv-value">Oct 01, 2026</div>
+                        </div>
+                        <div class="inv-highlight-box">
+                            <div class="inv-hotspot">1</div>
+                            <div>
+                                <span class="inv-label" style="width: auto; margin-right: 10px;">Valid until:</span>
+                                <strong>Oct 15, 2026</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <table class="inv-table">
+                    <tbody>
+                        <tr>
+                            <th class="inv-th">Item Description</th>
+                            <th class="inv-th">HS Code</th>
+                            <th class="inv-th inv-td-right">Qty (PCS)</th>
+                            <th class="inv-th inv-td-right">Unit Price (USD)</th>
+                            <th class="inv-th inv-td-right">Amount (USD)</th>
+                        </tr>
+                        <tr>
+                            <td class="inv-td">100% Cotton Premium T-Shirts (White)</td>
+                            <td class="inv-td">6109.10</td>
+                            <td class="inv-td inv-td-right">35,000</td>
+                            <td class="inv-td inv-td-right">$5.00</td>
+                            <td class="inv-td inv-td-right">$175,000.00</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="inv-totals-row">
+                    <div class="inv-total-box">
+                        <span>TOTAL AMOUNT:</span>
+                        <strong>USD 175,000.00</strong>
+                    </div>
+                </div>
+
+                <div class="inv-terms-box">
+                    <div class="inv-terms-title">Terms and Conditions of Sale</div>
+
+                    <div class="inv-highlight-box"
+                        style="margin-bottom: 12px; border-color: transparent; background-color: transparent; padding: 0;">
+                        <div class="inv-hotspot">2</div>
+                        <div class="inv-row-data" style="margin-bottom: 0;">
+                            <div class="inv-label">Delivery Term:</div>
+                            <div class="inv-value"
+                                style="background-color: #FEFCBF; border: 1px dashed #D69E2E; padding: 2px 6px;">
+                                <strong>FCA DP World Callao, Incoterms 2020</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="inv-highlight-box"
+                        style="margin-bottom: 12px; border-color: transparent; background-color: transparent; padding: 0;">
+                        <div class="inv-hotspot">3</div>
+                        <div class="inv-row-data" style="margin-bottom: 0;">
+                            <div class="inv-label">Payment:</div>
+                            <div class="inv-value"
+                                style="background-color: #FEFCBF; border: 1px dashed #D69E2E; padding: 2px 6px;">
+                                <strong>30% Advance T/T, 70% against B/L copy</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="inv-row-data">
+                        <div class="inv-label">Packaging:</div>
+                        <div class="inv-value">50 pcs per Export Master Carton</div>
+                    </div>
+                    <div class="inv-row-data">
+                        <div class="inv-label">Lead Time:</div>
+                        <div class="inv-value">45 days after deposit confirmation</div>
+                    </div>
+                </div>
+
+                <div class="inv-stamp">
+                    AUTHORIZED SIGNATURE
+                    <span class="inv-stamp-sub">COMMERCIAL DEPT.</span>
+                </div>
+            </div>
+            <div class="trampa-operativa">
+                <h4 class="icon-warning">Trampas Operativas del Mundo Real</h4>
+                <p><strong>El error: "Cotizar sin pensar en el cubicaje".</strong><br> Muchos analistas de ventas
+                    cotizan el producto basándose puramente en su costo de fábrica. Si ustedes cotizan utilizando "Cajas
+                    Master de 50 prendas", están definiendo automáticamente el volumen volumétrico de la carga. Si
+                    semanas después cambian el tamaño de la caja porque el proveedor de cartón falló, alterarán el
+                    volumen de la carga, requiriendo más espacio en el contenedor. Esto destruye la rentabilidad
+                    logística pactada y puede causar que el importador rechace el sobrecosto del flete.</p>
+
+                <div class="cubicaje-wrapper">
+                    <div class="cubicaje-box">
+                        <div class="cubicaje-title success-text"><span class="icon-box-blue">Contenedor A: Rentable (50
+                                pcs/caja)</span></div>
+                        <div class="cubicaje-container-graphic border-safe">
+                            <div class="cubicaje-row">
+                                <div class="carton-good">50</div>
+                                <div class="carton-good">50</div>
+                                <div class="carton-good">50</div>
+                                <div class="carton-good">50</div>
+                            </div>
+                            <div class="cubicaje-row">
+                                <div class="carton-good">50</div>
+                                <div class="carton-good">50</div>
+                                <div class="carton-good">50</div>
+                                <div class="carton-good">50</div>
+                            </div>
+                            <div class="cubicaje-row">
+                                <div class="carton-good">50</div>
+                                <div class="carton-good">50</div>
+                                <div class="carton-good">50</div>
+                                <div class="carton-good">50</div>
+                            </div>
+                        </div>
+                        <div class="cubicaje-desc">Carga optimizada volumétricamente. 0% de espacio muerto.</div>
+                    </div>
+
+                    <div class="cubicaje-box">
+                        <div class="cubicaje-title danger-text"><span class="icon-box-red">Contenedor B: Pérdida (40
+                                pcs/caja)</span></div>
+                        <div class="cubicaje-container-graphic border-danger">
+                            <div class="cubicaje-row">
+                                <div class="carton-bad">
+                                    <div class="carton-air">40</div>
+                                </div>
+                                <div class="carton-bad">
+                                    <div class="carton-air">40</div>
+                                </div>
+                                <div class="carton-bad">
+                                    <div class="carton-air">40</div>
+                                </div>
+                                <div class="carton-bad">
+                                    <div class="carton-air">40</div>
+                                </div>
+                            </div>
+                            <div class="cubicaje-row">
+                                <div class="carton-bad">
+                                    <div class="carton-air">40</div>
+                                </div>
+                                <div class="carton-bad">
+                                    <div class="carton-air">40</div>
+                                </div>
+                                <div class="carton-bad">
+                                    <div class="carton-air">40</div>
+                                </div>
+                                <div class="carton-bad">
+                                    <div class="carton-air">40</div>
+                                </div>
+                            </div>
+                            <div class="cubicaje-row">
+                                <div class="carton-bad">
+                                    <div class="carton-air">40</div>
+                                </div>
+                                <div class="carton-bad">
+                                    <div class="carton-air">40</div>
+                                </div>
+                                <div class="carton-bad">
+                                    <div class="carton-air">40</div>
+                                </div>
+                                <div class="carton-bad">
+                                    <div class="carton-air">40</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="cubicaje-desc danger-text">Exportando aire. Las cajas sobrantes no caben.</div>
+                        <div class="cubicaje-overflow">
+                            <div class="carton-bad">
+                                <div class="carton-air">40</div>
+                            </div>
+                            <div class="carton-bad">
+                                <div class="carton-air">40</div>
+                            </div>
+                            <span style="font-size: 13px; color: #c53030; font-weight: bold;">+175 cajas fuera</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h3>Profundización Estratégica: Redacción de Pagos y Riesgos</h3>
+            <p>Si bien el ejemplo anterior (T/T 30%-70%) es el más común, la ingeniería financiera de su operación
+                dependerá de la confianza y el riesgo país. A continuación, analizamos las cuatro modalidades
+                principales, cómo plasmarlas en el folio y su mensaje jurídico oculto:</p>
+
+            <div class="payment-grid">
+
+                <div class="payment-card border-navy">
+                    <div class="payment-title"><span class="icon-card-shield"></span>1. Pago 100% Anticipado</div>
+                    <div class="payment-syntax">Payment: 100% T/T in advance before production</div>
+                    <div class="payment-legal">
+                        <strong>El Mensaje Legal</strong>
+                        El cliente debe hacer la transferencia bancaria (T/T) por el monto total antes de que ustedes
+                        compren o corten el primer metro de tela. La fábrica no se mueve hasta que el dinero esté en su
+                        cuenta.
+                    </div>
+                    <span class="payment-subtitle">Mecanismo y Uso</span>
+                    <p class="payment-text">El importador transfiere el 100% del valor de la Quotation. Es el blindaje
+                        financiero absoluto. Se exige cuando el cliente es nuevo, el producto es fabricado a medida o el
+                        país del comprador presenta inestabilidad.</p>
+                    <span class="payment-subtitle">Impacto Operativo</span>
+                    <p class="payment-text">Riesgo cero para el exportador. El importador asume el 100% del riesgo,
+                        confiando ciegamente en el envío.</p>
+                </div>
+
+                <div class="payment-card border-blue">
+                    <div class="payment-title"><span class="icon-card-doc"></span>2. Carta de Crédito (L/C)</div>
+                    <div class="payment-syntax">Payment: 100% Irrevocable L/C at sight</div>
+                    <div class="payment-legal">
+                        <strong>El Mensaje Legal</strong>
+                        Exiges una Carta de Crédito "irrevocable" (el cliente no puede cancelarla unilateralmente) y "a
+                        la vista", lo que significa que el banco emisor te pagará inmediatamente tras validar que
+                        entregaste los documentos de embarque sin errores.
+                    </div>
+                    <span class="payment-subtitle">Mecanismo y Uso</span>
+                    <p class="payment-text">El "estándar de oro" de la seguridad internacional. Utilizado para
+                        operaciones de montos muy elevados o ante normativas gubernamentales exigentes.</p>
+                    <span class="payment-subtitle">Impacto Operativo</span>
+                    <p class="payment-text">Riesgo equilibrado. Certeza de cobro para el exportador si hace bien su
+                        trabajo documentario; el dinero del importador está seguro hasta el embarque formal.</p>
+                </div>
+
+                <div class="payment-card border-orange">
+                    <div class="payment-title"><span class="icon-card-file"></span>3. Cobranza Documentaria</div>
+                    <div class="payment-syntax">Payment: 100% D/P at sight <br><span
+                            style="font-size: 11px; font-weight: normal; color: #4a5568;">(o también CAD - Cash Against
+                            Documents)</span></div>
+                    <div class="payment-legal">
+                        <strong>El Mensaje Legal</strong>
+                        El importador solo podrá reclamar los documentos originales (necesarios para sacar la carga de
+                        la aduana) en el instante exacto en que pague el 100% del valor de la factura en la ventanilla
+                        de su banco en destino.
+                    </div>
+                    <span class="payment-subtitle">Mecanismo y Uso</span>
+                    <p class="payment-text">Alternativa más ágil y económica que la L/C. Utilizada cuando existe un
+                        nivel de confianza medio con el cliente.</p>
+                    <span class="payment-subtitle">Impacto Operativo</span>
+                    <p class="payment-text">Riesgo moderado. Si el cliente no paga, el exportador sigue siendo el dueño
+                        legal de la carga, pero esta quedará inmovilizada en un puerto extranjero generando sobrecostos.
+                    </p>
+                </div>
+
+                <div class="payment-card border-red">
+                    <div class="payment-title"><span class="icon-card-warning"></span>4. Cuenta Abierta</div>
+                    <div class="payment-syntax">Payment: Net 30 days from B/L date</div>
+                    <div class="payment-legal">
+                        <strong>El Mensaje Legal</strong>
+                        Le otorgas al cliente 30 días de crédito financiero. Es crucial notar el "from B/L date"; esto
+                        establece que el reloj comienza a correr el día que el contenedor sube al buque, y no el día que
+                        llega a Francia.
+                    </div>
+                    <span class="payment-subtitle">Mecanismo y Uso</span>
+                    <p class="payment-text">Táctica comercial agresiva. Exclusiva para clientes históricos con récord
+                        impecable o transacciones entre filiales de una misma multinacional (ej. Toyota Japón a Toyota
+                        Perú).</p>
+                    <span class="payment-subtitle">Impacto Operativo</span>
+                    <p class="payment-text">Riesgo máximo. Ustedes financian al cliente. Si no paga, ya entregaron
+                        producto y documentos, quedando solo la opción de un costoso litigio internacional.</p>
+                </div>
+
+            </div>
+
+            <div class="matrix-wrapper">
+                <h4 class="matrix-title">Matriz de Riesgo y Flujo de Caja</h4>
+                <table>
+                    <tbody>
+                        <tr>
+                            <th class="inv-th">Condición de Pago</th>
+                            <th class="inv-th">Riesgo para el Exportador</th>
+                            <th class="inv-th">Riesgo para el Importador</th>
+                            <th class="inv-th">Flujo de Caja del Exportador</th>
+                        </tr>
+                        <tr>
+                            <td class="inv-td"><strong>100% Anticipado</strong></td>
+                            <td class="inv-td"><span class="badge-risk risk-low"
+                                    style="background-color: #2b6cb0;">Nulo</span></td>
+                            <td class="inv-td"><span class="badge-risk risk-high">Muy Alto</span></td>
+                            <td class="inv-td"><span class="cashflow-pos">Positivo</span> (Antes de producir)</td>
+                        </tr>
+                        <tr>
+                            <td class="inv-td"><strong>Carta de Crédito (L/C)</strong></td>
+                            <td class="inv-td"><span class="badge-risk risk-low" style="background-color: #3182ce;">Muy
+                                    Bajo</span></td>
+                            <td class="inv-td"><span class="badge-risk risk-low" style="background-color: #3182ce;">Muy
+                                    Bajo</span></td>
+                            <td class="inv-td"><span class="cashflow-neu">Neutro</span> (Al presentar documentos)</td>
+                        </tr>
+                        <tr>
+                            <td class="inv-td"><strong>Cobranza (D/P)</strong></td>
+                            <td class="inv-td"><span class="badge-risk risk-medium">Medio</span></td>
+                            <td class="inv-td"><span class="badge-risk risk-low"
+                                    style="background-color: #4299e1;">Bajo</span></td>
+                            <td class="inv-td"><span class="cashflow-neu">Neutro</span> (Al llegar la nave a destino)
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="inv-td"><strong>Cuenta Abierta</strong></td>
+                            <td class="inv-td"><span class="badge-risk risk-high">Muy Alto</span></td>
+                            <td class="inv-td"><span class="badge-risk risk-low"
+                                    style="background-color: #2b6cb0;">Nulo</span></td>
+                            <td class="inv-td"><span class="cashflow-neg">Negativo</span> (Financia la operación)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="trampa-operativa"
+                style="border-left-color: #E53E3E; border-color: #FEB2B2; background-color: #FFF5F5;">
+                <h4 style="color: #C53030; display: flex; align-items: center; margin-top: 0; margin-bottom: 10px;">
+                    <span class="icon-card-warning"></span>
+                    El Cruce Operativo (Auditoría de Pagos)
+                </h4>
+                <p>Al igual que ocurre con el Incoterm o el cubicaje de las cajas, el texto exacto que elijan colocar en
+                    la línea de pago de su Quotation es el que deberán rastrear con lupa cuando reciban la
+                    <strong>Purchase Order (Folio 02)</strong>.
+                </p>
+
+                <p><strong>El Cortocircuito:</strong> Si tu equipo cotiza <span
+                        style="font-family: monospace; font-weight: bold; color: #2b6cb0;">100% T/T in advance</span>
+                    para asegurar capital de trabajo, y el cliente francés devuelve una PO que oculta un <span
+                        style="font-family: monospace; font-weight: bold; color: #c53030;">Net 30 days</span>, están
+                    ante un cortocircuito financiero severo. Ese es exactamente el tipo de discrepancias de alto riesgo
+                    que el exportador debe frenar y renegociar categóricamente antes de firmar la <strong>Sales
+                        Confirmation (Folio 03)</strong>.</p>
+            </div>
+
+            <div class="glosario-modulo">
+                <h4 class="icon-dict">Glosario Rápido del Módulo 1</h4>
+                <ul>
+                    <li><strong>Quotation / Proforma Invoice:</strong> Propuesta comercial y técnica formal que inicia
+                        la negociación.</li>
+                    <li><strong>FCA (Free Carrier):</strong> Incoterm donde el vendedor asume costos y riesgos hasta
+                        entregar la mercancía al transportista designado en un punto acordado.</li>
+                    <li><strong>T/T (Telegraphic Transfer):</strong> Método de pago común consistente en una
+                        transferencia electrónica de fondos entre bancos.</li>
+                    <li><strong>B/L (Bill of Lading):</strong> Documento emitido por la naviera que acusa recibo de la
+                        carga y sirve como contrato de transporte.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Módulo 2 -->
+        <div>
+            <h2>2. La Purchase Order (PO): La Orden del Comprador</h2>
+
+            <p>Si la cotización es la oferta estructurada, ¿por qué necesitamos otro documento? Porque una
+                cotización
+                por sí sola no genera obligación de compra. Aquí es donde nace la <span class="termino-tecnico">Purchase
+                    Order</span> (PO u Orden de Compra, documento comercial emitido por el comprador
+                internacional que
+                autoriza y confirma la adquisición de los bienes bajo ciertas condiciones).</p>
+
+            <p>La PO es la respuesta del cliente (en nuestro caso, desde Francia) a su Quotation. Funciona como
+                el
+                "Folio 02" del expediente. El comprador toma los datos de la cotización y los formaliza en su
+                propio
+                sistema para instruir a su departamento de finanzas y logística.</p>
+
+            <div class="po-paper">
+                <div class="po-header-container">
+                    <div>
+                        <div class="po-brand">MODE PARIS</div>
+                        <div class="po-brand-sub">Maison de Couture | 15 Rue de la Paix, 75002 Paris, FR</div>
+                    </div>
+                    <div class="po-title-block">
+                        <div class="po-title-text">PURCHASE ORDER</div>
+                        <div class="po-number">PO-992-MP</div>
+                    </div>
+                </div>
+
+                <div class="po-grid">
+                    <div class="po-box">
+                        <div class="po-box-title">Vendor / Supplier</div>
+                        <div class="po-box-text">
+                            <strong>Textil Exportadora S.A.</strong><br>
+                            Av. Industrial 450<br>
+                            Lima, Perú<br>
+                            Attn: Commercial Dept.
+                        </div>
+                    </div>
+                    <div class="po-box">
+                        <div class="po-box-title">Order Details</div>
+                        <div class="po-box-text">
+                            <strong>Order Date:</strong> Oct 05, 2026<br>
+                            <strong>Req. Ship Date:</strong> Nov 20, 2026<br>
+                            <strong>Currency:</strong> USD
+                        </div>
+                    </div>
+                </div>
+
+                <table class="po-table">
+                    <tbody>
+                        <tr>
+                            <th class="po-th">Ref</th>
+                            <th class="po-th">Description</th>
+                            <th class="po-th po-align-right">Quantity</th>
+                            <th class="po-th po-align-right">Unit Price</th>
+                            <th class="po-th po-align-right">Total</th>
+                        </tr>
+                        <tr>
+                            <td class="po-td">ITEM-01</td>
+                            <td class="po-td">100% Cotton Premium T-Shirts (White)</td>
+                            <td class="po-td po-align-right">35,000 PCS</td>
+                            <td class="po-td po-align-right">$5.00</td>
+                            <td class="po-td po-align-right">$175,000.00</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="po-total-container">
+                    <div class="po-total-box">
+                        <span>ORDER TOTAL:</span>
+                        <span>$175,000.00</span>
+                    </div>
+                </div>
+
+                <div class="po-terms-container">
+                    <div class="po-terms-heading">Standard Terms & Conditions</div>
+
+                    <div class="po-term-line">
+                        <div class="po-term-label">Payment Terms:</div>
+                        <div class="po-term-value">30% Advance T/T, 70% against B/L copy</div>
+                    </div>
+
+                    <div class="po-term-line">
+                        <div class="po-term-label">Packaging:</div>
+                        <div class="po-term-value">50 pcs per Export Master Carton</div>
+                    </div>
+
+                    <div class="po-audit-lupa">
+                        <div class="po-audit-title"><span class="icon-zoom"></span> Lupa de Auditoría: Letra chica
+                            detectada</div>
+                        <div class="po-audit-text">
+                            ⚠️ <strong>Peligro Estratégico:</strong> El comprador alteró silenciosamente las condiciones
+                            de entrega en su sistema.<br><br>
+                            Condición solicitada por el importador:<br>
+                            <span class="po-audit-highlight" style="margin-top: 5px; display: inline-block;">INCOTERM:
+                                FOB Callao Port</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="po-signature-area">
+                    <div class="po-signature-line">
+                        Authorized Purchasing Manager<br>
+                        Mode Paris Ltd.
+                    </div>
+                </div>
+            </div>
+            <div class="limbo-wrapper">
+                <h3 class="limbo-title"><span class="icon-warning-red"></span>ESTUDIO DE CASO</h3>
+                <div class="limbo-intro">
+                    <strong>¿Por qué duele tanto aceptar este "pequeño" cambio a FOB?</strong><br>
+                    En operaciones contenerizadas (FCL), la carga no sube directamente del camión al buque. El
+                    contenedor ingresa con su respectiva Guía de Remisión a un <strong>depósito temporal</strong> dentro
+                    del terminal
+                    portuario, entrando en un "limbo" logístico que puede durar entre 3 y 5 días. Si fuese carga suelta
+                    (LCL), el FOB podría ser manejable. Pero en carga FCL, la trampa del FOB te obliga a asumir riesgos
+                    operativos sobre los cuales no tienes ningún control.
+                </div>
+
+                <div class="limbo-grid">
+                    <div class="limbo-card limbo-fca">
+                        <div class="limbo-card-header fca-header">
+                            ESCENARIO A: FCA<br>
+                            <span style="font-size: 12px; font-weight: normal;">(Defendiendo tu Quotation)</span>
+                        </div>
+                        <div class="limbo-card-body">
+                            <p
+                                style="font-size: 13px; color: #2b6cb0; margin-top: 0; font-weight: bold; text-align: center;">
+                                Tu responsabilidad termina en la puerta del depósito.</p>
+
+                            <div class="limbo-timeline">
+                                <div class="limbo-step step-truck">1. Ingreso al Depósito (Guía de Remisión)</div>
+                                <div class="limbo-step step-transfer-safe icon-shield-blue">Corte de Riesgo Exitoso
+                                </div>
+                                <div class="limbo-step step-wait-safe">
+                                    <span>LIMBO DE 5 DÍAS</span>
+                                    <div style="margin-top: 8px; color: #38a169;">El importador asume los riesgos si hay
+                                        incidentes en puerto.</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="limbo-card limbo-fob">
+                        <div class="limbo-card-header fob-header">
+                            ESCENARIO B: FOB<br>
+                            <span style="font-size: 12px; font-weight: normal;">(Aceptando la trampa de la PO)</span>
+                        </div>
+                        <div class="limbo-card-body">
+                            <p
+                                style="font-size: 13px; color: #c53030; margin-top: 0; font-weight: bold; text-align: center;">
+                                Asumes riesgos en terreno ajeno hasta que el buque cargue.</p>
+
+                            <div class="limbo-timeline">
+                                <div class="limbo-step step-truck">1. Ingreso al Depósito (Guía de Remisión)</div>
+                                <div class="limbo-step step-wait-danger">
+                                    <span>LIMBO DE 5 DÍAS</span>
+                                    <div style="margin-top: 8px; color: #e53e3e;">Riesgo Financiero Activo</div>
+                                    <div class="limbo-alert-text">
+                                        🔥 Incendio en patio<br>
+                                        🏗️ Caída por grúa pórtico
+                                    </div>
+                                </div>
+                                <div class="limbo-step step-transfer-danger">2. Borda del Buque (Corte Real)</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="trampa-operativa">
+                <h4 class="icon-warning">Trampas Operativas del Mundo Real</h4>
+                <p><strong>El error: "El archivo ciego".</strong><br> El error más letal entre exportadores
+                    novatos es
+                    recibir la PO, archivarla inmediatamente y enviar la orden a planta para iniciar la
+                    producción
+                    textil. <strong>¡Peligro crítico!</strong> Es una práctica común que los compradores
+                    internacionales
+                    alteren sutilmente las condiciones de la cotización original al redactar su PO (modifican
+                    tolerancias de calidad, adelantan fechas de embarque, o cambian el Incoterm). <strong>Si
+                        ustedes
+                        reciben la PO y proceden a fabricar sin objetar, la ley comercial asume "aceptación
+                        tácita",
+                        forzándolos a cumplir las nuevas reglas impuestas.</strong></p>
+
+                <div class="bifurcation-wrapper">
+                    <div class="bifurcation-start">
+                        <span class="icon-inbox"><strong>INICIO DE LA OPERACIÓN</strong><br>Llega la Purchase
+                            Order al
+                            correo del exportador</span>
+                    </div>
+                    <div class="bifurcation-branches">
+                        <div class="path-box path-red">
+                            <div class="path-title title-red"><span class="icon-path-error">RUTA DEL
+                                    NOVATO</span></div>
+                            <div class="path-step">Archivar documento sin leer detalles</div>
+                            <div class="icon-arrow-down"></div>
+                            <div class="path-step">Enviar orden directa a planta textil</div>
+                            <div class="icon-arrow-down"></div>
+                            <div class="path-result result-red">
+                                <strong>ACEPTACIÓN TÁCITA</strong><br>
+                                Asunción legal de pérdidas por condiciones ocultas.
+                            </div>
+                        </div>
+                        <div class="path-box path-blue">
+                            <div class="path-title title-blue"><span class="icon-path-success">RUTA DEL
+                                    ESTRATEGA</span>
+                            </div>
+                            <div class="path-step">Congelar inicio de producción</div>
+                            <div class="icon-arrow-down"></div>
+                            <div class="path-step">Auditar línea por línea contra Quotation</div>
+                            <div class="icon-arrow-down"></div>
+                            <div class="path-result result-blue">
+                                <strong>CONTROL DE RIESGO</strong><br>
+                                Detección de brechas y emisión de Sales Confirmation.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glosario-modulo">
+                <h4 class="icon-dict">Glosario Rápido del Módulo 2</h4>
+                <ul>
+                    <li><strong>Purchase Order (PO):</strong> Petición vinculante del importador que estipula
+                        las
+                        cantidades, precios y condiciones bajo las cuales acepta comprar.</li>
+                    <li><strong>Aceptación Tácita:</strong> Asunción legal de condiciones contractuales derivada
+                        de la
+                        ejecución de actos (como iniciar producción) sin haber rechazado o modificado el
+                        documento
+                        recibido.</li>
+                    <li><strong>Depósito Temporal:</strong> Zona primaria aduanera dentro o fuera del puerto donde la
+                        carga en contenedores (FCL) espera su embarque.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Módulo 3 -->
+        <div>
+            <h2>3. Sales Confirmation: El Candado Contractual</h2>
+
+            <p>Considerando la "trampa del archivo ciego" mencionada en el módulo anterior, existe un eslabón
+                crítico
+                para proteger la operación. ¿Cómo evitamos disputas futuras sobre qué documento tiene la razón?
+                La
+                respuesta es la <span class="termino-tecnico">Sales Confirmation</span> (Confirmación de Venta,
+                documento que sella formalmente la concordancia mutua sobre la orden).</p>
+
+            <div class="double-key-wrapper">
+                <div class="key-side side-export">
+                    <div class="icon-key"></div>
+                    <strong>Voluntad del Exportador</strong><br>
+                    <span style="font-size: 13px;">(Condiciones de la Quotation)</span>
+                </div>
+                <div class="safe-center">
+                    <div class="icon-lock-large"></div>
+                    <strong>SALES CONFIRMATION</strong><br>
+                    <span style="font-size: 12px; font-style: italic;">Contrato Bilateral Activo</span>
+                </div>
+                <div class="key-side side-import">
+                    <div class="icon-key"></div>
+                    <strong>Voluntad del Importador</strong><br>
+                    <span style="font-size: 13px;">(Condiciones de la PO)</span>
+                </div>
+            </div>
+
+            <p>Este documento actúa como un <strong>"candado contractual"</strong>. Comercialmente, un candado
+                contractual es un mecanismo (en este caso, una doble firma) que invalida cualquier borrador,
+                correo
+                electrónico o promesa previa, estableciendo que únicamente las condiciones plasmadas en este
+                folio
+                gobernarán la transacción. La Sales Confirmation cumple tres funciones vitales:</p>
+
+            <ol>
+                <li>Ratifica que el vendedor ha auditado la PO del cliente y acepta cumplirla.</li>
+                <li>Sirve como filtro final para corregir cualquier discrepancia de la PO antes de fabricar.
+                </li>
+                <li>Se erige como el contrato de compraventa internacional de facto para operaciones
+                    estandarizadas.
+                </li>
+            </ol>
+
+            <div class="decision-card-blue">
+                <p style="margin: 0;"><strong>Regla Estructural del Expediente:</strong> A partir del momento en
+                    que
+                    ambas partes firman la Sales Confirmation (Folio 03), los datos maestros —Precio, Cantidad,
+                    Descripción exacta del ítem e Incoterm— quedan "congelados". Cualquier documento operativo
+                    subsecuente (Commercial Invoice, Packing List, DAM aduanera, Guía de Remisión o B/L
+                    marítimo)
+                    <strong>heredará esta genética de datos de forma obligatoria y sin alteraciones</strong>.
+                </p>
+            </div>
+
+            <div class="funnel-wrapper">
+                <div class="funnel-title">LA CONGELACIÓN DE DATOS (Herencia Genética)</div>
+
+                <div class="funnel-top-row">
+                    <div class="funnel-data-raw">Datos Quotation</div>
+                    <div class="funnel-data-raw">Datos PO</div>
+                </div>
+
+                <div class="funnel-arrow-down"></div>
+
+                <div class="funnel-lock-mechanism">
+                    <span class="icon-gear"><strong>FILTRO: SALES CONFIRMATION</strong> (Firma Mutua)</span>
+                </div>
+
+                <div class="funnel-arrow-down"></div>
+
+                <div class="funnel-ice-block">
+                    <span class="icon-frozen">DATOS MAESTROS CONGELADOS E INMUTABLES</span>
+                </div>
+
+                <div class="funnel-bottom-row">
+                    <div class="funnel-doc-copy">Factura<br>Comercial</div>
+                    <div class="funnel-doc-copy">DAM<br>Aduanera</div>
+                    <div class="funnel-doc-copy">B/L<br>Marítimo</div>
+                </div>
+            </div>
+
+            <div class="trampa-operativa">
+                <h4 class="icon-warning">Trampas Operativas del Mundo Real</h4>
+                <p><strong>El error: "Producir con firmas pendientes".</strong><br> Iniciar el corte de tela o
+                    el
+                    ensamblaje de la mercancía asumiendo que el cliente "firmará el documento la próxima semana"
+                    es un
+                    riesgo masivo. Si el cliente cancela la orden o exige un cambio drástico, y no existe una
+                    Sales
+                    Confirmation firmada, el exportador asume toda la pérdida de los materiales procesados sin
+                    recurso
+                    legal sólido para exigir el pago.</p>
+
+                <div class="timeline-wrapper">
+                    <div class="timeline-title">EL PUNTO DE NO RETORNO FINANCIERO</div>
+                    <div class="timeline-track">
+                        <div class="time-phase phase-yellow">
+                            <strong>FASE 1: Negociación</strong><br>
+                            <span style="font-size: 13px;">Cruces de correos, PO y cotizaciones.</span>
+                            <div class="icon-truck-crash"></div>
+                        </div>
+                        <div class="time-wall">
+                            <span
+                                style="display: block; transform: rotate(-90deg); white-space: nowrap; font-weight: bold; font-size: 14px;">MURO
+                                LEGAL</span>
+                        </div>
+                        <div class="time-phase phase-safe">
+                            <strong>FASE 2: Producción</strong><br>
+                            <span style="font-size: 13px;">Corte de tela y ensamblaje.</span>
+                        </div>
+                    </div>
+                    <div class="timeline-alert">
+                        <strong>⚠️ PELIGRO:</strong> Si el camión (Inversión en Tela) intenta saltarse el MURO
+                        LEGAL
+                        (Firma de la Sales Confirmation) hacia la Fase 2, el choque produce una pérdida
+                        financiera
+                        irrecuperable.
+                    </div>
+                </div>
+            </div>
+
+            <div class="glosario-modulo">
+                <h4 class="icon-dict">Glosario Rápido del Módulo 3</h4>
+                <ul>
+                    <li><strong>Sales Confirmation:</strong> Documento legal y comercial emitido por el vendedor
+                        y
+                        firmado por ambas partes que actúa como contrato final de compraventa.</li>
+                    <li><strong>Candado Contractual:</strong> Término gerencial que describe el cierre
+                        definitivo de
+                        negociaciones; impide modificaciones unilaterales posteriores a la firma.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Módulo 4 -->
+        <div>
+            <h2>4. Auditoría Estratégica: A Pensar</h2>
+
+            <p>Basados en nuestra dinámica de aprendizaje, pondremos a prueba su razonamiento sistémico. Ustedes
+                han
+                enviado la <em>Quotation #001</em> a su cliente en Francia. Hoy en la mañana, reciben la
+                <em>Purchase
+                    Order</em> del importador. Su trabajo como ejecutivos es realizar la revisión cruzada para
+                detectar
+                brechas antes de emitir la <em>Sales Confirmation</em>.
+            </p>
+
+            <div class="scanner-instruction-wrapper">
+                <div class="scanner-title"><span class="icon-search-white">INSTRUCCIÓN VISUAL: EL ESCÁNER DEL
+                        AUDITOR</span></div>
+                <div class="scanner-subtitle">En comercio exterior no se lee de arriba a abajo, se escanea de
+                    izquierda
+                    a derecha.</div>
+
+                <div class="scanner-simulation">
+                    <div class="scanner-col">
+                        <div class="scan-header">QUOTATION (Oferta)</div>
+                        <div class="scan-row match-row">QTY: 35,000 PCS</div>
+                        <div class="scan-row match-row">PRICE: USD 5.00</div>
+                        <div class="scan-row alert-row">INCOTERM: FCA Callao</div>
+                    </div>
+
+                    <div class="scanner-laser-zone">
+                        <div class="laser-beam"></div>
+                        <div class="laser-node"></div>
+                    </div>
+
+                    <div class="scanner-col">
+                        <div class="scan-header">PURCHASE ORDER (Pedido)</div>
+                        <div class="scan-row match-row">QTY: 35,000 PCS</div>
+                        <div class="scan-row match-row">PRICE: USD 5.00</div>
+                        <div class="scan-row alert-row">INCOTERM: FOB Callao</div>
+                    </div>
+                </div>
+            </div>
+
+            <div style="display: flex; gap: 20px; flex-wrap: wrap;">
+                <div class="doc-facsimile" style="flex: 1; min-width: 300px;">
+                    <div class="doc-facsimile-header">SU QUOTATION #001</div>
+                    <div class="doc-facsimile-row"><strong>SELLER:</strong> Textil Exportadora (PERÚ)</div>
+                    <div class="doc-facsimile-row"><strong>BUYER:</strong> Mode Paris (FRANCIA)</div>
+                    <div class="doc-facsimile-row">-----------------------------------</div>
+                    <div class="doc-facsimile-row"><strong>ITEM:</strong> Cotton T-Shirts (HS 6109)</div>
+                    <div class="doc-facsimile-row"><strong>QTY:</strong> 35,000 PCS</div>
+                    <div class="doc-facsimile-row"><strong>PRICE:</strong> USD 5.00 / PC</div>
+                    <div class="doc-facsimile-row"><strong>INCOTERM:</strong> FCA DP World Callao, Incoterms
+                        2020</div>
+                    <div class="doc-facsimile-row"><strong>PACKAGING:</strong> 50 pcs / Master Carton</div>
+                </div>
+
+                <div class="doc-facsimile"
+                    style="flex: 1; min-width: 300px; background-color: #FFF5F5; border-color: #FEB2B2;">
+                    <div class="doc-facsimile-header" style="color: #C53030;">LA PURCHASE ORDER DEL CLIENTE
+                    </div>
+                    <div class="doc-facsimile-row"><strong>BUYER:</strong> Mode Paris (FRANCIA)</div>
+                    <div class="doc-facsimile-row"><strong>SELLER:</strong> Textil Exportadora (PERÚ)</div>
+                    <div class="doc-facsimile-row">-----------------------------------</div>
+                    <div class="doc-facsimile-row"><strong>ITEM:</strong> Cotton T-Shirts</div>
+                    <div class="doc-facsimile-row"><strong>QTY:</strong> 35,000 PCS</div>
+                    <div class="doc-facsimile-row"><strong>PRICE:</strong> USD 5.00 / PC</div>
+                    <div class="doc-facsimile-row"><strong>INCOTERM:</strong> <span class="doc-error">FOB Callao
+                            Port</span></div>
+                    <div class="doc-facsimile-row"><strong>PACKAGING:</strong> <span class="doc-error">40 pcs /
+                            Master
+                            Carton</span></div>
+                </div>
+            </div>
+
+            <div class="audit-box">
+                <p class="audit-challenge">Desafíos Analíticos (Resuelva antes de ver las respuestas):</p>
+
+                <p><strong>Caso 1: Riesgo Operativo (Incoterms)</strong><br> Si ustedes no auditan esta PO y
+                    comienzan a
+                    producir basándose en ella, aceptarán tácitamente el cambio de "FCA" a "FOB". ¿Qué riesgo
+                    físico,
+                    económico y legal asumen al aceptar FOB para esta exportación contenerizada?</p>
+                <details>
+                    <summary><span class="icon-lightbulb">Ver análisis estratégico del Caso 1</span></summary>
+                    <div class="details-content">
+                        <strong>Impacto Sistémico y Legal:</strong><br>
+                        En embarques contenerizados (FCL), la mercancía se entrega al terminal portuario días
+                        antes de
+                        que llegue el buque.
+
+                        <div class="risk-split-screen">
+                            <div class="risk-side risk-fca">
+                                <div class="risk-header">FCA (Lo que cotizaste)</div>
+                                <div class="risk-graphic">
+                                    <div class="shield-safe icon-shield-blue">Riesgo Transferido (Fin de tu
+                                        responsabilidad)</div>
+                                    <div class="container-box box-safe"><span class="icon-box-white">CONTENEDOR
+                                            SEGURO</span></div>
+                                    <div class="ground-line">Piso firme del Terminal Portuario</div>
+                                </div>
+                            </div>
+                            <div class="risk-side risk-fob">
+                                <div class="risk-header" style="color: #c53030;">FOB (La trampa aceptada)</div>
+                                <div class="risk-graphic graphic-fob">
+                                    <div class="shield-red icon-alert-white">RIESGO DEL EXPORTADOR ACTIVO</div>
+                                    <div class="crane-wire"></div>
+                                    <div class="container-box box-danger"><span class="icon-box-white">CONTENEDOR
+                                            SUSPENDIDO (20m)</span></div>
+                                    <div class="water-line">Océano / Bodega del Buque</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <ul>
+                            <li class="toc-item"><strong>Bajo FCA (Su cotización original):</strong> Ustedes
+                                cumplen su
+                                obligación y transfieren el riesgo en el momento en que entregan el contenedor
+                                en el
+                                terminal del Callao. A partir de ahí, el riesgo es del comprador.</li>
+                            <li class="toc-item"><strong>Bajo FOB (La trampa de la PO):</strong> Ustedes siguen
+                                siendo
+                                responsables de la carga hasta que cruce la borda del buque. Si la grúa pórtico
+                                del
+                                terminal deja caer el contenedor mientras lo iza hacia la nave, la pérdida total
+                                de los
+                                USD 175,000 la asumen ustedes como exportadores, a pesar de que no tienen ningún
+                                control
+                                operativo sobre las grúas del puerto. Por esta razón, la Cámara de Comercio
+                                Internacional (ICC) desaconseja rotundamente usar FOB para contenedores.</li>
+                        </ul>
+                    </div>
+                </details>
+
+                <br>
+                <p><strong>Caso 2: Rentabilidad y Logística (Packaging)</strong><br> El cliente modificó el
+                    empaque
+                    requerido, exigiendo 40 piezas por caja en lugar de las 50 cotizadas originalmente. Si la
+                    caja
+                    mantiene el mismo tamaño volumétrico, ¿cómo impacta esto matemáticamente en la logística
+                    integral y
+                    en los costos?</p>
+                <details>
+                    <summary><span class="icon-lightbulb">Ver análisis estratégico del Caso 2</span></summary>
+                    <div class="details-content">
+                        <strong>Impacto Volumétrico Financiero:</strong><br>
+                        Este es un clásico problema de cubicaje o "exportación de aire".
+
+                        <div class="volume-split-screen">
+                            <div class="volume-side">
+                                <div class="risk-header">ESCENARIO A (50 pcs/caja)</div>
+                                <div class="fcl-transparent border-safe">
+                                    <div class="tetris-perfect-safe">700 Cajas<br>Encaje Volumétrico 100%</div>
+                                </div>
+                                <div class="status-badge badge-safe"><span class="icon-check-blue">Rentabilidad
+                                        Asegurada (1 Flete)</span></div>
+                            </div>
+                            <div class="volume-side">
+                                <div class="risk-header" style="color: #c53030;">ESCENARIO B (40 pcs/caja)</div>
+                                <div class="fcl-transparent border-red">
+                                    <div class="tetris-full">Capacidad Máxima<br>Contenedor Lleno</div>
+                                </div>
+                                <div class="overflow-zone">
+                                    <div class="overflow-boxes"><span class="icon-box-gray">175 Cajas sobrantes
+                                            en
+                                            puerto</span></div>
+                                    <div class="freight-penalty">$$$ PENALIDAD: Pagar un 2do Flete (LCL)</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <ul>
+                            <li class="toc-item"><strong>Escenario original (50 pcs/caja):</strong> Para 35,000
+                                prendas
+                                requerirían 700 cajas maestras. Esto entra perfectamente en un contenedor FCL de
+                                40'
+                                High Cube.</li>
+                            <li class="toc-item"><strong>Nuevo escenario (40 pcs/caja):</strong> Para enviar las
+                                mismas
+                                35,000 prendas ahora necesitan 875 cajas maestras.</li>
+                            <li class="toc-item"><strong>Consecuencia:</strong> 875 cajas exceden la capacidad
+                                volumétrica (CBM) de un solo contenedor. Estarían forzados a contratar un
+                                segundo
+                                contenedor o pagar un flete LCL adicional por las 175 cajas extra. Dado que el
+                                precio
+                                por prenda (USD 5.00) no cambió, ese severo sobrecosto de flete aniquilará el
+                                margen de
+                                ganancia de la operación textil.</li>
+                        </ul>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- Módulo 5 -->
+        <div>
+            <h2>5. Laboratorio Práctico: Iniciando el Expediente</h2>
+
+            <p>Es momento de transformar la teoría en activos documentales. En grupos de trabajo, desarrollarán
+                la fase
+                genética de su <strong>Expediente de Exportación</strong>. Estos folios no son borradores
+                académicos;
+                deben tener calidad corporativa, listos para ser auditados por la autoridad aduanera (SUNAT) o
+                un banco
+                negociador.</p>
+
+            <div class="alignment-scanner">
+                <div style="font-weight: bold; color: #2d3748; margin-bottom: 25px; font-size: 15px;">EL HILO
+                    CONDUCTOR
+                    DE LOS DATOS (Herencia Genética)</div>
+                <div class="folio-stack">
+                    <div class="folio-layer layer-3">Folio 03: Sales Confirmation</div>
+                    <div class="folio-layer layer-2">Folio 02: Purchase Order</div>
+                    <div class="folio-layer layer-1">Folio 01: Quotation</div>
+                    <div class="laser-vertical"></div>
+                    <div class="laser-data-tag">HS 6109 | 35,000 PCS | FCA Callao</div>
+                </div>
+            </div>
+
+            <div class="activity-card">
+                <div class="activity-header"><span class="icon-mission">Misión Técnica — Creación de la Trilogía
+                        Comercial</span></div>
+                <div class="activity-body">
+                    <div class="competence-box">
+                        <span class="icon-competence"><strong>Competencia Desarrollada:</strong> Redactar,
+                            conciliar y
+                            archivar los tres documentos matrices de la exportación, asegurando la "herencia de
+                            datos" y
+                            blindando la transacción de discrepancias operativas futuras.</span>
+                    </div>
+
+                    <div class="dossier-showcase">
+                        <div class="dossier-text-side">
+                            <p style="margin-top: 0; font-size: 16px;"><strong>Entregable de la
+                                    Sesión:</strong><br>Los
+                                primeros tres folios físicos y/o digitales de su Expediente.</p>
+                            <p style="font-size: 14px; color: #4a5568; line-height: 1.5;">Con esto forjarán la
+                                estructura legal de una transacción real. Todo documento aduanero o de
+                                transporte futuro
+                                se alimentará exclusivamente de esta base.</p>
+                        </div>
+                        <div class="dossier-graphic-side">
+                            <div class="dossier-cover">
+                                <div class="dossier-clip"></div>
+                                <div class="dossier-page page-solid icon-doc-check">Folio 01: Quotation</div>
+                                <div class="dossier-page page-solid icon-doc-check">Folio 02: Purchase Order
+                                </div>
+                                <div class="dossier-page page-solid icon-doc-check">Folio 03: Sales Confirmation
+                                </div>
+                                <div class="dossier-divider">EN ESPERA (PRÓXIMAS SESIONES)</div>
+                                <div class="dossier-page page-faded icon-doc-pending">Folio 04: Guía de Remisión
+                                </div>
+                                <div class="dossier-page page-faded icon-doc-pending">Folio 05: DAM Aduanera
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <table class="activity-table">
+                        <tr>
+                            <th>N° Folio</th>
+                            <th>Documento a Redactar</th>
+                            <th>Datos Críticos de Control a Validar (Checklist)</th>
+                        </tr>
+                        <tr>
+                            <td>Folio 01</td>
+                            <td><strong>Quotation</strong> (Versión final del Exportador)</td>
+                            <td>
+                                <ul>
+                                    <li class="toc-item">Partida arancelaria exacta consignada (HS 6109).</li>
+                                    <li class="toc-item">Valor total cuadrado aritméticamente: USD 175,000.00.
+                                    </li>
+                                    <li class="toc-item">Incoterm explícito con ubicación y versión: FCA
+                                        [Terminal],
+                                        Callao, Incoterms 2020.</li>
+                                    <li class="toc-item">Fecha de vigencia de la oferta comercial.</li>
+                                </ul>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Folio 02</td>
+                            <td><strong>Purchase Order</strong> (Simulada por su par Importador)</td>
+                            <td>
+                                <ul>
+                                    <li class="toc-item">Formato corporativo internacional (Buyer/Seller
+                                        delimitados).
+                                    </li>
+                                    <li class="toc-item">Debe evidenciar un cruce de datos perfecto con el Folio
+                                        01 (Sin
+                                        alteraciones ocultas de empaque o Incoterm).</li>
+                                </ul>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Folio 03</td>
+                            <td><strong>Sales Confirmation</strong> (El Candado Contractual)</td>
+                            <td>
+                                <ul>
+                                    <li class="toc-item">Doble firma de aceptación (Representante legal
+                                        exportador e
+                                        importador).</li>
+                                    <li class="toc-item">Cláusula que invalida discusiones o correos previos.
+                                        Sella
+                                        irrevocablemente las características del embalaje FCL.</li>
+                                </ul>
+                            </td>
+                        </tr>
+                    </table>
+
+                    <div class="decision-card-red"
+                        style="border-left-color: #DD6B20; border-color: #FBD38D; background-color: #FFFAF0;">
+                        <h4 style="color: #C05621; margin-top: 0;">Integración Sistémica para la Sesión 4</h4>
+                        <p style="margin-bottom: 20px;">Recuerden que más adelante (Sesión 4) deberán emitir la
+                            <strong>Guía de Remisión</strong> obligatoria ante SUNAT para el traslado terrestre
+                            de la
+                            mercancía. La información comercial que están congelando hoy en el Folio 03
+                            (cantidades,
+                            pesos y descripciones de las T-shirts) debe cuadrar milimétricamente con lo que
+                            declararán
+                            en la Guía de Remisión. La cadena documental no admite rupturas ni variaciones
+                            interpretativas.
+                        </p>
+
+                        <div class="bridge-container">
+                            <div class="bridge-node node-doc">
+                                <div class="icon-lock-blue"></div>
+                                Folio 03<br>
+                                <span style="font-size: 11px;">(Datos Congelados)</span>
+                            </div>
+                            <div class="bridge-span">
+                                <div class="bridge-road"></div>
+                                <div class="bridge-warning"><span class="icon-warning-red">SIN VARIACIONES
+                                        PERMITIDAS EN
+                                        TRÁNSITO</span></div>
+                            </div>
+                            <div class="bridge-node node-truck">
+                                <div class="icon-truck-orange"></div>
+                                Guía de Remisión<br>
+                                <span style="font-size: 11px;">(Sesión 4 / Control Terrestre)</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="decision-card-blue">
+                <p style="margin: 0;"><span class="badge-blue icon-synthesis">SÍNTESIS FINAL</span> En esta
+                    sesión hemos
+                    transformado una simple negociación verbal en un andamiaje legal y operativo estructurado.
+                    Al emitir
+                    y entrelazar correctamente la Quotation, la PO y la Confirmación de Venta, hemos creado el
+                    "ADN
+                    inmutable" de nuestra exportación. Si dominan la congruencia hereditaria de estos primeros
+                    tres
+                    folios, habrán neutralizado preventivamente el 70% de las retenciones aduaneras y
+                    discrepancias
+                    bancarias que sufren los exportadores no profesionalizados.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
